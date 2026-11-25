@@ -19,10 +19,10 @@ export function Header() {
           </span>
         </Link>
         <nav className="header-nav" aria-label="Navigation">
-          <Link href="/#sommaire">
+          <Link href="/#sommaire" className="header-link">
             <T k="contents" />
           </Link>
-          <Link href="/a-propos/">
+          <Link href="/a-propos/" className="header-link">
             <T k="about" />
           </Link>
           <SettingsPanel />
