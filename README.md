@@ -20,5 +20,3 @@ Web app for reading the *Matn al-Akhdari* (Maliki fiqh of worship) in Arabic wit
 
 - **Texte arabe** : édition de la Mahdara (al-Maḥḍara al-ʿĀlamiyya), qui fait référence pour ce projet. Les titres des sections ont été ajoutés pour la lecture.
 - **Traductions** : traductions française et anglaise faites pour ce projet.
-
-L'ancienne application Flutter (Android) reste disponible dans l'historique Git.
