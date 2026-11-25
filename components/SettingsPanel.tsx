@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
@@ -63,11 +62,6 @@ export function SettingsPanel() {
 
       {open && (
         <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Settings">
-          <nav className="panel-nav" aria-label="Navigation">
-            <Link href="/a-propos/" onClick={() => setOpen(false)}>
-              <T k="about" />
-            </Link>
-          </nav>
           <fieldset>
             <legend>
               <T k="displayedText" />
