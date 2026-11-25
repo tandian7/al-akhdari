@@ -428,8 +428,7 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 
 /* ───────────────── Footer ───────────────── */
 .site-footer { margin-top: 3rem; padding: 0 max(3vw, 16px) 1.5rem; }
-.support { text-align: center; padding: 2.5rem 0 3rem; }
-.support h2 { margin: 0 0 1rem; font-size: clamp(1.4rem, 3vw, 1.8rem); font-weight: 500; letter-spacing: -0.03em; }
+.support { text-align: center; padding: 2rem 0 2.5rem; }
 .bmc {
   display: inline-flex;
   align-items: center;

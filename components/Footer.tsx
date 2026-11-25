@@ -7,10 +7,7 @@ export function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
-      <section className="support" aria-labelledby="support-title">
-        <h2 id="support-title">
-          <T k="support" />
-        </h2>
+      <div className="support">
         <a className="bmc" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
             <path
@@ -24,7 +21,7 @@ export function Footer() {
           </svg>
           Buy me a coffee
         </a>
-      </section>
+      </div>
 
       <div className="footer-bar">
         <p className="footer-copy">© {year} Matn al-Akhdari</p>
