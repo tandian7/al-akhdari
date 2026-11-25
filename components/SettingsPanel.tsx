@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
@@ -50,9 +49,6 @@ export function SettingsPanel() {
         aria-controls="settings-panel"
         onClick={() => setOpen((o) => !o)}
       >
-        <svg className="icon-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
-        </svg>
         <svg className="icon-sliders" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
           <path
             fill="currentColor"
@@ -65,15 +61,7 @@ export function SettingsPanel() {
       </button>
 
       {open && (
-        <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Menu">
-          <nav className="panel-nav" aria-label="Navigation">
-            <Link href="/#sommaire" onClick={() => setOpen(false)}>
-              <T k="contents" />
-            </Link>
-            <Link href="/a-propos/" onClick={() => setOpen(false)}>
-              <T k="about" />
-            </Link>
-          </nav>
+        <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Settings">
           <fieldset>
             <legend>
               <T k="displayedText" />

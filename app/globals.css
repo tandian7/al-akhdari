@@ -130,9 +130,7 @@ html[data-ui="ar"] .brand-latin { display: none; }
   cursor: pointer;
 }
 .icon-btn:hover { opacity: 0.85; }
-.icon-menu { display: none; }
 
-.panel-nav { display: none; }
 
 /* ───────────────── Settings panel ───────────────── */
 .settings { position: relative; }
@@ -468,10 +466,8 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 .footer-links a:hover { color: var(--tx); }
 
 @media (max-width: 640px) {
-  .header-link { display: none; }
-  .icon-menu { display: block; }
-  .icon-sliders { display: none; }
   .icon-btn { width: 44px; height: 44px; padding: 0; justify-content: center; }
+  .icon-btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .settings { position: static; }
   .settings-panel {
     position: fixed;
@@ -483,34 +479,36 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
   }
-  .panel-nav {
-    display: grid;
-    gap: 0.2rem;
-    padding-bottom: 0.8rem;
-    border-bottom: 1px solid var(--bd);
-  }
-  .panel-nav a {
-    display: block;
-    padding: 0.7rem 0.6rem;
-    border-radius: 12px;
-    font-size: 1.05rem;
-    font-weight: 500;
-    text-decoration: none;
-  }
-  .panel-nav a:hover { background: var(--el); }
   .footer-bar { flex-direction: column; text-align: center; }
   .footer-links { justify-content: center; }
 
   .header-nav { gap: 0.7rem; }
   .header-nav > a { font-size: 0.85rem; }
   .brand-latin { display: none; }
-  .icon-btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .toc-card { grid-template-columns: 2.2rem minmax(0, 1fr); gap: 0.8rem; padding: 0.9rem 0.8rem; }
   .toc-num { font-size: 1.6rem; }
   .toc-meta { display: none; }
   .section { border-radius: 18px; }
   .chapter-nav { grid-template-columns: 1fr; }
   .para { column-gap: 0.6rem; }
+}
+
+@media (max-width: 380px) {
+  /* narrow screens or enlarged text: everything stays on one line, just smaller */
+  .header-inner { gap: 0.5rem; padding: 0.6rem 10px; }
+  .header-nav { gap: 0.55rem; }
+  .brand-ar { font-size: 1.2rem; }
+  .header-nav > a { font-size: 0.78rem; }
+  .icon-btn { width: 38px; height: 38px; min-height: 38px; }
+  .icon-btn svg { width: 16px; height: 16px; }
+}
+
+@media (max-width: 330px) {
+  .header-inner { gap: 0.4rem; padding: 0.55rem 8px; }
+  .header-nav { gap: 0.45rem; }
+  .brand-ar { font-size: 1.05rem; }
+  .header-nav > a { font-size: 0.72rem; }
+  .icon-btn { width: 34px; height: 34px; min-height: 34px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
