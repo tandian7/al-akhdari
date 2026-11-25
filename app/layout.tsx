@@ -10,6 +10,20 @@ import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
+// GitHub Pages cannot send security headers, so the policy is set with a meta tag.
+// Inline scripts are required by the static export and by the settings boot script.
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'none'",
+].join("; ");
+
 export const metadata: Metadata = {
   title: {
     default: "Matn al-Akhdari — متن الأخضري",
@@ -41,6 +55,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
     >
       <head>
+        {process.env.NODE_ENV === "production" && (
+          <meta httpEquiv="Content-Security-Policy" content={CSP} />
+        )}
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>
       <body>

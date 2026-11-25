@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx serve out",
     "typecheck": "tsc --noEmit",
     "check:data": "node scripts/check-data.mjs"
   },
