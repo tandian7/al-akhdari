@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Mentions légales — Legal notice" };
 
-const REPO = "https://github.com/lansanacisse/akhdari";
+const REPO = "https://github.com/lansanacisse/al-akhdari";
 
 export default function LegalNotice() {
   return (
@@ -12,7 +12,7 @@ export default function LegalNotice() {
         <h2>Éditeur</h2>
         <p>
           Ce site est édité à titre personnel et non commercial par lansanacisse. Contact : via le
-          dépôt du projet, <a href={`${REPO}/issues`}>github.com/lansanacisse/akhdari</a>.
+          dépôt du projet, <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>Hébergement</h2>
         <p>
@@ -31,7 +31,7 @@ export default function LegalNotice() {
         <h2>Publisher</h2>
         <p>
           This site is published privately and non-commercially by lansanacisse. Contact: through the
-          project repository, <a href={`${REPO}/issues`}>github.com/lansanacisse/akhdari</a>.
+          project repository, <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>Hosting</h2>
         <p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
@@ -47,7 +47,7 @@ export default function LegalNotice() {
         <h2>الناشر</h2>
         <p>
           يُنشر هذا الموقع بصفة شخصية وغير تجارية من قِبل lansanacisse. للتواصل: عبر مستودع المشروع{" "}
-          <a href={`${REPO}/issues`}>github.com/lansanacisse/akhdari</a>.
+          <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>الاستضافة</h2>
         <p>
