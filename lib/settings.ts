@@ -17,7 +17,7 @@ export const defaultSettings: Settings = {
   ui: "fr",
   mode: "ar-fr",
   font: 2,
-  theme: "dark",
+  theme: "light",
   tashkil: true,
 };
 
