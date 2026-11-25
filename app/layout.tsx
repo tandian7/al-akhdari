@@ -5,6 +5,7 @@ import "@fontsource/inter-tight/400.css";
 import "@fontsource/inter-tight/500.css";
 import "@fontsource/inter-tight/700.css";
 import "./globals.css";
+import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { bootScript, defaultSettings } from "@/lib/settings";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SettingsProvider>
           <Header />
           <main id="main">{children}</main>
+          <Footer />
         </SettingsProvider>
       </body>
     </html>
