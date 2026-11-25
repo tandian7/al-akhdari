@@ -6,6 +6,8 @@ import { stripTashkil } from "@/lib/settings";
 import { useSettings } from "./SettingsProvider";
 import { L, T } from "./T";
 
+const arDigits = (n: number) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
+
 interface Props {
   chapter: Chapter;
   offset: number; // paragraph numbering continues across the book
@@ -115,7 +117,7 @@ export function Reader({ chapter, offset }: Props) {
                     title={copied === id ? "✓" : undefined}
                     aria-label={`§${n}`}
                   >
-                    {copied === id ? "✓" : n}
+                    {copied === id ? "✓" : arDigits(n)}
                   </button>
                   <p className="para-ar" lang="ar" dir="rtl">
                     {ar(p.ar)}
