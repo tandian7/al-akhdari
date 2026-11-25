@@ -4,6 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useState } from "rea
 import {
   applySettings,
   defaultSettings,
+  sanitizeSettings,
   STORAGE_KEY,
   type Settings,
 } from "@/lib/settings";
@@ -21,7 +22,7 @@ const SettingsContext = createContext<Ctx>({
 function readStored(): Settings {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? { ...defaultSettings, ...JSON.parse(raw) } : defaultSettings;
+    return raw ? sanitizeSettings(JSON.parse(raw)) : defaultSettings;
   } catch {
     return defaultSettings;
   }

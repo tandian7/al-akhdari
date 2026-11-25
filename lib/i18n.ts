@@ -2,13 +2,11 @@ import type { Localized } from "./book";
 
 /** Interface strings. Every string exists in the three languages. */
 export const ui = {
-  chapters: { ar: "الفصول", fr: "Chapitres", en: "Chapters" },
   contents: { ar: "المحتويات", fr: "Sommaire", en: "Contents" },
   startReading: { ar: "ابدأ القراءة", fr: "Commencer la lecture", en: "Start reading" },
   about: { ar: "عن المشروع", fr: "À propos", en: "About" },
   home: { ar: "الرئيسية", fr: "Accueil", en: "Home" },
   settings: { ar: "الإعدادات", fr: "Réglages", en: "Settings" },
-  close: { ar: "إغلاق", fr: "Fermer", en: "Close" },
   interfaceLang: { ar: "لغة الواجهة", fr: "Langue de l'interface", en: "Interface language" },
   displayedText: { ar: "النص المعروض", fr: "Texte affiché", en: "Displayed text" },
   modeAr: { ar: "العربية فقط", fr: "Arabe seul", en: "Arabic only" },
@@ -28,8 +26,6 @@ export const ui = {
   sections: { ar: "الأقسام", fr: "Sections", en: "Sections" },
   paragraphsCount: { ar: "فقرة", fr: "paragraphes", en: "paragraphs" },
   chapter: { ar: "الفصل", fr: "Chapitre", en: "Chapter" },
-  copyLink: { ar: "نسخ الرابط", fr: "Copier le lien", en: "Copy link" },
-  copied: { ar: "تم النسخ", fr: "Lien copié", en: "Link copied" },
   tagline: {
     ar: "متن مختصر في فقه العبادات على مذهب الإمام مالك، بالعربية مع ترجمة فرنسية وإنجليزية.",
     fr: "Un court traité de fiqh des actes d'adoration selon l'école malikite, en arabe avec traduction française et anglaise.",
