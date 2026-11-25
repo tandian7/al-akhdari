@@ -7,7 +7,6 @@ import "@fontsource/inter-tight/700.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
-import { T } from "@/components/T";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
 export const metadata: Metadata = {
@@ -47,11 +46,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SettingsProvider>
           <Header />
           <main id="main">{children}</main>
-          <footer className="site-footer">
-            <p>
-              <T k="translationNote" />
-            </p>
-          </footer>
         </SettingsProvider>
       </body>
     </html>
