@@ -1,0 +1,281 @@
+{
+  "id": "purification",
+  "number": 2,
+  "title": {
+    "ar": "فصل في الطهارة",
+    "fr": "La purification",
+    "en": "Purification"
+  },
+  "sections": [
+    {
+      "id": "eau",
+      "title": {
+        "ar": "أقسام الطهارة والماء المطهر",
+        "fr": "Les types de purification et l'eau purifiante",
+        "en": "Types of purification and purifying water"
+      },
+      "paragraphs": [
+        {
+          "ar": "الطَّهَارَةُ قِسْمَانِ: طَهَارَةُ حَدَثٍ، وَطَهَارَةُ خَبَثٍ. وَلَا يَصِحُّ الْجَمِيعُ إِلَّا بِالْمَاءِ الطَّاهِرِ الْمُطَهِّرِ، وَهُوَ الَّذِي لَمْ يَتَغَيَّرْ لَوْنُهُ أَوْ طَعْمُهُ أَوْ رَائِحَتُهُ بِمَا يُفَارِقُهُ غَالِبًا، كَالزَّيْتِ، وَالسَّمْنِ، وَالدَّسَمِ كُلِّهِ، وَالْوَذَحِ، وَالصَّابُونِ، وَالْوَسَخِ، وَنَحْوِهِ.",
+          "fr": "La purification est de deux sortes : la purification de l'état d'impureté rituelle (ḥadath) et la purification des souillures (khabath). Aucune des deux n'est valable sans une eau pure et purifiante, c'est-à-dire une eau dont la couleur, le goût ou l'odeur n'ont pas été modifiés par une substance dont elle est habituellement séparée : huile, beurre fondu, toute matière grasse, suint, savon, crasse et autres choses semblables.",
+          "en": "Purification is of two kinds: purification from ritual impurity (ḥadath) and purification from filth (khabath). Neither is valid except with pure, purifying water, which is water whose colour, taste or smell has not been changed by something it is normally separate from, such as oil, clarified butter, any kind of grease, sheep's grease, soap, dirt and the like."
+        },
+        {
+          "ar": "وَلَا بَأْسَ بِالتُّرَابِ، وَالْحَمْأَةِ، وَالسَّبَخَةِ، وَالْآجُرِّ، وَنَحْوِهِ.",
+          "fr": "En revanche, il n'y a pas de mal [à ce que l'eau soit modifiée] par la terre, la boue noire, le sol salin, la brique cuite et autres choses semblables.",
+          "en": "There is no harm, however, [in water being changed] by earth, black mud, salty soil, baked brick and the like."
+        }
+      ]
+    },
+    {
+      "id": "souillures",
+      "title": {
+        "ar": "إزالة النجاسة",
+        "fr": "Enlever les souillures",
+        "en": "Removing filth"
+      },
+      "paragraphs": [
+        {
+          "ar": "إِذَا تَعَيَّنَتِ النَّجَاسَةُ غُسِلَ مَحَلُّهَا، فَإِنِ الْتَبَسَتْ غُسِلَ الثَّوْبُ كُلُّهُ.",
+          "fr": "Si l'endroit de la souillure est connu, on lave cet endroit ; s'il est incertain, on lave le vêtement en entier.",
+          "en": "If the location of the filth is known, that place is washed; if it is uncertain, the whole garment is washed."
+        },
+        {
+          "ar": "وَمَنْ شَكَّ فِي إِصَابَةِ النَّجَاسَةِ نَضَحَ، وَإِنْ أَصَابَهُ شَيْءٌ شَكَّ فِي نَجَاسَتِهِ فَلَا نَضْحَ عَلَيْهِ.",
+          "fr": "Celui qui doute qu'une souillure l'ait atteint asperge [l'endroit] d'eau ; mais si quelque chose l'a atteint et qu'il doute que ce soit impur, il n'a pas à asperger.",
+          "en": "Whoever doubts whether filth has touched him sprinkles [the place] with water; but if something touches him and he doubts whether it is impure, he need not sprinkle."
+        },
+        {
+          "ar": "وَمَنْ تَذَكَّرَ النَّجَاسَةَ وَهُوَ فِي الصَّلَاةِ قَطَعَ، إِلَّا أَنْ يَخَافَ خُرُوجَ الْوَقْتِ. وَمَنْ صَلَّى بِهَا نَاسِيًا وَتَذَكَّرَ بَعْدَ السَّلَامِ أَعَادَ فِي الْوَقْتِ.",
+          "fr": "Celui qui se souvient de la souillure pendant la prière l'interrompt, sauf s'il craint que l'heure ne passe. Celui qui a prié avec elle par oubli et s'en souvient après le salut refait la prière tant que son heure n'est pas passée.",
+          "en": "Whoever remembers the filth while in prayer breaks it off, unless he fears the time will run out. Whoever prayed with it forgetfully and remembers after the salām repeats the prayer within its time."
+        }
+      ]
+    },
+    {
+      "id": "obligations-ablutions",
+      "title": {
+        "ar": "فرائض الوضوء",
+        "fr": "Les obligations des ablutions",
+        "en": "The obligatory acts of wuḍūʾ"
+      },
+      "paragraphs": [
+        {
+          "ar": "فَرَائِضُ الْوُضُوءِ سَبْعٌ: النِّيَّةُ، وَغَسْلُ الْوَجْهِ، وَغَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَمَسْحُ الرَّأْسِ، وَغَسْلُ الرِّجْلَيْنِ إِلَى الْكَعْبَيْنِ، وَالدَّلْكُ، وَالْفَوْرُ.",
+          "fr": "Les obligations (farāʾiḍ) des ablutions sont au nombre de sept : l'intention ; laver le visage ; laver les mains jusqu'aux coudes ; essuyer la tête ; laver les pieds jusqu'aux chevilles ; frotter les membres ; et la continuité (accomplir les ablutions sans interruption).",
+          "en": "The obligatory acts (farāʾiḍ) of wuḍūʾ are seven: the intention; washing the face; washing the arms up to the elbows; wiping the head; washing the feet up to the ankles; rubbing the limbs; and continuity (doing it without interruption)."
+        }
+      ]
+    },
+    {
+      "id": "sunan-ablutions",
+      "title": {
+        "ar": "سنن الوضوء",
+        "fr": "Les sunna des ablutions",
+        "en": "The sunnas of wuḍūʾ"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسُنَنُهُ: غَسْلُ الْيَدَيْنِ إِلَى الْكُوعَيْنِ عِنْدَ الشُّرُوعِ، وَالْمَضْمَضَةُ، وَالِاسْتِنْشَاقُ، وَالِاسْتِنْثَارُ، وَرَدُّ مَسْحِ الرَّأْسِ، وَمَسْحُ الْأُذُنَيْنِ، وَتَجْدِيدُ الْمَاءِ لَهُمَا، وَالتَّرْتِيبُ بَيْنَ الْفَرَائِضِ.",
+          "fr": "Ses sunna sont : laver les mains jusqu'aux poignets au début ; se rincer la bouche ; aspirer l'eau par le nez ; la rejeter ; ramener les mains en essuyant la tête ; essuyer les oreilles ; reprendre de l'eau neuve pour elles ; et respecter l'ordre entre les obligations.",
+          "en": "Its sunnas are: washing the hands up to the wrists at the start; rinsing the mouth; drawing water into the nose; blowing it out; bringing the hands back when wiping the head; wiping the ears; taking fresh water for them; and keeping the order between the obligatory acts."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ فَرْضًا مِنْ أَعْضَائِهِ، فَإِنْ تَذَكَّرَهُ بِالْقُرْبِ فَعَلَهُ وَمَا بَعْدَهُ، وَإِنْ طَالَ فَعَلَهُ وَحْدَهُ، وَأَعَادَ مَا صَلَّى قَبْلَهُ. وَإِنْ تَرَكَ سُنَّةً فَعَلَهَا، وَلَا يُعِيدُ الصَّلَاةَ.",
+          "fr": "Celui qui a oublié de laver un membre obligatoire : s'il s'en souvient peu après, il le lave ainsi que ce qui suit ; si le temps est long, il le lave seul et refait les prières accomplies auparavant. S'il a omis une sunna, il l'accomplit et ne refait pas la prière.",
+          "en": "Whoever forgets an obligatory limb: if he remembers soon after, he washes it and what comes after it; if a long time has passed, he washes it alone and repeats the prayers he performed before. If he left out a sunna, he does it and does not repeat the prayer."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ لُمْعَةً غَسَلَهَا وَحْدَهَا بِنِيَّةٍ، وَإِنْ صَلَّى قَبْلَ ذَلِكَ أَعَادَ.",
+          "fr": "Celui qui a oublié une petite partie [non lavée] la lave seule avec intention ; s'il a prié avant cela, il refait la prière.",
+          "en": "Whoever misses a small dry patch washes it alone with intention; if he prayed before that, he repeats the prayer."
+        },
+        {
+          "ar": "وَمَنْ تَذَكَّرَ الْمَضْمَضَةَ وَالِاسْتِنْشَاقَ بَعْدَ أَنْ شَرَعَ فِي الْوَجْهِ فَلَا يَرْجِعُ إِلَيْهِمَا حَتَّى يُتِمَّ وُضُوءَهُ.",
+          "fr": "Celui qui se souvient du rinçage de la bouche et du nez après avoir commencé le visage n'y revient qu'après avoir terminé ses ablutions.",
+          "en": "Whoever remembers rinsing the mouth and nose after beginning the face does not go back to them until he has completed his wuḍūʾ."
+        }
+      ]
+    },
+    {
+      "id": "merites-ablutions",
+      "title": {
+        "ar": "فضائل الوضوء",
+        "fr": "Les actes méritoires des ablutions",
+        "en": "The meritorious acts of wuḍūʾ"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَفَضَائِلُهُ: التَّسْمِيَةُ، وَالسِّوَاكُ، وَالزَّائِدُ عَلَى الْغَسْلَةِ الْأُولَى فِي الْوَجْهِ وَالْيَدَيْنِ، وَالْبُدَاءَةُ بِمُقَدَّمِ الرَّأْسِ، وَتَرْتِيبُ السُّنَنِ، وَقِلَّةُ الْمَاءِ عَلَى الْعُضْوِ، وَتَقْدِيمُ الْيُمْنَى عَلَى الْيُسْرَى.",
+          "fr": "Ses actes méritoires (faḍāʾil) sont : dire « Bismillah » ; utiliser le siwāk ; laver une deuxième et une troisième fois le visage et les mains ; commencer [l'essuyage] par l'avant de la tête ; respecter l'ordre des sunna ; utiliser peu d'eau sur chaque membre ; et commencer par la droite avant la gauche.",
+          "en": "Its meritorious acts (faḍāʾil) are: saying “Bismillah”; using the siwāk; washing the face and arms more than once; beginning [the wiping] at the front of the head; keeping the order of the sunnas; using little water on each limb; and doing the right before the left."
+        },
+        {
+          "ar": "وَيَجِبُ تَخْلِيلُ أَصَابِعِ الْيَدَيْنِ، وَيُسْتَحَبُّ فِي أَصَابِعِ الرِّجْلَيْنِ. وَيَجِبُ تَخْلِيلُ اللِّحْيَةِ الْخَفِيفَةِ فِي الْوُضُوءِ دُونَ الْكَثِيفَةِ، وَيَجِبُ تَخْلِيلُهَا فِي الْغُسْلِ وَلَوْ كَانَتْ كَثِيفَةً.",
+          "fr": "Il est obligatoire de faire passer l'eau entre les doigts des mains, et recommandé de le faire entre les orteils. Il est obligatoire de faire pénétrer l'eau dans une barbe clairsemée lors des ablutions, mais pas dans une barbe épaisse ; lors du grand lavage (ghusl), c'est obligatoire même si elle est épaisse.",
+          "en": "It is obligatory to pass water between the fingers, and recommended between the toes. It is obligatory to work water through a thin beard in wuḍūʾ, but not a thick one; in ghusl it is obligatory even if the beard is thick."
+        }
+      ]
+    },
+    {
+      "id": "annulatifs",
+      "title": {
+        "ar": "نواقض الوضوء",
+        "fr": "Ce qui annule les ablutions",
+        "en": "What breaks wuḍūʾ"
+      },
+      "paragraphs": [
+        {
+          "ar": "نَوَاقِضُ الْوُضُوءِ أَحْدَاثٌ وَأَسْبَابٌ. فَالْأَحْدَاثُ: الْبَوْلُ، وَالْغَائِطُ، وَالرِّيحُ، وَالْمَذْيُ، وَالْوَدْيُ.",
+          "fr": "Ce qui annule les ablutions se divise en faits impurs (aḥdāth) et en causes (asbāb). Les faits impurs sont : l'urine, les selles, les gaz, le liquide prostatique (madhy) et le liquide blanc épais qui suit la miction (wadī).",
+          "en": "What breaks wuḍūʾ is of two kinds: ritual impurities (aḥdāth) and causes (asbāb). The impurities are: urine, faeces, wind, pre-seminal fluid (madhy) and the thick white fluid that follows urination (wadī)."
+        },
+        {
+          "ar": "وَالْأَسْبَابُ: النَّوْمُ الثَّقِيلُ، وَالْإِغْمَاءُ، وَالسُّكْرُ، وَالْجُنُونُ، وَالْقُبْلَةُ، وَلَمْسُ الْمَرْأَةِ إِنْ قَصَدَ اللَّذَّةَ أَوْ وَجَدَهَا، وَمَسُّ الذَّكَرِ بِبَاطِنِ الْكَفِّ أَوْ بِبَاطِنِ الْأَصَابِعِ.",
+          "fr": "Les causes sont : le sommeil profond, l'évanouissement, l'ivresse, la folie, le baiser, le fait de toucher une femme si l'on recherche le plaisir ou qu'on le ressent, et le fait de toucher son sexe avec l'intérieur de la paume ou des doigts.",
+          "en": "The causes are: deep sleep, fainting, intoxication, insanity, kissing, touching a woman if one intends pleasure or feels it, and touching the penis with the inside of the palm or the inside of the fingers."
+        },
+        {
+          "ar": "وَمَنْ شَكَّ فِي حَدَثٍ وَجَبَ عَلَيْهِ الْوُضُوءُ، إِلَّا أَنْ يَكُونَ مُوَسْوَسًا فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui doute d'avoir perdu ses ablutions doit les refaire, sauf s'il est sujet aux doutes obsessionnels (muwaswas) : il n'a alors rien à faire.",
+          "en": "Whoever doubts whether he has broken his wuḍūʾ must renew it, unless he suffers from obsessive doubts (waswasa), in which case nothing is required of him."
+        },
+        {
+          "ar": "وَيَجِبُ عَلَيْهِ غَسْلُ الذَّكَرِ كُلِّهِ مِنَ الْمَذْيِ، وَلَا يَغْسِلُ الْأُنْثَيَيْنِ. وَالْمَذْيُ هُوَ الْمَاءُ الْخَارِجُ عِنْدَ الشَّهْوَةِ الصُّغْرَى بِتَفَكُّرٍ أَوْ نَظَرٍ أَوْ غَيْرِهِ.",
+          "fr": "Il doit laver tout le pénis après l'émission de madhy, sans laver les testicules. Le madhy est le liquide qui sort lors d'une excitation légère, provoquée par une pensée, un regard ou autre.",
+          "en": "He must wash the whole penis after madhy, but not the testicles. Madhy is the fluid that comes out with mild arousal, caused by thought, looking or the like."
+        }
+      ]
+    },
+    {
+      "id": "interdit-sans-ablutions",
+      "title": {
+        "ar": "ما يحرم على غير المتوضئ",
+        "fr": "Ce qui est interdit sans ablutions",
+        "en": "What is forbidden without wuḍūʾ"
+      },
+      "paragraphs": [
+        {
+          "ar": "لَا يَحِلُّ لِغَيْرِ الْمُتَوَضِّئِ صَلَاةٌ، وَلَا طَوَافٌ، وَلَا مَسُّ نُسْخَةِ الْقُرْآنِ الْعَظِيمِ وَلَا جِلْدِهَا، لَا بِيَدِهِ وَلَا بِعُودٍ وَنَحْوِهِ، إِلَّا الْجُزْءَ مِنْهَا الْمُتَعَلَّمَ فِيهِ.",
+          "fr": "Il n'est pas permis à celui qui n'a pas ses ablutions de prier, de faire les circumambulations (ṭawāf), ni de toucher un exemplaire du Coran sublime ou sa reliure, ni avec la main, ni avec un bâton ou autre, sauf la partie dans laquelle on étudie.",
+          "en": "It is not permitted for one without wuḍūʾ to pray, perform ṭawāf, or touch a copy of the mighty Qurʾān or its cover, whether with the hand or with a stick or the like, except for the portion of it one is studying from."
+        },
+        {
+          "ar": "وَلَا مَسُّ لَوْحِ الْقُرْآنِ الْعَظِيمِ عَلَى غَيْرِ الْوُضُوءِ، إِلَّا لِمُتَعَلِّمٍ فِيهِ أَوْ مُعَلِّمٍ يُصَحِّحُهُ. وَالصَّبِيُّ فِي مَسِّ الْقُرْآنِ كَالْكَبِيرِ، وَالْإِثْمُ عَلَى مُنَاوِلِهِ لَهُ.",
+          "fr": "Il n'est pas permis non plus de toucher la tablette où est écrit le Coran sans ablutions, sauf pour l'élève qui y apprend ou le maître qui la corrige. L'enfant est comme l'adulte pour ce qui est de toucher le Coran, et le péché revient à celui qui le lui tend.",
+          "en": "Nor may one touch a Qurʾān writing-board without wuḍūʾ, except a student learning from it or a teacher correcting it. A child is like an adult regarding touching the Qurʾān, and the sin is on whoever hands it to him."
+        },
+        {
+          "ar": "وَمَنْ صَلَّى بِغَيْرِ وُضُوءٍ عَامِدًا فَهُوَ كَافِرٌ، وَالْعِيَاذُ بِاللَّهِ.",
+          "fr": "Celui qui prie volontairement sans ablutions est un mécréant ; qu'Allah nous en préserve.",
+          "en": "Whoever deliberately prays without wuḍūʾ is a disbeliever; we seek refuge in Allah."
+        }
+      ]
+    },
+    {
+      "id": "causes-ghusl",
+      "title": {
+        "ar": "موجبات الغسل",
+        "fr": "Ce qui rend le grand lavage obligatoire",
+        "en": "What makes ghusl obligatory"
+      },
+      "paragraphs": [
+        {
+          "ar": "يَجِبُ الْغُسْلُ مِنْ ثَلَاثَةِ أَشْيَاءَ: الْجَنَابَةِ، وَالْحَيْضِ، وَالنِّفَاسِ.",
+          "fr": "Le grand lavage (ghusl) est obligatoire pour trois choses : l'état d'impureté majeure (janāba), les menstrues et les lochies.",
+          "en": "Ghusl is obligatory for three things: major ritual impurity (janāba), menstruation and post-natal bleeding."
+        },
+        {
+          "ar": "فَالْجَنَابَةُ قِسْمَانِ: أَحَدُهُمَا خُرُوجُ الْمَنِيِّ بِلَذَّةٍ مُعْتَادَةٍ فِي نَوْمٍ أَوْ يَقَظَةٍ، بِجِمَاعٍ أَوْ غَيْرِهِ. وَالثَّانِي: مَغِيبُ الْحَشَفَةِ فِي الْفَرْجِ.",
+          "fr": "La janāba est de deux sortes : la première est l'émission de sperme avec le plaisir habituel, pendant le sommeil ou l'éveil, par un rapport sexuel ou autrement ; la seconde est la pénétration du gland dans le sexe.",
+          "en": "Janāba is of two kinds: the first is the emission of semen with normal pleasure, asleep or awake, through intercourse or otherwise; the second is the disappearance of the head of the penis into the private part."
+        },
+        {
+          "ar": "وَمَنْ رَأَى فِي مَنَامِهِ كَأَنَّهُ يُجَامِعُ وَلَمْ يَخْرُجْ مِنْهُ مَنِيٌّ فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui rêve qu'il a un rapport sexuel sans qu'il y ait émission de sperme n'a rien à faire.",
+          "en": "Whoever dreams that he is having intercourse but no semen comes out has nothing to do."
+        },
+        {
+          "ar": "وَمَنْ وَجَدَ فِي ثَوْبِهِ مَنِيًّا يَابِسًا لَا يَدْرِي مَتَى أَصَابَهُ، اغْتَسَلَ وَأَعَادَ مَا صَلَّى مِنْ آخِرِ نَوْمَةٍ نَامَهَا فِيهِ.",
+          "fr": "Celui qui trouve sur son vêtement du sperme séché sans savoir quand il l'a atteint fait le grand lavage et refait les prières accomplies depuis le dernier sommeil pris dans ce vêtement.",
+          "en": "Whoever finds dried semen on his garment without knowing when it got there performs ghusl and repeats the prayers he has prayed since the last time he slept in it."
+        }
+      ]
+    },
+    {
+      "id": "obligations-ghusl",
+      "title": {
+        "ar": "فرائض الغسل",
+        "fr": "Les obligations du grand lavage",
+        "en": "The obligatory acts of ghusl"
+      },
+      "paragraphs": [
+        {
+          "ar": "فَرَائِضُ الْغُسْلِ: النِّيَّةُ عِنْدَ الشُّرُوعِ، وَالْفَوْرُ، وَالدَّلْكُ، وَالْعُمُومُ.",
+          "fr": "Les obligations du grand lavage sont : l'intention au début, la continuité, le frottement et le fait que l'eau atteigne tout le corps.",
+          "en": "The obligatory acts of ghusl are: the intention at the start, continuity, rubbing, and covering the whole body."
+        }
+      ]
+    },
+    {
+      "id": "sunan-ghusl",
+      "title": {
+        "ar": "سنن الغسل",
+        "fr": "Les sunna du grand lavage",
+        "en": "The sunnas of ghusl"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسُنَنُهُ: غَسْلُ الْيَدَيْنِ إِلَى الْكُوعَيْنِ كَالْوُضُوءِ، وَالْمَضْمَضَةُ، وَالِاسْتِنْشَاقُ، وَالِاسْتِنْثَارُ، وَغَسْلُ صِمَاخِ الْأُذُنِ، وَهِيَ الثُّقْبَةُ الدَّاخِلَةُ فِي الرَّأْسِ. وَأَمَّا صَحْفَةُ الْأُذُنِ فَيَجِبُ غَسْلُ ظَاهِرِهَا وَبَاطِنِهَا.",
+          "fr": "Ses sunna sont : laver les mains jusqu'aux poignets comme pour les ablutions, se rincer la bouche, aspirer l'eau par le nez, la rejeter, et laver le conduit de l'oreille, c'est-à-dire l'orifice qui pénètre dans la tête. Quant au pavillon de l'oreille, il est obligatoire d'en laver l'extérieur et l'intérieur.",
+          "en": "Its sunnas are: washing the hands up to the wrists as in wuḍūʾ, rinsing the mouth, drawing water into the nose, blowing it out, and washing the ear canal, which is the opening that goes into the head. As for the outer ear, washing its outside and inside is obligatory."
+        }
+      ]
+    },
+    {
+      "id": "merites-ghusl",
+      "title": {
+        "ar": "فضائل الغسل",
+        "fr": "Les actes méritoires du grand lavage",
+        "en": "The meritorious acts of ghusl"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَفَضَائِلُهُ: الْبِدَايَةُ بِغَسْلِ النَّجَاسَةِ، ثُمَّ الذَّكَرِ فَيَنْوِي عِنْدَهُ، ثُمَّ أَعْضَاءِ الْوُضُوءِ مَرَّةً مَرَّةً، ثُمَّ أَعْلَى جَسَدِهِ، وَتَثْلِيثُ غُسْلِ الرَّأْسِ، وَتَقْدِيمُ شِقِّ جَسَدِهِ الْأَيْمَنِ، وَتَقْلِيلُ الْمَاءِ عَلَى الْأَعْضَاءِ.",
+          "fr": "Ses actes méritoires sont : commencer par laver la souillure, puis le sexe, en formulant l'intention à ce moment ; puis laver les membres des ablutions une fois chacun ; puis le haut du corps ; laver la tête trois fois ; commencer par le côté droit du corps ; et utiliser peu d'eau sur les membres.",
+          "en": "Its meritorious acts are: beginning by washing off any filth, then the private part, making the intention at that point; then the limbs of wuḍūʾ once each; then the upper body; washing the head three times; beginning with the right side of the body; and using little water on the limbs."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ لُمْعَةً أَوْ عُضْوًا مِنْ غُسْلِهِ، بَادَرَ إِلَى غَسْلِهِ حِينَ تَذَكُّرِهِ وَلَوْ بَعْدَ شَهْرٍ، وَأَعَادَ مَا صَلَّى قَبْلَهُ. وَإِنْ أَخَّرَهُ بَعْدَ ذِكْرِهِ بَطَلَ غُسْلُهُ.",
+          "fr": "Celui qui a oublié une petite partie ou un membre lors de son grand lavage s'empresse de le laver dès qu'il s'en souvient, même un mois plus tard, et refait les prières accomplies auparavant. S'il tarde après s'en être souvenu, son grand lavage est annulé.",
+          "en": "Whoever forgets a small patch or a limb in his ghusl hastens to wash it as soon as he remembers, even a month later, and repeats the prayers he prayed before. If he delays after remembering, his ghusl becomes invalid."
+        },
+        {
+          "ar": "فَإِنْ كَانَ فِي أَعْضَاءِ الْوُضُوءِ وَصَادَفَهُ غَسْلُ الْوُضُوءِ أَجْزَأَهُ.",
+          "fr": "Si la partie oubliée fait partie des membres des ablutions et qu'elle a été lavée lors d'ablutions [faites entre-temps], cela suffit.",
+          "en": "If the missed part is among the limbs of wuḍūʾ and it was washed in a wuḍūʾ [made in the meantime], that suffices."
+        }
+      ]
+    },
+    {
+      "id": "interdit-junub",
+      "title": {
+        "ar": "ما يحرم على الجنب",
+        "fr": "Ce qui est interdit en état de janāba",
+        "en": "What is forbidden in a state of janāba"
+      },
+      "paragraphs": [
+        {
+          "ar": "لَا يَحِلُّ لِلْجُنُبِ دُخُولُ الْمَسْجِدِ، وَلَا قِرَاءَةُ الْقُرْآنِ إِلَّا الْآيَةَ وَنَحْوَهَا لِلتَّعَوُّذِ وَنَحْوِهِ.",
+          "fr": "Il n'est pas permis à la personne en état de janāba d'entrer dans la mosquée, ni de réciter le Coran, sauf un verset ou à peu près, pour demander protection ou dans un but semblable.",
+          "en": "It is not permitted for a person in janāba to enter the mosque, nor to recite the Qurʾān, except for a verse or so, recited to seek protection or for a similar purpose."
+        },
+        {
+          "ar": "وَلَا يَجُوزُ لِمَنْ لَا يَقْدِرُ عَلَى الْمَاءِ الْبَارِدِ أَنْ يَأْتِيَ زَوْجَتَهُ حَتَّى يُعِدَّ الْآلَةَ، إِلَّا أَنْ يَحْتَلِمَ فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Il n'est pas permis à celui qui ne supporte pas l'eau froide d'avoir des rapports avec son épouse avant d'avoir préparé de quoi [chauffer l'eau] ; s'il a une pollution nocturne, il n'a rien à se reprocher.",
+          "en": "It is not permitted for one who cannot bear cold water to have intercourse with his wife until he has prepared the means [of heating water]; if he has a wet dream, there is no blame on him."
+        }
+      ]
+    }
+  ]
+}

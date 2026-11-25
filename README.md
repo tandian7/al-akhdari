@@ -1,80 +1,71 @@
-# Matn Al-Akhdari — Android Only
+# Matn al-Akhdari — متن الأخضري
 
-## Description
+Application web de lecture du **متن الأخضري في العبادات على مذهب الإمام مالك**, traité de fiqh malikite d'Abū Zayd ʿAbd al-Raḥmān al-Akhḍarī (m. 983 H), en **arabe** avec traductions **française** et **anglaise**.
 
-### Français
+Web app for reading the *Matn al-Akhdari* (Maliki fiqh of worship) in Arabic with French and English translations.
 
-Application Flutter Android pour la lecture du **متن الأخضري في العبادات على مذهب الإمام مالك**, traité de fiqh malékite de `Abū Zayd ʿAbd al-Raḥmān al-Akhḍarī` (d. 983 h.).
+## Fonctionnalités
 
-### العربية
+- Texte arabe vocalisé, corrigé (voir plus bas), découpé en 9 chapitres et 50 sections.
+- Traductions française et anglaise alignées paragraphe par paragraphe (163 paragraphes numérotés).
+- Cinq modes d'affichage : arabe + français, arabe + anglais, arabe seul, français seul, anglais seul. Sur grand écran, les deux langues sont côte à côte.
+- Interface en français, anglais ou arabe (mise en page de droite à gauche).
+- Réglages enregistrés dans le navigateur : taille du texte, voyelles (tashkīl) affichées ou masquées, thème sombre ou clair.
+- Sommaire des sections avec suivi de lecture, lien direct vers chaque paragraphe (cliquer sur son numéro).
+- Site entièrement statique : aucun serveur nécessaire.
 
-تطبيق Flutter للأندرويد لقراءة **متن الأخضري في العبادات على مذهب الإمام مالك**، معالجة فقه مالكي لـ `أبو زيد عبد الرحمن الأخضري` (توفي 983 هـ).
+## Outils
 
-### English
+- [Next.js](https://nextjs.org/) 16 (App Router) en export statique, React 19, TypeScript.
+- Polices Amiri et Inter auto-hébergées via Fontsource.
+- Déploiement automatique sur GitHub Pages (`.github/workflows/deploy.yml`).
 
-Flutter Android application for reading **Matn Al-Akhdari on Worship according to the Madhhab of Imam Malik**, a Maliki fiqh treatise by `Abū Zayd ʿAbd al-Raḥmān al-Akhḍarī` (d. 983 AH).
+## Développement
 
-## Plateforme
-
-Ce dépôt est maintenu pour **Android uniquement**.
-
-## UI/UX
-
-- Design Midnight & Gold avec mode sombre par défaut.
-- Rendu de texte avancé avec surlignage automatique et marqueurs manuels.
-- Navigation hybride des sous-sections avec scrollspy.
-- Localisation FR / AR / EN.
+```bash
+npm install
+npm run dev          # http://localhost:3000
+npm run check:data   # vérifie que chaque paragraphe a ses 3 langues
+npm run build        # génère le site statique dans out/
+```
 
 ## Structure
 
 ```
-matn_al_akhdari/
-├── pubspec.yaml
-├── assets/data/book.json
-└── lib/
-    ├── main.dart
-    ├── l10n/app_strings.dart
-    ├── models/
-    │   ├── chapter.dart
-    │   └── bookmark.dart
-    ├── services/
-    │   ├── arabic_text.dart
-    │   ├── book_service.dart
-    │   ├── storage_service.dart
-    │   ├── bookmarks_provider.dart
-    │   ├── highlights_provider.dart
-    │   └── settings_provider.dart
-    ├── theme/app_theme.dart
-    ├── widgets/
-    │   ├── glass_bottom_nav.dart
-    │   └── highlighted_arabic_text.dart
-    └── screens/
-        ├── home_screen.dart
-        ├── chapters_screen.dart
-        ├── reader_screen.dart
-        ├── bookmarks_screen.dart
-        └── settings_screen.dart
+data/chapters/       texte : un fichier JSON par chapitre (ar, fr, en)
+lib/                 chargement du livre, chaînes de l'interface, réglages
+components/          en-tête, panneau de réglages, lecteur
+app/                 pages : accueil, chapitres, à propos
+scripts/             vérification des données
 ```
 
-## Installation
+Chaque chapitre a la forme suivante :
 
-```bash
-tar -xzf matn_al_akhdari_v2.tar.gz
-cd matn_al_akhdari
-flutter create . --org com.example --project-name matn_al_akhdari
-flutter pub get
-flutter run
+```json
+{
+  "id": "purification",
+  "number": 2,
+  "title": { "ar": "…", "fr": "…", "en": "…" },
+  "sections": [
+    {
+      "id": "eau",
+      "title": { "ar": "…", "fr": "…", "en": "…" },
+      "paragraphs": [{ "ar": "…", "fr": "…", "en": "…" }]
+    }
+  ]
+}
 ```
 
-## Dépendances
+Pour ajouter une langue plus tard, il suffit d'ajouter sa clé à chaque objet et de l'enregistrer dans `lib/book.ts`, `lib/i18n.ts` et le panneau de réglages.
 
-| Paquet | Rôle |
-|---|---|
-| `provider` | State management |
-| `shared_preferences` | Persistance locale |
-| `google_fonts` | Polices Amiri et Inter |
-| `intl` + `flutter_localizations` | Localisation |
+## Mise en ligne (GitHub Pages)
 
-## Options de configuration
+1. Dans le dépôt : **Settings → Pages → Source : GitHub Actions**.
+2. Chaque push sur `main` construit et publie le site à l'adresse `https://<utilisateur>.github.io/akhdari/`.
 
-- Mode sombre, taille de police, diacritiques, surlignage automatique, rester éveillé, langue.
+## Texte et traductions
+
+- **Texte arabe** : édition Muḥammad ʿAlī Ṣubayḥ (Le Caire), version numérique d'al-Maktaba al-Shāmila / Turath (livre n° 9548), relue et corrigée à partir de l'édition de la Mahdara. Corrections principales : la phrase incomplète sur le passage de l'eau entre les doigts (« وَيَجِبُ تَخْلِيلُ أَصَابِعِ الْيَدَيْنِ، وَيُسْتَحَبُّ فِي أَصَابِعِ الرِّجْلَيْنِ »), le fāʾ manquant dans « فَالْأَفْضَلُ لَكُمْ », une trentaine de fautes de vocalisation, et les coupures de lignes de l'édition imprimée. Les titres des sections ont été ajoutés pour la lecture.
+- **Traductions** : nouvelles traductions faites pour ce projet. Elles doivent encore être relues par une personne qualifiée en fiqh malikite.
+
+L'ancienne application Flutter (Android) reste disponible dans l'historique Git.

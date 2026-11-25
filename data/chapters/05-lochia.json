@@ -1,0 +1,31 @@
+{
+  "id": "lochies",
+  "number": 5,
+  "title": {
+    "ar": "فصل في النفاس",
+    "fr": "Les lochies (nifās)",
+    "en": "Post-natal bleeding (nifās)"
+  },
+  "sections": [
+    {
+      "id": "regles",
+      "title": {
+        "ar": "أحكام النفاس",
+        "fr": "Les règles des lochies",
+        "en": "The rulings of post-natal bleeding"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَالنِّفَاسُ كَالْحَيْضِ فِي مَنْعِهِ، وَأَكْثَرُهُ سِتُّونَ يَوْمًا.",
+          "fr": "Les lochies sont comme les menstrues pour ce qu'elles interdisent. Leur durée maximale est de soixante jours.",
+          "en": "Post-natal bleeding is like menstruation in what it prevents. Its maximum is sixty days."
+        },
+        {
+          "ar": "فَإِذَا انْقَطَعَ الدَّمُ قَبْلَهَا، وَلَوْ فِي يَوْمِ الْوِلَادَةِ، اغْتَسَلَتْ وَصَلَّتْ. فَإِذَا عَاوَدَهَا الدَّمُ، فَإِنْ كَانَ بَيْنَهُمَا خَمْسَةَ عَشَرَ يَوْمًا فَأَكْثَرَ كَانَ الثَّانِي حَيْضًا، وَإِلَّا ضُمَّ إِلَى الْأَوَّلِ وَكَانَ مِنْ تَمَامِ النِّفَاسِ.",
+          "fr": "Si le sang s'arrête avant ce terme, même le jour de l'accouchement, elle fait le grand lavage et prie. Si le sang revient : s'il y a quinze jours ou plus entre les deux, le second écoulement est considéré comme des menstrues ; sinon, il est rattaché au premier et fait partie des lochies.",
+          "en": "If the blood stops before that, even on the day of birth, she performs ghusl and prays. If the blood returns: if there are fifteen days or more between them, the second is menstruation; otherwise it is joined to the first and counts as part of the post-natal bleeding."
+        }
+      ]
+    }
+  ]
+}

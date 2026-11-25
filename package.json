@@ -1,0 +1,26 @@
+{
+  "name": "matn-al-akhdari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Matn al-Akhdari — texte arabe avec traductions française et anglaise.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "check:data": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19.3.2",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5"
+  }
+}

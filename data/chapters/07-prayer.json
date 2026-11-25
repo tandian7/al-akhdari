@@ -1,0 +1,246 @@
+{
+  "id": "priere",
+  "number": 7,
+  "title": {
+    "ar": "فصل في شروط الصلاة",
+    "fr": "Les conditions de la prière",
+    "en": "The conditions of prayer"
+  },
+  "sections": [
+    {
+      "id": "conditions",
+      "title": {
+        "ar": "شروط الصلاة",
+        "fr": "Les conditions de la prière",
+        "en": "The conditions of prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَشُرُوطُ الصَّلَاةِ: طَهَارَةُ الْحَدَثِ، وَطَهَارَةُ الْخَبَثِ مِنَ الْبَدَنِ وَالثَّوْبِ وَالْمَكَانِ، وَسَتْرُ الْعَوْرَةِ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَتَرْكُ الْكَلَامِ، وَتَرْكُ الْأَفْعَالِ الْكَثِيرَةِ.",
+          "fr": "Les conditions de la prière sont : être pur de l'impureté rituelle ; être pur des souillures sur le corps, le vêtement et le lieu ; couvrir sa ʿawra ; se tourner vers la qibla ; s'abstenir de parler ; et s'abstenir de gestes nombreux.",
+          "en": "The conditions of prayer are: purity from ritual impurity; purity from filth on the body, clothing and place; covering the ʿawra; facing the qibla; refraining from speech; and refraining from excessive movement."
+        },
+        {
+          "ar": "وَعَوْرَةُ الرَّجُلِ مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ، وَالْمَرْأَةُ كُلُّهَا عَوْرَةٌ مَا عَدَا الْوَجْهَ وَالْكَفَّيْنِ. وَتُكْرَهُ الصَّلَاةُ فِي السَّرَاوِيلِ، إِلَّا إِذَا كَانَ فَوْقَهَا شَيْءٌ.",
+          "fr": "La ʿawra de l'homme est ce qui se trouve entre le nombril et le genou ; la femme est entièrement ʿawra, à l'exception du visage et des mains. Il est blâmable de prier en simple pantalon, sauf s'il y a quelque chose par-dessus.",
+          "en": "A man's ʿawra is what is between the navel and the knee; a woman is entirely ʿawra except for the face and hands. Praying in trousers alone is disliked unless something is worn over them."
+        },
+        {
+          "ar": "وَمَنْ تَنَجَّسَ ثَوْبُهُ وَلَمْ يَجِدْ ثَوْبًا غَيْرَهُ، وَلَمْ يَجِدْ مَاءً يَغْسِلُهُ بِهِ، أَوْ لَمْ يَكُنْ عِنْدَهُ مَا يَلْبَسُ حَتَّى يَغْسِلَهُ، وَخَافَ خُرُوجَ الْوَقْتِ، صَلَّى بِنَجَاسَتِهِ.",
+          "fr": "Celui dont le vêtement est souillé, qui n'en trouve pas d'autre ni d'eau pour le laver, ou qui n'a rien à porter le temps de le laver, et qui craint que l'heure ne passe, prie avec cette souillure.",
+          "en": "Whoever's garment becomes impure, who finds no other garment nor water to wash it, or has nothing to wear while washing it, and fears the time will pass, prays with the impurity."
+        },
+        {
+          "ar": "وَلَا يَحِلُّ تَأْخِيرُ الصَّلَاةِ لِعَدَمِ الطَّهَارَةِ، وَمَنْ فَعَلَ ذَلِكَ فَقَدْ عَصَى رَبَّهُ. وَمَنْ لَمْ يَجِدْ مَا يَسْتُرُ بِهِ عَوْرَتَهُ صَلَّى عُرْيَانًا.",
+          "fr": "Il n'est pas permis de retarder la prière faute de purification ; celui qui le fait a désobéi à son Seigneur. Celui qui ne trouve rien pour couvrir sa ʿawra prie nu.",
+          "en": "It is not permitted to delay the prayer for lack of purification; whoever does so has disobeyed his Lord. Whoever finds nothing to cover his ʿawra prays naked."
+        },
+        {
+          "ar": "وَمَنْ أَخْطَأَ الْقِبْلَةَ أَعَادَ فِي الْوَقْتِ. وَكُلُّ إِعَادَةٍ فِي الْوَقْتِ فَهِيَ فَضِيلَةٌ، وَكُلُّ مَا تُعَادُ مِنْهُ الصَّلَاةُ فِي الْوَقْتِ فَلَا تُعَادُ مِنْهُ الْفَائِتَةُ وَالنَّافِلَةُ.",
+          "fr": "Celui qui s'est trompé de qibla refait la prière tant que son heure n'est pas passée. Toute reprise « dans l'heure » est un acte méritoire, et ce qui oblige à reprendre la prière dans l'heure n'oblige pas à reprendre une prière de rattrapage ni une prière surérogatoire.",
+          "en": "Whoever errs in the direction of the qibla repeats the prayer within its time. Every repetition “within the time” is a meritorious act, and whatever calls for repeating a prayer within its time does not call for repeating a make-up prayer or a voluntary prayer."
+        }
+      ]
+    },
+    {
+      "id": "obligations",
+      "title": {
+        "ar": "فرائض الصلاة",
+        "fr": "Les obligations de la prière",
+        "en": "The obligatory acts of prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "فَرَائِضُ الصَّلَاةِ: نِيَّةُ الصَّلَاةِ الْمُعَيَّنَةِ، وَتَكْبِيرَةُ الْإِحْرَامِ وَالْقِيَامُ لَهَا، وَالْفَاتِحَةُ وَالْقِيَامُ لَهَا، وَالرُّكُوعُ وَالرَّفْعُ مِنْهُ، وَالسُّجُودُ عَلَى الْجَبْهَةِ وَالرَّفْعُ مِنْهُ، وَالِاعْتِدَالُ، وَالطُّمَأْنِينَةُ، وَالتَّرْتِيبُ بَيْنَ فَرَائِضِهَا، وَالسَّلَامُ، وَجُلُوسُهُ الَّذِي يُقَارِنُهُ.",
+          "fr": "Les obligations de la prière sont : l'intention de la prière précise ; le takbīr d'entrée en prière (takbīrat al-iḥrām) et la station debout pour celui-ci ; la Fātiḥa et la station debout pour elle ; l'inclinaison et le relèvement ; la prosternation sur le front et le relèvement ; le redressement complet ; le calme (ṭumaʾnīna) ; l'ordre entre ses obligations ; le salut final ; et la position assise qui l'accompagne.",
+          "en": "The obligatory acts of prayer are: the intention for the specific prayer; the opening takbīr (takbīrat al-iḥrām) and standing for it; the Fātiḥa and standing for it; bowing and rising from it; prostrating on the forehead and rising from it; standing upright; stillness (ṭumaʾnīna); the order between its obligatory acts; the salām; and the sitting that accompanies it."
+        },
+        {
+          "ar": "وَشَرْطُ النِّيَّةِ مُقَارَنَتُهَا لِتَكْبِيرَةِ الْإِحْرَامِ.",
+          "fr": "La condition de l'intention est qu'elle accompagne le takbīr d'entrée en prière.",
+          "en": "The condition of the intention is that it coincides with the opening takbīr."
+        }
+      ]
+    },
+    {
+      "id": "sunan",
+      "title": {
+        "ar": "سنن الصلاة",
+        "fr": "Les sunna de la prière",
+        "en": "The sunnas of prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسُنَّتُهَا: الْإِقَامَةُ، وَالسُّورَةُ الَّتِي بَعْدَ الْفَاتِحَةِ وَالْقِيَامُ لَهَا، وَالسِّرُّ فِيمَا يُسَرُّ فِيهِ، وَالْجَهْرُ فِيمَا يُجْهَرُ فِيهِ، وَ«سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ»، وَكُلُّ تَكْبِيرَةٍ سُنَّةٌ إِلَّا الْأُولَى، وَالتَّشَهُّدَانِ وَالْجُلُوسُ لَهُمَا.",
+          "fr": "Ses sunna sont : l'iqāma ; la sourate qui suit la Fātiḥa et la station debout pour elle ; réciter à voix basse là où c'est prescrit et à voix haute là où c'est prescrit ; dire « Samiʿa Allāhu li-man ḥamidah » ; chaque takbīr, sauf le premier ; les deux tashahhud et la position assise pour eux.",
+          "en": "Its sunnas are: the iqāma; the sūra after the Fātiḥa and standing for it; reciting silently where silence is prescribed and aloud where recitation aloud is prescribed; saying “Samiʿa Allāhu li-man ḥamidah”; every takbīr except the first; and the two tashahhuds and sitting for them."
+        },
+        {
+          "ar": "وَتَقْدِيمُ الْفَاتِحَةِ عَلَى السُّورَةِ، وَالتَّسْلِيمَةُ الثَّانِيَةُ وَالثَّالِثَةُ لِلْمَأْمُومِ، وَالْجَهْرُ بِالتَّسْلِيمَةِ الْوَاجِبَةِ، وَالصَّلَاةُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَالسُّجُودُ عَلَى الْأَنْفِ وَالْكَفَّيْنِ وَالرُّكْبَتَيْنِ وَأَطْرَافِ الْقَدَمَيْنِ.",
+          "fr": "Également : réciter la Fātiḥa avant la sourate ; le deuxième et le troisième salut pour celui qui suit l'imam ; prononcer à voix haute le salut obligatoire ; la prière sur le Messager d'Allah, qu'Allah prie sur lui et le salue ; et se prosterner sur le nez, les mains, les genoux et le bout des pieds.",
+          "en": "Also: reciting the Fātiḥa before the sūra; the second and third salām for the follower; saying the obligatory salām aloud; the prayer upon the Messenger of Allah, may Allah bless him and grant him peace; and prostrating on the nose, hands, knees and the tips of the feet."
+        },
+        {
+          "ar": "وَالسُّتْرَةُ لِغَيْرِ الْمَأْمُومِ، وَأَقَلُّهَا غِلَظُ رُمْحٍ وَطُولُ ذِرَاعٍ، طَاهِرٍ ثَابِتٍ غَيْرِ مُشَوِّشٍ.",
+          "fr": "Et la sutra (objet placé devant soi) pour celui qui ne suit pas un imam : au minimum de l'épaisseur d'une lance et de la longueur d'une coudée, pure, stable et qui ne distrait pas.",
+          "en": "And the sutra (a barrier in front) for one who is not following an imam: at least the thickness of a spear and the length of a forearm, pure, stable and not distracting."
+        }
+      ]
+    },
+    {
+      "id": "merites",
+      "title": {
+        "ar": "فضائل الصلاة",
+        "fr": "Les actes méritoires de la prière",
+        "en": "The meritorious acts of prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَفَضَائِلُهَا: رَفْعُ الْيَدَيْنِ عِنْدَ الْإِحْرَامِ حَتَّى تُقَابِلَا الْأُذُنَيْنِ، وَقَوْلُ الْمَأْمُومِ وَالْفَذِّ: «رَبَّنَا وَلَكَ الْحَمْدُ»، وَالتَّأْمِينُ بَعْدَ الْفَاتِحَةِ لِلْفَذِّ وَالْمَأْمُومِ، وَلَا يَقُولُهَا الْإِمَامُ إِلَّا فِي قِرَاءَةِ السِّرِّ، وَالتَّسْبِيحُ فِي الرُّكُوعِ، وَالدُّعَاءُ فِي السُّجُودِ.",
+          "fr": "Ses actes méritoires sont : lever les mains lors du takbīr d'entrée jusqu'à hauteur des oreilles ; dire « Rabbanā wa laka-l-ḥamd » pour celui qui suit l'imam et celui qui prie seul ; dire « Āmīn » après la Fātiḥa pour celui qui prie seul et celui qui suit l'imam — l'imam ne le dit que dans la récitation à voix basse ; glorifier Allah dans l'inclinaison ; et invoquer dans la prosternation.",
+          "en": "Its meritorious acts are: raising the hands at the opening takbīr to the level of the ears; the follower and the one praying alone saying “Rabbanā wa laka-l-ḥamd”; saying “Āmīn” after the Fātiḥa for the one praying alone and the follower — the imam says it only in silent recitation; glorification in the bowing; and supplication in the prostration."
+        },
+        {
+          "ar": "وَتَطْوِيلُ الْقِرَاءَةِ فِي الصُّبْحِ، وَالظُّهْرُ تَلِيهَا، وَتَقْصِيرُهَا فِي الْعَصْرِ وَالْمَغْرِبِ، وَتَوَسُّطُهَا فِي الْعِشَاءِ. وَتَكُونُ السُّورَةُ الْأُولَى قَبْلَ الثَّانِيَةِ وَأَطْوَلَ مِنْهَا.",
+          "fr": "Allonger la récitation au ṣubḥ, le ẓuhr venant juste après ; la raccourcir au ʿaṣr et au maghrib ; la garder moyenne à la ʿishāʾ. La première sourate [récitée] doit précéder la seconde dans l'ordre du Coran et être plus longue qu'elle.",
+          "en": "Lengthening the recitation in Ṣubḥ, with Ẓuhr close behind it; shortening it in ʿAṣr and Maghrib; and keeping it moderate in ʿIshāʾ. The first sūra should come before the second [in the order of the Qurʾān] and be longer than it."
+        },
+        {
+          "ar": "وَالْهَيْئَةُ الْمَعْلُومَةُ فِي الرُّكُوعِ وَالسُّجُودِ وَالْجُلُوسِ، وَالْقُنُوتُ سِرًّا قَبْلَ الرُّكُوعِ وَبَعْدَ السُّورَةِ فِي ثَانِيَةِ الصُّبْحِ، وَيَجُوزُ بَعْدَ الرُّكُوعِ.",
+          "fr": "Adopter la posture connue dans l'inclinaison, la prosternation et la position assise ; faire le qunūt à voix basse avant l'inclinaison et après la sourate, dans la deuxième unité du ṣubḥ — il est permis aussi après l'inclinaison.",
+          "en": "The known posture in bowing, prostration and sitting; and the qunūt, said silently before the bowing and after the sūra in the second rakʿa of Ṣubḥ — it is also permitted after the bowing."
+        },
+        {
+          "ar": "وَالدُّعَاءُ بَعْدَ التَّشَهُّدِ الثَّانِي، وَيَكُونُ التَّشَهُّدُ الثَّانِي أَطْوَلَ مِنَ الْأَوَّلِ، وَالتَّيَامُنُ بِالسَّلَامِ، وَتَحْرِيكُ السَّبَّابَةِ فِي التَّشَهُّدِ.",
+          "fr": "Invoquer après le second tashahhud, qui doit être plus long que le premier ; tourner la tête vers la droite au salut ; et remuer l'index pendant le tashahhud.",
+          "en": "Supplication after the second tashahhud, which should be longer than the first; turning to the right with the salām; and moving the index finger during the tashahhud."
+        }
+      ]
+    },
+    {
+      "id": "blamables",
+      "title": {
+        "ar": "مكروهات الصلاة",
+        "fr": "Ce qui est blâmable dans la prière",
+        "en": "What is disliked in prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَيُكْرَهُ الِالْتِفَاتُ فِي الصَّلَاةِ، وَتَغْمِيضُ الْعَيْنَيْنِ، وَالْبَسْمَلَةُ وَالتَّعَوُّذُ فِي الْفَرِيضَةِ، وَيَجُوزَانِ فِي النَّفْلِ.",
+          "fr": "Il est blâmable dans la prière de se retourner, de fermer les yeux, et de dire la basmala et la formule de protection (taʿawwudh) dans la prière obligatoire ; elles sont permises dans la prière surérogatoire.",
+          "en": "It is disliked in prayer to turn the head, to close the eyes, and to say the basmala and the taʿawwudh in an obligatory prayer; both are permitted in voluntary prayer."
+        },
+        {
+          "ar": "وَالْوُقُوفُ عَلَى رِجْلٍ وَاحِدَةٍ إِلَّا أَنْ يَطُولَ قِيَامُهُ، وَاقْتِرَانُ رِجْلَيْهِ، وَجَعْلُ دِرْهَمٍ أَوْ غَيْرِهِ فِي فَمِهِ، وَكَذَلِكَ كُلُّ مَا يُشَوِّشُهُ فِي جَيْبِهِ أَوْ كُمِّهِ أَوْ عَلَى ظَهْرِهِ.",
+          "fr": "Également : se tenir sur un seul pied, sauf si la station debout est longue ; coller les pieds l'un contre l'autre ; mettre une pièce ou autre dans sa bouche ; et de même tout ce qui le distrait dans sa poche, sa manche ou sur son dos.",
+          "en": "Also: standing on one foot unless the standing is long; keeping the feet pressed together; putting a coin or anything else in the mouth; and likewise anything in one's pocket, sleeve or on one's back that distracts."
+        },
+        {
+          "ar": "وَالتَّفَكُّرُ فِي أُمُورِ الدُّنْيَا، وَكُلُّ مَا يَشْغَلُهُ عَنِ الْخُشُوعِ فِي الصَّلَاةِ.",
+          "fr": "Et penser aux affaires de ce monde, ainsi que tout ce qui le détourne du recueillement dans la prière.",
+          "en": "And thinking about worldly matters, and anything that distracts him from humility in the prayer."
+        }
+      ]
+    },
+    {
+      "id": "recueillement",
+      "title": {
+        "ar": "الخشوع في الصلاة",
+        "fr": "Le recueillement dans la prière",
+        "en": "Humility in prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "لِلصَّلَاةِ نُورٌ عَظِيمٌ تُشْرِقُ بِهِ قُلُوبُ الْمُصَلِّينَ، وَلَا يَنَالُهُ إِلَّا الْخَاشِعُونَ.",
+          "fr": "La prière possède une immense lumière par laquelle s'illuminent les cœurs de ceux qui prient, et seuls ceux qui sont recueillis l'obtiennent.",
+          "en": "Prayer has an immense light by which the hearts of those who pray shine, and only the humble attain it."
+        },
+        {
+          "ar": "فَإِذَا أَتَيْتَ إِلَى الصَّلَاةِ فَفَرِّغْ قَلْبَكَ مِنَ الدُّنْيَا وَمَا فِيهَا، وَاشْتَغِلْ بِمُرَاقَبَةِ مَوْلَاكَ الَّذِي تُصَلِّي لِوَجْهِهِ، وَاعْتَقِدْ أَنَّ الصَّلَاةَ خُشُوعٌ وَتَوَاضُعٌ لِلَّهِ سُبْحَانَهُ بِالْقِيَامِ وَالرُّكُوعِ وَالسُّجُودِ، وَإِجْلَالٌ وَتَعْظِيمٌ لَهُ بِالتَّكْبِيرِ وَالتَّسْبِيحِ وَالذِّكْرِ.",
+          "fr": "Quand tu viens à la prière, vide ton cœur de ce monde et de ce qu'il contient, et occupe-toi à être conscient de ton Maître, pour la Face de qui tu pries. Sois convaincu que la prière est recueillement et humilité devant Allah, gloire à Lui, par la station debout, l'inclinaison et la prosternation, et qu'elle est révérence et glorification de Lui par le takbīr, le tasbīḥ et le dhikr.",
+          "en": "When you come to the prayer, empty your heart of this world and all it contains, and occupy yourself with awareness of your Master, for whose Face you pray. Believe firmly that prayer is humility and lowliness before Allah, glorified is He, through standing, bowing and prostrating, and reverence and glorification of Him through the takbīr, the tasbīḥ and remembrance."
+        },
+        {
+          "ar": "فَحَافِظْ عَلَى صَلَاتِكَ فَإِنَّهَا أَعْظَمُ الْعِبَادَاتِ، وَلَا تَتْرُكِ الشَّيْطَانَ يَلْعَبُ بِقَلْبِكَ وَيَشْغَلُكَ عَنْ صَلَاتِكَ حَتَّى يَطْمِسَ قَلْبَكَ وَيَحْرِمَكَ مِنْ لَذَّةِ أَنْوَارِ الصَّلَاةِ.",
+          "fr": "Préserve donc ta prière, car c'est la plus grande des adorations. Ne laisse pas Satan jouer avec ton cœur et te détourner de ta prière, au point d'éteindre ton cœur et de te priver de la douceur des lumières de la prière.",
+          "en": "So guard your prayer, for it is the greatest act of worship. Do not let Satan play with your heart and distract you from your prayer until he darkens your heart and deprives you of the sweetness of the lights of prayer."
+        },
+        {
+          "ar": "فَعَلَيْكَ بِدَوَامِ الْخُشُوعِ فِيهَا، فَإِنَّهَا تَنْهَى عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ بِسَبَبِ الْخُشُوعِ فِيهَا، فَاسْتَعِنْ بِاللَّهِ إِنَّهُ خَيْرُ مُسْتَعَانٍ.",
+          "fr": "Attache-toi à un recueillement constant dans la prière, car c'est par le recueillement qu'elle préserve de la turpitude et du blâmable. Demande l'aide d'Allah, car Il est le meilleur à qui demander de l'aide.",
+          "en": "Hold fast to constant humility in it, for it is through humility that prayer restrains from indecency and wrongdoing. Seek Allah's help, for He is the best of those whose help is sought."
+        }
+      ]
+    },
+    {
+      "id": "etats",
+      "title": {
+        "ar": "أحوال الصلاة المفروضة",
+        "fr": "Les états de la prière obligatoire",
+        "en": "The states of the obligatory prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "لِلصَّلَاةِ الْمَفْرُوضَةِ سَبْعَةُ أَحْوَالٍ مُرَتَّبَةٍ تُؤَدَّى عَلَيْهَا، أَرْبَعَةٌ مِنْهَا عَلَى الْوُجُوبِ، وَثَلَاثَةٌ عَلَى الِاسْتِحْبَابِ.",
+          "fr": "La prière obligatoire peut être accomplie selon sept états classés par ordre : quatre d'entre eux sont dans un ordre obligatoire, et trois dans un ordre recommandé.",
+          "en": "The obligatory prayer has seven ranked states in which it is performed: four of them in an obligatory order and three in a recommended order."
+        },
+        {
+          "ar": "أَوَّلُهَا: الْقِيَامُ بِغَيْرِ اسْتِنَادٍ، ثُمَّ الْقِيَامُ بِاسْتِنَادٍ، ثُمَّ الْجُلُوسُ بِغَيْرِ اسْتِنَادٍ، ثُمَّ الْجُلُوسُ بِاسْتِنَادٍ. فَالتَّرْتِيبُ بَيْنَ هَذِهِ الْأَرْبَعَةِ عَلَى الْوُجُوبِ: إِذَا قَدَرَ عَلَى حَالَةٍ مِنْهَا وَصَلَّى بِحَالَةٍ دُونَهَا بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Le premier est debout sans appui, puis debout avec appui, puis assis sans appui, puis assis avec appui. L'ordre entre ces quatre est obligatoire : si l'on est capable de l'un d'eux et qu'on prie dans un état inférieur, la prière est nulle.",
+          "en": "The first is standing without support, then standing with support, then sitting without support, then sitting with support. The order between these four is obligatory: if one is able to adopt one of them and prays in a lower state, the prayer is invalid."
+        },
+        {
+          "ar": "وَالثَّلَاثَةُ الَّتِي عَلَى الِاسْتِحْبَابِ هِيَ: أَنْ يُصَلِّيَ الْعَاجِزُ عَنْ هَذِهِ الثَّلَاثَةِ الْمَذْكُورَةِ عَلَى جَنْبِهِ الْأَيْمَنِ، ثُمَّ عَلَى الْأَيْسَرِ، ثُمَّ عَلَى ظَهْرِهِ. فَإِنْ خَالَفَ فِي الثَّلَاثَةِ لَمْ تَبْطُلْ صَلَاتُهُ.",
+          "fr": "Les trois [états] dont l'ordre est recommandé sont : que celui qui est incapable des états précédents prie couché sur le côté droit, puis sur le côté gauche, puis sur le dos. S'il ne respecte pas l'ordre de ces trois, sa prière n'est pas annulée.",
+          "en": "The three whose order is recommended are: that one unable to adopt the states mentioned above prays lying on his right side, then on his left, then on his back. If he departs from the order of these three, his prayer is not invalid."
+        },
+        {
+          "ar": "وَالِاسْتِنَادُ الَّذِي تَبْطُلُ بِهِ صَلَاةُ الْقَادِرِ عَلَى تَرْكِهِ هُوَ الَّذِي يَسْقُطُ بِسُقُوطِهِ، وَإِنْ كَانَ لَا يَسْقُطُ بِسُقُوطِهِ فَهُوَ مَكْرُوهٌ.",
+          "fr": "L'appui qui annule la prière de celui qui pourrait s'en passer est celui sans lequel il tomberait si on le retirait ; s'il ne tomberait pas, l'appui est seulement blâmable.",
+          "en": "The support that invalidates the prayer of one able to do without it is support such that he would fall if it were removed; if he would not fall, it is merely disliked."
+        },
+        {
+          "ar": "وَأَمَّا النَّافِلَةُ فَيَجُوزُ لِلْقَادِرِ عَلَى الْقِيَامِ أَنْ يُصَلِّيَهَا جَالِسًا، وَلَهُ نِصْفُ أَجْرِ الْقَائِمِ. وَيَجُوزُ أَنْ يَدْخُلَهَا جَالِسًا وَيَقُومَ بَعْدَ ذَلِكَ، أَوْ يَدْخُلَهَا قَائِمًا وَيَجْلِسَ بَعْدَ ذَلِكَ، إِلَّا أَنْ يَدْخُلَهَا بِنِيَّةِ الْقِيَامِ فِيهَا فَيَمْتَنِعَ جُلُوسُهُ بَعْدَ ذَلِكَ.",
+          "fr": "Quant à la prière surérogatoire, celui qui peut se tenir debout est autorisé à la prier assis, et il a la moitié de la récompense de celui qui prie debout. Il peut la commencer assis puis se lever, ou la commencer debout puis s'asseoir, sauf s'il l'a commencée avec l'intention de la faire debout : il ne peut alors plus s'asseoir.",
+          "en": "As for voluntary prayer, one able to stand may pray it sitting, and he has half the reward of one who stands. He may begin it sitting and stand afterwards, or begin it standing and sit afterwards, unless he began it with the intention of standing in it, in which case he may not sit afterwards."
+        }
+      ]
+    },
+    {
+      "id": "rattrapage",
+      "title": {
+        "ar": "قضاء الفوائت",
+        "fr": "Le rattrapage des prières manquées",
+        "en": "Making up missed prayers"
+      },
+      "paragraphs": [
+        {
+          "ar": "يَجِبُ قَضَاءُ مَا فِي الذِّمَّةِ مِنَ الصَّلَوَاتِ، وَلَا يَحِلُّ التَّفْرِيطُ فِيهَا. وَمَنْ صَلَّى كُلَّ يَوْمٍ خَمْسَةَ أَيَّامٍ فَلَيْسَ بِمُفَرِّطٍ.",
+          "fr": "Il est obligatoire de rattraper les prières dont on est redevable, et il n'est pas permis de les négliger. Celui qui rattrape chaque jour [les prières de] cinq jours n'est pas négligent.",
+          "en": "It is obligatory to make up the prayers one owes, and neglecting them is not permitted. Whoever prays five days' worth each day is not negligent."
+        },
+        {
+          "ar": "وَيَقْضِيهَا عَلَى نَحْوِ مَا فَاتَتْهُ: إِنْ كَانَتْ حَضَرِيَّةً قَضَاهَا حَضَرِيَّةً، وَإِنْ كَانَتْ سَفَرِيَّةً قَضَاهَا سَفَرِيَّةً، سَوَاءٌ كَانَ حِينَ الْقَضَاءِ فِي حَضَرٍ أَوْ سَفَرٍ.",
+          "fr": "Il les rattrape telles qu'il les a manquées : si c'était une prière de résident, il la rattrape complète ; si c'était une prière de voyage, il la rattrape raccourcie, qu'il soit au moment du rattrapage résident ou en voyage.",
+          "en": "He makes them up as they were missed: if it was a resident's prayer, he makes it up as a resident's; if it was a traveller's prayer, he makes it up as a traveller's, whether at the time of making up he is resident or travelling."
+        },
+        {
+          "ar": "وَالتَّرْتِيبُ بَيْنَ الْحَاضِرَتَيْنِ، وَبَيْنَ يَسِيرِ الْفَوَائِتِ مَعَ الْحَاضِرَةِ، وَاجِبٌ مَعَ الذِّكْرِ. وَالْيَسِيرُ أَرْبَعُ صَلَوَاتٍ فَأَدْنَى. وَمَنْ كَانَتْ عَلَيْهِ أَرْبَعُ صَلَوَاتٍ فَأَقَلُّ صَلَّاهَا قَبْلَ الْحَاضِرَةِ وَلَوْ خَرَجَ وَقْتُهَا.",
+          "fr": "L'ordre entre les deux prières du moment, et entre un petit nombre de prières manquées et la prière du moment, est obligatoire si l'on s'en souvient. Le petit nombre, c'est quatre prières ou moins. Celui qui doit quatre prières ou moins les prie avant la prière du moment, même si l'heure de celle-ci doit passer.",
+          "en": "The order between two current prayers, and between a few missed prayers and the current prayer, is obligatory when one remembers. A few means four prayers or fewer. Whoever owes four prayers or fewer prays them before the current prayer, even if its time runs out."
+        },
+        {
+          "ar": "وَيَجُوزُ الْقَضَاءُ فِي كُلِّ وَقْتٍ. وَلَا يَتَنَفَّلُ مَنْ عَلَيْهِ الْقَضَاءُ، وَلَا يُصَلِّي الضُّحَى، وَلَا قِيَامَ رَمَضَانَ، وَلَا يَجُوزُ لَهُ إِلَّا الشَّفْعُ وَالْوَتْرُ، وَالْفَجْرُ، وَالْعِيدَانِ، وَالْخُسُوفُ، وَالِاسْتِسْقَاءُ.",
+          "fr": "Le rattrapage est permis à tout moment. Celui qui doit des prières ne fait pas de prières surérogatoires : ni le ḍuḥā, ni les prières nocturnes du Ramadan. Seuls lui sont permis le shafʿ et le witr, les deux unités de l'aube (fajr), les deux fêtes, la prière de l'éclipse et celle de la demande de pluie.",
+          "en": "Making up is permitted at any time. One who owes prayers does not pray voluntary prayers, nor Ḍuḥā, nor the night prayers of Ramaḍān. Only the shafʿ and witr, the Fajr prayer, the two ʿĪds, the eclipse prayer and the prayer for rain are permitted to him."
+        },
+        {
+          "ar": "وَيَجُوزُ لِمَنْ عَلَيْهِمُ الْقَضَاءُ أَنْ يُصَلُّوا جَمَاعَةً إِذَا اسْتَوَتْ صَلَاتُهُمْ. وَمَنْ نَسِيَ عَدَدَ مَا عَلَيْهِ مِنَ الْقَضَاءِ صَلَّى عَدَدًا لَا يَبْقَى مَعَهُ شَكٌّ.",
+          "fr": "Ceux qui ont des prières à rattraper peuvent les prier en groupe si elles sont identiques. Celui qui a oublié combien de prières il doit en prie un nombre tel qu'il ne lui reste plus de doute.",
+          "en": "Those who owe make-up prayers may pray them in congregation if their prayers are the same. Whoever forgets how many prayers he owes prays a number after which no doubt remains."
+        }
+      ]
+    }
+  ]
+}
