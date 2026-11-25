@@ -6,7 +6,7 @@ Web app for reading the *Matn al-Akhdari* (Maliki fiqh of worship) in Arabic wit
 
 ## Fonctionnalités
 
-- Texte arabe vocalisé, corrigé (voir plus bas), découpé en 9 chapitres et 50 sections.
+- Texte arabe vocalisé, corrigé (voir plus bas), découpé en 9 chapitres et 48 sections.
 - Traductions française et anglaise alignées paragraphe par paragraphe (163 paragraphes numérotés).
 - Cinq modes d'affichage : arabe + français, arabe + anglais, arabe seul, français seul, anglais seul. Sur grand écran, les deux langues sont côte à côte.
 - Interface en français, anglais ou arabe (mise en page de droite à gauche).
