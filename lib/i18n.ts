@@ -30,16 +30,14 @@ export const ui = {
   chapter: { ar: "الفصل", fr: "Chapitre", en: "Chapter" },
   copyLink: { ar: "نسخ الرابط", fr: "Copier le lien", en: "Copy link" },
   copied: { ar: "تم النسخ", fr: "Lien copié", en: "Link copied" },
-  translationNote: {
-    ar: "الترجمتان الفرنسية والإنجليزية ترجمتان حديثتان تحتاجان إلى مراجعة من أهل العلم بالفقه المالكي.",
-    fr: "Les traductions française et anglaise sont des traductions nouvelles, à faire relire par une personne qualifiée en fiqh malikite.",
-    en: "The French and English translations are new and should be reviewed by someone qualified in Maliki fiqh.",
-  },
   tagline: {
     ar: "متن مختصر في فقه العبادات على مذهب الإمام مالك، بالعربية مع ترجمة فرنسية وإنجليزية.",
     fr: "Un court traité de fiqh des actes d'adoration selon l'école malikite, en arabe avec traduction française et anglaise.",
     en: "A short treatise on the fiqh of worship in the Maliki school, in Arabic with French and English translations.",
   },
+  supportUs: { ar: "ادعمنا", fr: "Nous soutenir", en: "Support us" },
+  legal: { ar: "الإشعارات القانونية", fr: "Mentions légales", en: "Legal notice" },
+  privacy: { ar: "الخصوصية", fr: "Confidentialité", en: "Privacy" },
   skipToContent: { ar: "تخطَّ إلى المحتوى", fr: "Aller au contenu", en: "Skip to content" },
 } satisfies Record<string, Localized>;
 
