@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
@@ -49,7 +50,10 @@ export function SettingsPanel() {
         aria-controls="settings-panel"
         onClick={() => setOpen((o) => !o)}
       >
-        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+        <svg className="icon-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg className="icon-sliders" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
           <path
             fill="currentColor"
             d="M4 7h10.2a3 3 0 0 0 5.6 0H20V5h-.2a3 3 0 0 0-5.6 0H4v2Zm13-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM4 13h.2a3 3 0 0 0 5.6 0H20v-2H9.8a3 3 0 0 0-5.6 0H4v2Zm3-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm-3 8h10.2a3 3 0 0 0 5.6 0H20v-2h-.2a3 3 0 0 0-5.6 0H4v2Zm13-2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"
@@ -61,7 +65,15 @@ export function SettingsPanel() {
       </button>
 
       {open && (
-        <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Settings">
+        <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Menu">
+          <nav className="panel-nav" aria-label="Navigation">
+            <Link href="/#sommaire" onClick={() => setOpen(false)}>
+              <T k="contents" />
+            </Link>
+            <Link href="/a-propos/" onClick={() => setOpen(false)}>
+              <T k="about" />
+            </Link>
+          </nav>
           <fieldset>
             <legend>
               <T k="displayedText" />
