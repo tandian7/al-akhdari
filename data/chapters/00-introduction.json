@@ -1,0 +1,31 @@
+{
+  "id": "introduction",
+  "number": 0,
+  "title": {
+    "ar": "المقدمة",
+    "fr": "Introduction",
+    "en": "Introduction"
+  },
+  "sections": [
+    {
+      "id": "basmala",
+      "title": {
+        "ar": "البسملة والحمدلة",
+        "fr": "Basmala et louange",
+        "en": "Basmala and praise"
+      },
+      "paragraphs": [
+        {
+          "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+          "fr": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.",
+          "en": "In the name of Allah, the All-Merciful, the Most Merciful."
+        },
+        {
+          "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ خَاتَمِ النَّبِيِّينَ وَإِمَامِ الْمُرْسَلِينَ.",
+          "fr": "Louange à Allah, Seigneur des mondes. Que la prière et la paix soient sur notre maître Muḥammad, le sceau des prophètes et l'imam des messagers.",
+          "en": "Praise be to Allah, Lord of the worlds. May blessings and peace be upon our master Muḥammad, the seal of the prophets and the imam of the messengers."
+        }
+      ]
+    }
+  ]
+}

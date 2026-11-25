@@ -1,0 +1,83 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { chapters, getChapter, getNeighbours, paragraphOffset } from "@/lib/book";
+import { Reader } from "@/components/Reader";
+import { L, T } from "@/components/T";
+
+export function generateStaticParams() {
+  return chapters.map((c) => ({ id: c.id }));
+}
+
+export const dynamicParams = false;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const c = getChapter(id);
+  return c ? { title: `${c.title.fr} — ${c.title.ar}` } : {};
+}
+
+export default async function ChapterPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  const chapter = getChapter(id);
+  if (!chapter) notFound();
+  const { prev, next } = getNeighbours(id);
+
+  return (
+    <div className="chapter">
+      <header className="chapter-head">
+        {chapter.number > 0 && (
+          <p className="chapter-kicker">
+            <T k="chapter" /> {chapter.number}
+          </p>
+        )}
+        <h1>
+          <span className="chapter-title-ar" lang="ar" dir="rtl">
+            {chapter.title.ar}
+          </span>
+          <span className="chapter-title-tr">
+            <span className="tr-fr" lang="fr">
+              {chapter.title.fr}
+            </span>
+            <span className="tr-en" lang="en">
+              {chapter.title.en}
+            </span>
+          </span>
+        </h1>
+      </header>
+
+      <Reader chapter={chapter} offset={paragraphOffset(id)} />
+
+      <nav className="chapter-nav" aria-label="Chapitres">
+        {prev ? (
+          <Link href={`/chapitres/${prev.id}/`} className="chapter-nav-link prev">
+            <span className="chapter-nav-dir">
+              <T k="previous" />
+            </span>
+            <span className="chapter-nav-title">
+              <L text={prev.title} />
+            </span>
+          </Link>
+        ) : (
+          <span />
+        )}
+        {next ? (
+          <Link href={`/chapitres/${next.id}/`} className="chapter-nav-link next">
+            <span className="chapter-nav-dir">
+              <T k="next" />
+            </span>
+            <span className="chapter-nav-title">
+              <L text={next.title} />
+            </span>
+          </Link>
+        ) : (
+          <span />
+        )}
+      </nav>
+    </div>
+  );
+}

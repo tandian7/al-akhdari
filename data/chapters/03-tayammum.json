@@ -1,0 +1,101 @@
+{
+  "id": "tayammum",
+  "number": 3,
+  "title": {
+    "ar": "فصل في التيمم",
+    "fr": "L'ablution sèche (tayammum)",
+    "en": "Dry ablution (tayammum)"
+  },
+  "sections": [
+    {
+      "id": "qui",
+      "title": {
+        "ar": "من يتيمم",
+        "fr": "Qui peut faire le tayammum",
+        "en": "Who may perform tayammum"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَيَتَيَمَّمُ الْمُسَافِرُ فِي غَيْرِ مَعْصِيَةٍ، وَالْمَرِيضُ، لِفَرِيضَةٍ أَوْ نَافِلَةٍ.",
+          "fr": "Le voyageur, dont le voyage n'est pas un péché, et le malade font le tayammum pour une prière obligatoire ou surérogatoire.",
+          "en": "The traveller whose journey is not for a sinful purpose, and the sick person, may perform tayammum for an obligatory or a voluntary prayer."
+        },
+        {
+          "ar": "وَيَتَيَمَّمُ الْحَاضِرُ الصَّحِيحُ لِلْفَرَائِضِ إِذَا خَافَ خُرُوجَ وَقْتِهَا. وَلَا يَتَيَمَّمُ الْحَاضِرُ الصَّحِيحُ لِنَافِلَةٍ، وَلَا جُمُعَةٍ، وَلَا جِنَازَةٍ، إِلَّا إِذَا تَعَيَّنَتْ عَلَيْهِ الْجِنَازَةُ.",
+          "fr": "Le résident en bonne santé fait le tayammum pour les prières obligatoires s'il craint que leur heure ne passe. Il ne le fait ni pour une prière surérogatoire, ni pour le vendredi, ni pour la prière funéraire, sauf si celle-ci lui incombe personnellement.",
+          "en": "A healthy resident performs tayammum for obligatory prayers if he fears their time will pass. He does not perform it for a voluntary prayer, nor for Jumuʿa, nor for a funeral prayer, unless the funeral prayer has become his personal responsibility."
+        }
+      ]
+    },
+    {
+      "id": "obligations",
+      "title": {
+        "ar": "فرائض التيمم",
+        "fr": "Les obligations du tayammum",
+        "en": "The obligatory acts of tayammum"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَفَرَائِضُ التَّيَمُّمِ: النِّيَّةُ، وَالصَّعِيدُ الطَّاهِرُ، وَمَسْحُ الْوَجْهِ، وَمَسْحُ الْيَدَيْنِ إِلَى الْكُوعَيْنِ، وَضَرْبَةُ الْأَرْضِ الْأُولَى، وَالْفَوْرُ، وَدُخُولُ الْوَقْتِ، وَاتِّصَالُهُ بِالصَّلَاةِ.",
+          "fr": "Les obligations du tayammum sont : l'intention ; une surface de terre pure (ṣaʿīd) ; essuyer le visage ; essuyer les mains jusqu'aux poignets ; la première frappe [du sol] ; la continuité ; l'entrée de l'heure de la prière ; et le fait de l'enchaîner directement avec la prière.",
+          "en": "The obligatory acts of tayammum are: the intention; pure earth (ṣaʿīd); wiping the face; wiping the hands up to the wrists; the first strike [on the ground]; continuity; the time of the prayer having begun; and joining it directly to the prayer."
+        },
+        {
+          "ar": "وَالصَّعِيدُ هُوَ التُّرَابُ، وَالطُّوبُ، وَالْحَجَرُ، وَالثَّلْجُ، وَالْخَضْخَاضُ، وَنَحْوُ ذَلِكَ. وَلَا يَجُوزُ بِالْجِصِّ الْمَطْبُوخِ، وَالْحَصِيرِ، وَالْخَشَبِ، وَالْحَشِيشِ، وَنَحْوِهِ.",
+          "fr": "Le ṣaʿīd, c'est la terre, la brique crue, la pierre, la neige, la boue liquide et ce qui y ressemble. Le tayammum n'est pas valable sur le plâtre cuit, la natte, le bois, l'herbe et ce qui y ressemble.",
+          "en": "Ṣaʿīd is earth, unbaked brick, stone, snow, watery mud and the like. Tayammum is not valid on baked gypsum, mats, wood, grass and the like."
+        },
+        {
+          "ar": "وَرُخِّصَ لِلْمَرِيضِ فِي حَائِطِ الْحَجَرِ وَالطُّوبِ، إِنْ لَمْ يَجِدْ مُنَاوِلًا غَيْرَهُ.",
+          "fr": "Une dispense est accordée au malade pour [faire le tayammum sur] un mur de pierre ou de brique crue, s'il ne trouve personne pour lui apporter autre chose.",
+          "en": "A concession is given to the sick person to use a wall of stone or unbaked brick if he finds no one to bring him something else."
+        }
+      ]
+    },
+    {
+      "id": "sunan-merites",
+      "title": {
+        "ar": "سنن التيمم وفضائله",
+        "fr": "Les sunna et les actes méritoires du tayammum",
+        "en": "The sunnas and meritorious acts of tayammum"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسُنَنُهُ: تَجْدِيدُ الصَّعِيدِ لِيَدَيْهِ، وَمَسْحُ مَا بَيْنَ الْكُوعَيْنِ وَالْمِرْفَقَيْنِ، وَالتَّرْتِيبُ.",
+          "fr": "Ses sunna sont : frapper à nouveau la terre pour les mains, essuyer [les avant-bras] entre les poignets et les coudes, et respecter l'ordre.",
+          "en": "Its sunnas are: striking the earth again for the hands, wiping between the wrists and the elbows, and keeping the order."
+        },
+        {
+          "ar": "وَفَضَائِلُهُ: التَّسْمِيَةُ، وَتَقْدِيمُ الْيُمْنَى عَلَى الْيُسْرَى، وَتَقْدِيمُ ظَاهِرِ الذِّرَاعِ عَلَى بَاطِنِهِ، وَمُقَدَّمِهِ عَلَى مُؤَخَّرِهِ.",
+          "fr": "Ses actes méritoires sont : dire « Bismillah », commencer par la droite avant la gauche, l'extérieur de l'avant-bras avant l'intérieur, et l'avant avant l'arrière.",
+          "en": "Its meritorious acts are: saying “Bismillah”, doing the right before the left, the outside of the forearm before the inside, and the front before the back."
+        }
+      ]
+    },
+    {
+      "id": "annulatifs",
+      "title": {
+        "ar": "نواقض التيمم وأحكامه",
+        "fr": "Ce qui annule le tayammum et ses règles",
+        "en": "What breaks tayammum and its rulings"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَنَوَاقِضُهُ كَالْوُضُوءِ. وَلَا تُصَلَّى فَرِيضَتَانِ بِتَيَمُّمٍ وَاحِدٍ.",
+          "fr": "Ce qui l'annule est la même chose que pour les ablutions. On ne prie pas deux prières obligatoires avec un seul tayammum.",
+          "en": "What breaks it is the same as for wuḍūʾ. Two obligatory prayers are not prayed with a single tayammum."
+        },
+        {
+          "ar": "وَمَنْ تَيَمَّمَ لِفَرِيضَةٍ جَازَ لَهُ النَّوَافِلُ بَعْدَهَا، وَمَسُّ الْمُصْحَفِ، وَالطَّوَافُ، وَالتِّلَاوَةُ، إِنْ نَوَى ذَلِكَ وَاتَّصَلَتْ بِالصَّلَاةِ وَلَمْ يَخْرُجِ الْوَقْتُ. وَجَازَ بِتَيَمُّمِ النَّافِلَةِ كُلُّ مَا ذُكِرَ إِلَّا الْفَرِيضَةَ.",
+          "fr": "Celui qui fait le tayammum pour une prière obligatoire peut ensuite prier des prières surérogatoires, toucher le Coran, faire le ṭawāf et réciter, s'il en a eu l'intention, que cela suit directement la prière et que l'heure n'est pas passée. Avec le tayammum fait pour une prière surérogatoire, tout ce qui a été cité est permis, sauf une prière obligatoire.",
+          "en": "Whoever performs tayammum for an obligatory prayer may afterwards pray voluntary prayers, touch the Muṣḥaf, perform ṭawāf and recite, if he intended that, it follows the prayer directly, and the time has not ended. With a tayammum made for a voluntary prayer, everything mentioned is permitted except an obligatory prayer."
+        },
+        {
+          "ar": "وَمَنْ صَلَّى الْعِشَاءَ بِتَيَمُّمٍ قَامَ لِلشَّفْعِ وَالْوَتْرِ بَعْدَهَا مِنْ غَيْرِ تَأْخِيرٍ. وَمَنْ تَيَمَّمَ مِنْ جَنَابَةٍ فَلَا بُدَّ مِنْ نِيَّتِهَا.",
+          "fr": "Celui qui a prié la prière de la nuit (ʿishāʾ) avec le tayammum enchaîne ensuite le shafʿ et le witr sans attendre. Celui qui fait le tayammum pour la janāba doit en avoir l'intention.",
+          "en": "Whoever prays ʿIshāʾ with tayammum rises for the shafʿ and witr after it without delay. Whoever performs tayammum for janāba must have the intention of it."
+        }
+      ]
+    }
+  ]
+}
