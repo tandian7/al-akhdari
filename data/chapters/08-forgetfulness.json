@@ -1,0 +1,461 @@
+{
+  "id": "oubli",
+  "number": 8,
+  "title": {
+    "ar": "باب في السهو",
+    "fr": "L'oubli dans la prière",
+    "en": "Forgetfulness in prayer"
+  },
+  "sections": [
+    {
+      "id": "principes",
+      "title": {
+        "ar": "أحكام سجود السهو",
+        "fr": "Les règles de la prosternation d'oubli",
+        "en": "The rulings of the prostration of forgetfulness"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسُجُودُ السَّهْوِ فِي الصَّلَاةِ سُنَّةٌ. فَلِلنُّقْصَانِ سَجْدَتَانِ قَبْلَ السَّلَامِ، بَعْدَ تَمَامِ التَّشَهُّدَيْنِ، يَزِيدُ بَعْدَهُمَا تَشَهُّدًا آخَرَ. وَلِلزِّيَادَةِ سَجْدَتَانِ بَعْدَ السَّلَامِ، يَتَشَهَّدُ بَعْدَهُمَا وَيُسَلِّمُ تَسْلِيمَةً أُخْرَى. وَمَنْ نَقَصَ وَزَادَ سَجَدَ قَبْلَ السَّلَامِ.",
+          "fr": "La prosternation d'oubli (sujūd al-sahw) est une sunna. Pour un manque, on fait deux prosternations avant le salut, après avoir terminé les deux tashahhud, puis on refait un tashahhud. Pour un ajout, on fait deux prosternations après le salut, puis on fait le tashahhud et un nouveau salut. Celui qui a à la fois omis et ajouté se prosterne avant le salut.",
+          "en": "The prostration of forgetfulness (sujūd al-sahw) is a sunna. For an omission there are two prostrations before the salām, after completing the two tashahhuds, followed by another tashahhud. For an addition there are two prostrations after the salām, followed by the tashahhud and another salām. Whoever both omitted and added prostrates before the salām."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ السُّجُودَ الْقَبْلِيَّ حَتَّى سَلَّمَ سَجَدَ إِنْ كَانَ قَرِيبًا، وَإِنْ طَالَ أَوْ خَرَجَ مِنَ الْمَسْجِدِ بَطَلَ السُّجُودُ، وَتَبْطُلُ الصَّلَاةُ مَعَهُ إِنْ كَانَ عَلَى ثَلَاثِ سُنَنٍ أَوْ أَكْثَرَ مِنْ ذَلِكَ، وَإِلَّا فَلَا تَبْطُلُ.",
+          "fr": "Celui qui a oublié la prosternation d'avant le salut jusqu'à avoir salué se prosterne si peu de temps s'est écoulé. Si le temps est long ou s'il est sorti de la mosquée, la prosternation tombe ; et la prière est annulée avec elle si elle portait sur trois sunna ou plus, sinon elle n'est pas annulée.",
+          "en": "Whoever forgets the prostration before the salām until he has said the salām prostrates if little time has passed. If a long time has passed or he has left the mosque, the prostration lapses, and the prayer is invalid along with it if it was for three sunnas or more; otherwise it is not invalid."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ السُّجُودَ الْبَعْدِيَّ سَجَدَهُ وَلَوْ بَعْدَ عَامٍ. وَمَنْ نَقَصَ فَرِيضَةً فَلَا يُجْزِيهِ السُّجُودُ عَنْهَا. وَمَنْ نَقَصَ الْفَضَائِلَ فَلَا سُجُودَ عَلَيْهِ.",
+          "fr": "Celui qui a oublié la prosternation d'après le salut l'accomplit, même un an plus tard. Celui qui a omis une obligation : la prosternation ne la remplace pas. Celui qui a omis des actes méritoires n'a pas à se prosterner.",
+          "en": "Whoever forgets the prostration after the salām performs it, even a year later. Whoever omits an obligatory act: the prostration does not make up for it. Whoever omits meritorious acts owes no prostration."
+        },
+        {
+          "ar": "وَلَا يَكُونُ السُّجُودُ الْقَبْلِيُّ إِلَّا لِتَرْكِ سُنَّتَيْنِ فَأَكْثَرَ. وَأَمَّا السُّنَّةُ الْوَاحِدَةُ فَلَا سُجُودَ لَهَا إِلَّا السِّرَّ وَالْجَهْرَ.",
+          "fr": "La prosternation d'avant le salut n'est due que pour l'omission de deux sunna ou plus. Pour une seule sunna, il n'y a pas de prosternation, sauf pour la récitation à voix basse ou à voix haute.",
+          "en": "The prostration before the salām is only for omitting two sunnas or more. A single sunna requires no prostration, except silent and audible recitation."
+        }
+      ]
+    },
+    {
+      "id": "cas-prosternation",
+      "title": {
+        "ar": "حالات تستوجب السجود",
+        "fr": "Les cas qui demandent la prosternation",
+        "en": "Cases requiring the prostration"
+      },
+      "paragraphs": [
+        {
+          "ar": "فَمَنْ أَسَرَّ فِي الْجَهْرِ سَجَدَ قَبْلَ السَّلَامِ، وَمَنْ جَهَرَ فِي السِّرِّ سَجَدَ بَعْدَ السَّلَامِ. وَمَنْ تَكَلَّمَ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ. وَمَنْ سَلَّمَ مِنْ رَكْعَتَيْنِ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui a récité à voix basse là où il fallait réciter à voix haute se prosterne avant le salut ; celui qui a récité à voix haute là où il fallait réciter à voix basse se prosterne après le salut. Celui qui a parlé par oubli se prosterne après le salut. Celui qui a salué par oubli après deux unités se prosterne après le salut.",
+          "en": "Whoever recites silently where it should be aloud prostrates before the salām; whoever recites aloud where it should be silent prostrates after the salām. Whoever speaks forgetfully prostrates after the salām. Whoever says the salām forgetfully after two rakʿas prostrates after the salām."
+        },
+        {
+          "ar": "وَمَنْ زَادَ فِي الصَّلَاةِ رَكْعَةً أَوْ رَكْعَتَيْنِ سَجَدَ بَعْدَ السَّلَامِ، وَمَنْ زَادَ فِي الصَّلَاةِ مِثْلَهَا بَطَلَتْ.",
+          "fr": "Celui qui a ajouté une ou deux unités à la prière se prosterne après le salut ; celui qui a ajouté l'équivalent de la prière entière, sa prière est nulle.",
+          "en": "Whoever adds one or two rakʿas to the prayer prostrates after the salām; whoever adds as much as the prayer itself, his prayer is invalid."
+        },
+        {
+          "ar": "وَمَنْ شَكَّ فِي كَمَالِ صَلَاتِهِ أَتَى بِمَا شَكَّ فِيهِ، وَالشَّكُّ فِي النُّقْصَانِ كَتَحَقُّقِهِ. فَمَنْ شَكَّ فِي رَكْعَةٍ أَوْ سَجْدَةٍ أَتَى بِهَا وَسَجَدَ بَعْدَ السَّلَامِ. وَإِنْ شَكَّ فِي السَّلَامِ سَلَّمَ إِنْ كَانَ قَرِيبًا وَلَا سُجُودَ عَلَيْهِ، وَإِنْ طَالَ بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Celui qui doute d'avoir complété sa prière accomplit ce dont il doute, car douter d'un manque équivaut à en être certain. Celui qui doute d'une unité ou d'une prosternation l'accomplit et se prosterne après le salut. S'il doute d'avoir salué, il salue si peu de temps s'est écoulé, sans prosternation ; si le temps est long, sa prière est nulle.",
+          "en": "Whoever doubts whether he has completed his prayer does what he is in doubt about, for doubt about an omission is like certainty of it. Whoever doubts about a rakʿa or a prostration does it and prostrates after the salām. If he doubts whether he said the salām, he says it if little time has passed and owes no prostration; if a long time has passed, his prayer is invalid."
+        },
+        {
+          "ar": "وَالْمُوَسْوَسُ يَتْرُكُ الْوَسْوَسَةَ مِنْ قَلْبِهِ، وَلَا يَأْتِي بِمَا شَكَّ فِيهِ، وَلَكِنْ يَسْجُدُ بَعْدَ السَّلَامِ، سَوَاءٌ شَكَّ فِي زِيَادَةٍ أَوْ نُقْصَانٍ.",
+          "fr": "Celui qui est sujet aux doutes obsessionnels chasse ces doutes de son cœur et n'accomplit pas ce dont il doute, mais il se prosterne après le salut, que son doute porte sur un ajout ou sur un manque.",
+          "en": "One afflicted by obsessive doubts casts them out of his heart and does not do what he is in doubt about, but he prostrates after the salām, whether his doubt concerns an addition or an omission."
+        }
+      ]
+    },
+    {
+      "id": "sans-consequence",
+      "title": {
+        "ar": "ما لا سجود فيه",
+        "fr": "Ce qui ne demande pas de prosternation",
+        "en": "What requires no prostration"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ جَهَرَ فِي الْقُنُوتِ فَلَا سُجُودَ عَلَيْهِ، وَلَكِنَّهُ يُكْرَهُ عَمْدُهُ. وَمَنْ زَادَ السُّورَةَ فِي الرَّكْعَتَيْنِ الْأَخِيرَتَيْنِ فَلَا سُجُودَ عَلَيْهِ.",
+          "fr": "Celui qui fait le qunūt à voix haute n'a pas à se prosterner, mais le faire exprès est blâmable. Celui qui ajoute une sourate dans les deux dernières unités n'a pas à se prosterner.",
+          "en": "Whoever says the qunūt aloud owes no prostration, but doing so deliberately is disliked. Whoever adds a sūra in the last two rakʿas owes no prostration."
+        },
+        {
+          "ar": "وَمَنْ سَمِعَ ذِكْرَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ فِي الصَّلَاةِ فَصَلَّى عَلَيْهِ فَلَا شَيْءَ عَلَيْهِ، سَوَاءٌ كَانَ سَاهِيًا أَوْ عَامِدًا، أَوْ قَائِمًا أَوْ جَالِسًا.",
+          "fr": "Celui qui entend mentionner Muḥammad, qu'Allah prie sur lui et le salue, pendant sa prière et prie sur lui n'a rien à faire, qu'il l'ait fait par oubli ou volontairement, debout ou assis.",
+          "en": "Whoever hears Muḥammad, may Allah bless him and grant him peace, mentioned while in prayer and invokes blessings on him owes nothing, whether forgetfully or deliberately, standing or sitting."
+        },
+        {
+          "ar": "وَمَنْ قَرَأَ سُورَتَيْنِ فَأَكْثَرَ فِي رَكْعَةٍ وَاحِدَةٍ، أَوْ خَرَجَ مِنْ سُورَةٍ إِلَى سُورَةٍ، أَوْ رَكَعَ قَبْلَ تَمَامِ السُّورَةِ، فَلَا شَيْءَ عَلَيْهِ فِي جَمِيعِ ذَلِكَ. وَمَنْ أَشَارَ فِي صَلَاتِهِ بِيَدِهِ أَوْ رَأْسِهِ فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui récite deux sourates ou plus dans une seule unité, passe d'une sourate à une autre, ou s'incline avant d'avoir terminé la sourate n'a rien à faire dans tous ces cas. Celui qui fait un signe de la main ou de la tête pendant sa prière n'a rien à faire.",
+          "en": "Whoever recites two or more sūras in one rakʿa, moves from one sūra to another, or bows before finishing the sūra owes nothing in any of these cases. Whoever gestures with his hand or head during prayer owes nothing."
+        }
+      ]
+    },
+    {
+      "id": "recitation",
+      "title": {
+        "ar": "السهو في القراءة",
+        "fr": "Les erreurs dans la récitation",
+        "en": "Mistakes in recitation"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ كَرَّرَ الْفَاتِحَةَ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ، وَإِنْ كَانَ عَامِدًا فَالظَّاهِرُ الْبُطْلَانُ.",
+          "fr": "Celui qui répète la Fātiḥa par oubli se prosterne après le salut ; s'il le fait volontairement, l'avis le plus apparent est que la prière est nulle.",
+          "en": "Whoever repeats the Fātiḥa forgetfully prostrates after the salām; if deliberately, the apparent view is that the prayer is invalid."
+        },
+        {
+          "ar": "وَمَنْ تَذَكَّرَ السُّورَةَ بَعْدَ انْحِنَائِهِ إِلَى الرُّكُوعِ فَلَا يَرْجِعُ إِلَيْهَا.",
+          "fr": "Celui qui se souvient de la sourate après s'être penché pour l'inclinaison n'y revient pas.",
+          "en": "Whoever remembers the sūra after bending into the bowing does not go back to it."
+        },
+        {
+          "ar": "وَمَنْ تَذَكَّرَ السِّرَّ أَوِ الْجَهْرَ قَبْلَ الرُّكُوعِ أَعَادَ الْقِرَاءَةَ: فَإِنْ كَانَ ذَلِكَ فِي السُّورَةِ وَحْدَهَا أَعَادَهَا وَلَا سُجُودَ عَلَيْهِ، وَإِنْ كَانَ فِي الْفَاتِحَةِ أَعَادَهَا وَسَجَدَ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui se souvient, avant l'inclinaison, qu'il fallait réciter à voix basse ou à voix haute reprend la récitation : si l'erreur ne concernait que la sourate, il la reprend sans prosternation ; si elle concernait la Fātiḥa, il la reprend et se prosterne après le salut.",
+          "en": "Whoever remembers before bowing that he should have recited silently or aloud repeats the recitation: if it concerned only the sūra, he repeats it and owes no prostration; if it concerned the Fātiḥa, he repeats it and prostrates after the salām."
+        },
+        {
+          "ar": "وَإِنْ فَاتَ بِالرُّكُوعِ سَجَدَ لِتَرْكِ الْجَهْرِ قَبْلَ السَّلَامِ، وَلِتَرْكِ السِّرِّ بَعْدَ السَّلَامِ، سَوَاءٌ كَانَ مِنَ الْفَاتِحَةِ أَوِ السُّورَةِ وَحْدَهَا.",
+          "fr": "S'il ne s'en souvient qu'après l'inclinaison, il se prosterne avant le salut pour avoir omis la voix haute, et après le salut pour avoir omis la voix basse, que cela concerne la Fātiḥa ou seulement la sourate.",
+          "en": "If it is too late because he has bowed, he prostrates before the salām for omitting audible recitation, and after the salām for omitting silent recitation, whether it concerned the Fātiḥa or only the sūra."
+        }
+      ]
+    },
+    {
+      "id": "rire",
+      "title": {
+        "ar": "الضحك والخشوع",
+        "fr": "Le rire et le recueillement",
+        "en": "Laughter and humility"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ ضَحِكَ فِي الصَّلَاةِ بَطَلَتْ، سَوَاءٌ كَانَ سَاهِيًا أَوْ عَامِدًا. وَلَا يَضْحَكُ فِي صَلَاتِهِ إِلَّا غَافِلٌ مُتَلَاعِبٌ.",
+          "fr": "Celui qui rit aux éclats pendant la prière, sa prière est nulle, qu'il l'ait fait par oubli ou volontairement. Seul l'insouciant qui joue avec sa prière rit pendant celle-ci.",
+          "en": "Whoever laughs aloud in prayer, it is invalid, whether forgetfully or deliberately. Only a heedless person toying with his prayer laughs in it."
+        },
+        {
+          "ar": "وَالْمُؤْمِنُ إِذَا قَامَ لِلصَّلَاةِ أَعْرَضَ بِقَلْبِهِ عَنْ كُلِّ مَا سِوَى اللَّهِ سُبْحَانَهُ، وَتَرَكَ الدُّنْيَا وَمَا فِيهَا، حَتَّى يُحْضِرَ بِقَلْبِهِ جَلَالَ اللَّهِ سُبْحَانَهُ وَعَظَمَتَهُ، وَيَرْتَعِدُ قَلْبُهُ، وَتَرْهَبُ نَفْسُهُ مِنْ هَيْبَةِ اللَّهِ جَلَّ جَلَالُهُ. فَهَذِهِ صَلَاةُ الْمُتَّقِينَ.",
+          "fr": "Le croyant, quand il se lève pour la prière, détourne son cœur de tout ce qui n'est pas Allah, gloire à Lui, et laisse ce monde et ce qu'il contient, jusqu'à rendre présentes dans son cœur la majesté et la grandeur d'Allah ; son cœur tremble et son âme est saisie de crainte devant la majesté d'Allah, que Sa gloire soit exaltée. Telle est la prière des pieux.",
+          "en": "When the believer stands for prayer, he turns his heart away from everything other than Allah, glorified is He, and leaves this world and all it contains, until he brings to his heart the majesty and greatness of Allah; his heart trembles and his soul is filled with awe of Allah, exalted is His majesty. This is the prayer of the God-fearing."
+        },
+        {
+          "ar": "وَلَا شَيْءَ عَلَيْهِ فِي التَّبَسُّمِ، وَبُكَاءُ الْخَاشِعِ فِي الصَّلَاةِ مُغْتَفَرٌ. وَمَنْ أَنْصَتَ لِمُتَحَدِّثٍ قَلِيلًا فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Le simple sourire n'entraîne rien, et les pleurs de celui qui est recueilli dans la prière sont pardonnés. Celui qui écoute brièvement quelqu'un qui parle n'a rien à faire.",
+          "en": "There is nothing on him for smiling, and the weeping of one humbled in prayer is excused. Whoever listens briefly to someone speaking owes nothing."
+        }
+      ]
+    },
+    {
+      "id": "premier-tashahhud",
+      "title": {
+        "ar": "القيام من ركعتين",
+        "fr": "Se lever après deux unités sans s'asseoir",
+        "en": "Standing up after two rakʿas without sitting"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ قَامَ مِنْ رَكْعَتَيْنِ قَبْلَ الْجُلُوسِ: فَإِنْ تَذَكَّرَ قَبْلَ أَنْ يُفَارِقَ الْأَرْضَ بِيَدَيْهِ وَرُكْبَتَيْهِ رَجَعَ إِلَى الْجُلُوسِ وَلَا سُجُودَ عَلَيْهِ، وَإِنْ فَارَقَهَا تَمَادَى وَلَمْ يَرْجِعْ وَسَجَدَ قَبْلَ السَّلَامِ.",
+          "fr": "Celui qui se lève après deux unités sans s'être assis : s'il s'en souvient avant que ses mains et ses genoux aient quitté le sol, il revient s'asseoir et n'a pas à se prosterner ; s'ils ont quitté le sol, il continue sans revenir et se prosterne avant le salut.",
+          "en": "Whoever stands up after two rakʿas without sitting: if he remembers before his hands and knees leave the ground, he returns to sitting and owes no prostration; if they have left it, he continues without returning and prostrates before the salām."
+        },
+        {
+          "ar": "وَإِنْ رَجَعَ بَعْدَ الْمُفَارَقَةِ وَبَعْدَ الْقِيَامِ، سَاهِيًا أَوْ عَامِدًا، صَحَّتْ صَلَاتُهُ وَسَجَدَ بَعْدَ السَّلَامِ.",
+          "fr": "S'il revient [s'asseoir] après avoir quitté le sol et s'être levé, par oubli ou volontairement, sa prière est valable et il se prosterne après le salut.",
+          "en": "If he returns after leaving the ground and standing, whether forgetfully or deliberately, his prayer is valid and he prostrates after the salām."
+        }
+      ]
+    },
+    {
+      "id": "actes-divers",
+      "title": {
+        "ar": "أحكام متفرقة",
+        "fr": "Cas divers",
+        "en": "Various cases"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ نَفَخَ فِي صَلَاتِهِ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ، وَإِنْ كَانَ عَامِدًا بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Celui qui souffle [avec la bouche] pendant sa prière par oubli se prosterne après le salut ; s'il le fait volontairement, sa prière est nulle.",
+          "en": "Whoever blows [with the mouth] in his prayer forgetfully prostrates after the salām; if deliberately, his prayer is invalid."
+        },
+        {
+          "ar": "وَمَنْ عَطَسَ فِي صَلَاتِهِ فَلَا يَشْتَغِلُ بِالْحَمْدِ، وَلَا يَرُدُّ عَلَى مَنْ شَمَّتَهُ، وَلَا يُشَمِّتُ عَاطِسًا، فَإِنْ حَمِدَ اللَّهَ فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui éternue pendant sa prière ne s'occupe pas à dire « al-ḥamdu lillāh », ne répond pas à celui qui lui adresse la formule de bénédiction et ne l'adresse pas lui-même à quelqu'un qui éternue ; s'il loue Allah, il n'a rien à faire.",
+          "en": "Whoever sneezes in his prayer does not busy himself with praising Allah, does not respond to one who blesses him, and does not bless someone who sneezes; if he does praise Allah, he owes nothing."
+        },
+        {
+          "ar": "وَمَنْ تَثَاءَبَ فِي الصَّلَاةِ سَدَّ فَاهُ، وَلَا يَنْفُثُ إِلَّا فِي ثَوْبِهِ مِنْ غَيْرِ إِخْرَاجِ حُرُوفٍ.",
+          "fr": "Celui qui bâille pendant la prière se couvre la bouche ; il ne crache que dans son vêtement, sans produire de sons articulés.",
+          "en": "Whoever yawns in prayer covers his mouth; he spits only into his garment, without producing letters."
+        },
+        {
+          "ar": "وَمَنْ شَكَّ فِي حَدَثٍ أَوْ نَجَاسَةٍ فَتَفَكَّرَ فِي صَلَاتِهِ قَلِيلًا ثُمَّ تَيَقَّنَ الطَّهَارَةَ فَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui doute d'une impureté rituelle ou d'une souillure, y réfléchit un peu pendant sa prière, puis acquiert la certitude d'être pur, n'a rien à faire.",
+          "en": "Whoever doubts about ritual impurity or filth, reflects on it briefly in his prayer, and then becomes certain of his purity owes nothing."
+        },
+        {
+          "ar": "وَمَنِ الْتَفَتَ فِي الصَّلَاةِ سَاهِيًا فَلَا شَيْءَ عَلَيْهِ، وَإِنْ تَعَمَّدَ فَهُوَ مَكْرُوهٌ، وَإِنِ اسْتَدْبَرَ الْقِبْلَةَ قَطَعَ الصَّلَاةَ.",
+          "fr": "Celui qui se retourne par oubli pendant la prière n'a rien à faire ; s'il le fait exprès, c'est blâmable ; et s'il tourne le dos à la qibla, il interrompt la prière.",
+          "en": "Whoever turns his head in prayer forgetfully owes nothing; if deliberately, it is disliked; and if he turns his back to the qibla, he breaks off the prayer."
+        },
+        {
+          "ar": "وَمَنْ صَلَّى بِحَرِيرٍ أَوْ ذَهَبٍ، أَوْ سَرَقَ فِي الصَّلَاةِ، أَوْ نَظَرَ مُحَرَّمًا، فَهُوَ عَاصٍ، وَصَلَاتُهُ صَحِيحَةٌ.",
+          "fr": "Celui qui prie en portant de la soie ou de l'or, qui vole pendant la prière ou qui regarde quelque chose d'interdit est pécheur, mais sa prière est valable.",
+          "en": "Whoever prays wearing silk or gold, steals during the prayer, or looks at something forbidden is sinful, but his prayer is valid."
+        },
+        {
+          "ar": "وَمَنْ غَلِطَ فِي الْقِرَاءَةِ بِكَلِمَةٍ مِنْ غَيْرِ الْقُرْآنِ سَجَدَ بَعْدَ السَّلَامِ، وَإِنْ كَانَتْ مِنَ الْقُرْآنِ فَلَا سُجُودَ عَلَيْهِ، إِلَّا أَنْ يَتَغَيَّرَ اللَّفْظُ أَوْ يَفْسُدَ الْمَعْنَى فَيَسْجُدَ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui se trompe dans la récitation en prononçant un mot qui n'est pas du Coran se prosterne après le salut ; si le mot est du Coran, il n'a pas à se prosterner, sauf si l'expression est altérée ou le sens faussé : il se prosterne alors après le salut.",
+          "en": "Whoever makes a mistake in recitation with a word not from the Qurʾān prostrates after the salām; if the word is from the Qurʾān, he owes no prostration, unless the wording is altered or the meaning corrupted, in which case he prostrates after the salām."
+        },
+        {
+          "ar": "وَمَنْ نَعَسَ فِي الصَّلَاةِ فَلَا سُجُودَ عَلَيْهِ، وَإِنْ ثَقُلَ نَوْمُهُ أَعَادَ الصَّلَاةَ وَالْوُضُوءَ.",
+          "fr": "Celui qui somnole pendant la prière n'a pas à se prosterner ; si son sommeil devient profond, il refait la prière et les ablutions.",
+          "en": "Whoever dozes in prayer owes no prostration; if his sleep becomes deep, he repeats the prayer and the wuḍūʾ."
+        },
+        {
+          "ar": "وَأَنِينُ الْمَرِيضِ مُغْتَفَرٌ، وَالتَّنَحْنُحُ لِلضَّرُورَةِ مُغْتَفَرٌ، وَلِلْإِفْهَامِ مُنْكَرٌ وَلَا تَبْطُلُ الصَّلَاةُ بِهِ.",
+          "fr": "Le gémissement du malade est pardonné ; se racler la gorge par nécessité est pardonné, et pour se faire comprendre, c'est désapprouvé, mais cela n'annule pas la prière.",
+          "en": "The groaning of a sick person is excused; clearing the throat out of necessity is excused, and doing so to communicate is disapproved, but it does not invalidate the prayer."
+        },
+        {
+          "ar": "وَمَنْ نَادَاهُ أَحَدٌ فَقَالَ لَهُ: «سُبْحَانَ اللَّهِ»، كُرِهَ وَصَحَّتْ صَلَاتُهُ.",
+          "fr": "Si quelqu'un l'appelle et qu'il lui répond « Subḥāna Allāh », c'est blâmable, mais sa prière est valable.",
+          "en": "If someone calls him and he replies “Subḥāna Allāh”, it is disliked, but his prayer is valid."
+        },
+        {
+          "ar": "وَمَنْ وَقَفَ فِي الْقِرَاءَةِ وَلَمْ يَفْتَحْ عَلَيْهِ أَحَدٌ تَرَكَ تِلْكَ الْآيَةَ وَقَرَأَ مَا بَعْدَهَا، فَإِنْ تَعَذَّرَتْ عَلَيْهِ رَكَعَ.",
+          "fr": "Celui qui reste bloqué dans sa récitation sans que personne ne lui souffle la suite laisse ce verset et récite ce qui suit ; s'il n'y arrive pas, il s'incline.",
+          "en": "Whoever gets stuck in his recitation and no one prompts him leaves that verse and recites what comes after it; if that proves impossible, he bows."
+        },
+        {
+          "ar": "وَلَا يَنْظُرُ مُصْحَفًا بَيْنَ يَدَيْهِ، إِلَّا أَنْ يَكُونَ فِي الْفَاتِحَةِ، فَلَا بُدَّ مِنْ كَمَالِهَا بِمُصْحَفٍ أَوْ غَيْرِهِ. فَإِنْ تَرَكَ مِنْهَا آيَةً سَجَدَ قَبْلَ السَّلَامِ، وَإِنْ كَانَ أَكْثَرَ بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Il ne regarde pas un exemplaire du Coran posé devant lui, sauf pour la Fātiḥa, qu'il faut absolument compléter, avec un Coran ou autrement. S'il en omet un verset, il se prosterne avant le salut ; s'il en omet davantage, sa prière est nulle.",
+          "en": "He does not look at a Muṣḥaf placed before him, except for the Fātiḥa, which must be completed, with a Muṣḥaf or otherwise. If he leaves out one verse of it, he prostrates before the salām; if more, his prayer is invalid."
+        },
+        {
+          "ar": "وَمَنْ فَتَحَ عَلَى غَيْرِ إِمَامِهِ بَطَلَتْ صَلَاتُهُ. وَلَا يَفْتَحُ عَلَى إِمَامِهِ إِلَّا أَنْ يَنْتَظِرَ الْفَتْحَ أَوْ يُفْسِدَ الْمَعْنَى.",
+          "fr": "Celui qui souffle la récitation à quelqu'un d'autre que son imam, sa prière est nulle. Il ne souffle à son imam que si celui-ci attend qu'on le lui souffle ou s'il altère le sens.",
+          "en": "Whoever prompts someone other than his own imam, his prayer is invalid. He prompts his imam only if the imam is waiting to be prompted or is corrupting the meaning."
+        },
+        {
+          "ar": "وَمَنْ جَالَ فِكْرُهُ قَلِيلًا فِي أُمُورِ الدُّنْيَا نَقَصَ ثَوَابُهُ وَلَمْ تَبْطُلْ صَلَاتُهُ.",
+          "fr": "Celui dont la pensée s'égare un peu dans les affaires de ce monde voit sa récompense diminuer, mais sa prière n'est pas annulée.",
+          "en": "Whoever's thoughts wander a little to worldly matters has his reward reduced, but his prayer is not invalid."
+        },
+        {
+          "ar": "وَمَنْ دَفَعَ الْمَاشِيَ بَيْنَ يَدَيْهِ، أَوْ سَجَدَ عَلَى شِقِّ جَبْهَتِهِ، أَوْ سَجَدَ عَلَى طَيَّةٍ أَوْ طَيَّتَيْنِ مِنْ عِمَامَتِهِ، فَلَا شَيْءَ عَلَيْهِ. وَلَا شَيْءَ فِي غَلَبَةِ الْقَيْءِ وَالْقَلَسِ فِي الصَّلَاةِ.",
+          "fr": "Celui qui repousse quelqu'un qui passe devant lui, qui se prosterne sur une partie de son front, ou sur un ou deux plis de son turban, n'a rien à faire. Rien n'est dû non plus pour un vomissement ou une remontée qu'on ne peut retenir pendant la prière.",
+          "en": "Whoever pushes back someone passing in front of him, prostrates on part of his forehead, or prostrates on one or two folds of his turban owes nothing. Nor is anything owed for vomiting or regurgitation that overcomes one during prayer."
+        }
+      ]
+    },
+    {
+      "id": "suiveur",
+      "title": {
+        "ar": "سهو المأموم",
+        "fr": "L'oubli de celui qui suit l'imam",
+        "en": "The forgetfulness of the follower"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَسَهْوُ الْمَأْمُومِ يَحْمِلُهُ الْإِمَامُ، إِلَّا أَنْ يَكُونَ مِنْ نَقْصِ الْفَرِيضَةِ.",
+          "fr": "L'imam prend en charge l'oubli de celui qui le suit, sauf s'il s'agit de l'omission d'une obligation.",
+          "en": "The imam bears the forgetfulness of the follower, unless it involves omitting an obligatory act."
+        },
+        {
+          "ar": "وَإِذَا سَهَا الْمَأْمُومُ، أَوْ نَعَسَ، أَوْ زُوحِمَ عَنِ الرُّكُوعِ، وَهُوَ فِي غَيْرِ الْأُولَى: فَإِنْ طَمِعَ فِي إِدْرَاكِ الْإِمَامِ قَبْلَ رَفْعِهِ مِنَ السَّجْدَةِ الثَّانِيَةِ رَكَعَ وَلَحِقَهُ، وَإِنْ لَمْ يَطْمَعْ تَرَكَ الرُّكُوعَ وَتَبِعَ إِمَامَهُ، وَقَضَى رَكْعَةً فِي مَوْضِعِهَا بَعْدَ سَلَامِ إِمَامِهِ.",
+          "fr": "Si celui qui suit l'imam, par oubli, somnolence ou à cause de la foule, manque l'inclinaison dans une unité autre que la première : s'il espère rejoindre l'imam avant que celui-ci ne se relève de la seconde prosternation, il s'incline et le rejoint ; sinon, il laisse l'inclinaison, suit son imam, et rattrape une unité à sa place après le salut de l'imam.",
+          "en": "If the follower, through forgetfulness, dozing or being crowded, misses the bowing in other than the first rakʿa: if he hopes to catch up with the imam before he rises from the second prostration, he bows and catches up; if not, he leaves the bowing, follows his imam, and makes up a rakʿa in its place after the imam's salām."
+        },
+        {
+          "ar": "وَإِنْ سَهَا عَنِ السُّجُودِ، أَوْ زُوحِمَ، أَوْ نَعَسَ، حَتَّى قَامَ الْإِمَامُ إِلَى رَكْعَةٍ أُخْرَى، سَجَدَ إِنْ طَمِعَ فِي إِدْرَاكِ الْإِمَامِ قَبْلَ الرُّكُوعِ، وَإِلَّا تَرَكَهُ وَتَبِعَ الْإِمَامَ، وَقَضَى رَكْعَةً أُخْرَى أَيْضًا.",
+          "fr": "S'il manque la prosternation, par oubli, à cause de la foule ou par somnolence, jusqu'à ce que l'imam se lève pour l'unité suivante, il se prosterne s'il espère rejoindre l'imam avant l'inclinaison ; sinon, il la laisse, suit l'imam et rattrape là aussi une unité.",
+          "en": "If he misses the prostration, through forgetfulness, crowding or dozing, until the imam stands for another rakʿa, he prostrates if he hopes to catch the imam before the bowing; otherwise he leaves it, follows the imam, and likewise makes up another rakʿa."
+        },
+        {
+          "ar": "وَحَيْثُ قَضَى الرَّكْعَةَ فَلَا سُجُودَ عَلَيْهِ، إِلَّا أَنْ يَكُونَ شَاكًّا فِي الرُّكُوعِ أَوِ السُّجُودِ.",
+          "fr": "Lorsqu'il rattrape l'unité, il n'a pas à se prosterner, sauf s'il doute de l'inclinaison ou de la prosternation.",
+          "en": "Whenever he makes up the rakʿa, he owes no prostration, unless he is in doubt about the bowing or the prostration."
+        }
+      ]
+    },
+    {
+      "id": "scorpion-witr",
+      "title": {
+        "ar": "قتل العقرب والشك في الوتر",
+        "fr": "Tuer un scorpion, doute dans le witr",
+        "en": "Killing a scorpion, doubt in the witr"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ جَاءَتْهُ عَقْرَبٌ أَوْ حَيَّةٌ فَقَتَلَهَا فَلَا شَيْءَ عَلَيْهِ، إِلَّا أَنْ يَطُولَ فِعْلُهُ أَوْ يَسْتَدْبِرَ الْقِبْلَةَ، فَإِنَّهُ يَقْطَعُ.",
+          "fr": "Celui vers qui vient un scorpion ou un serpent et qui le tue n'a rien à faire, sauf si son action dure longtemps ou qu'il tourne le dos à la qibla : il interrompt alors la prière.",
+          "en": "Whoever is approached by a scorpion or a snake and kills it owes nothing, unless his action is lengthy or he turns his back to the qibla, in which case he breaks off the prayer."
+        },
+        {
+          "ar": "وَمَنْ شَكَّ هَلْ هُوَ فِي الْوَتْرِ أَوْ فِي ثَانِيَةِ الشَّفْعِ جَعَلَهَا ثَانِيَةَ الشَّفْعِ، وَسَجَدَ بَعْدَ السَّلَامِ، ثُمَّ أَوْتَرَ.",
+          "fr": "Celui qui doute d'être dans le witr ou dans la seconde unité du shafʿ la considère comme la seconde du shafʿ, se prosterne après le salut, puis prie le witr.",
+          "en": "Whoever doubts whether he is in the witr or in the second rakʿa of the shafʿ treats it as the second of the shafʿ, prostrates after the salām, and then prays the witr."
+        },
+        {
+          "ar": "وَمَنْ تَكَلَّمَ بَيْنَ الشَّفْعِ وَالْوَتْرِ سَاهِيًا فَلَا شَيْءَ عَلَيْهِ، وَإِنْ كَانَ عَامِدًا كُرِهَ وَلَا شَيْءَ عَلَيْهِ.",
+          "fr": "Celui qui parle par oubli entre le shafʿ et le witr n'a rien à faire ; s'il le fait volontairement, c'est blâmable, mais il n'a rien à faire.",
+          "en": "Whoever speaks forgetfully between the shafʿ and the witr owes nothing; if deliberately, it is disliked, but he owes nothing."
+        }
+      ]
+    },
+    {
+      "id": "retardataire",
+      "title": {
+        "ar": "سهو المسبوق",
+        "fr": "Le retardataire (masbūq)",
+        "en": "The latecomer (masbūq)"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَالْمَسْبُوقُ إِنْ أَدْرَكَ مَعَ الْإِمَامِ أَقَلَّ مِنْ رَكْعَةٍ فَلَا يَسْجُدُ مَعَهُ لَا قَبْلِيًّا وَلَا بَعْدِيًّا، فَإِنْ سَجَدَ مَعَهُ بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Le retardataire qui n'a rattrapé avec l'imam qu'un peu moins d'une unité ne se prosterne pas avec lui, ni avant ni après le salut ; s'il se prosterne avec lui, sa prière est nulle.",
+          "en": "The latecomer who catches less than a rakʿa with the imam does not prostrate with him, neither before nor after the salām; if he prostrates with him, his prayer is invalid."
+        },
+        {
+          "ar": "وَإِنْ أَدْرَكَ رَكْعَةً كَامِلَةً أَوْ أَكْثَرَ سَجَدَ مَعَهُ الْقَبْلِيَّ، وَأَخَّرَ الْبَعْدِيَّ حَتَّى يُتِمَّ صَلَاتَهُ فَيَسْجُدَ بَعْدَ سَلَامِهِ. فَإِنْ سَجَدَ مَعَ الْإِمَامِ عَامِدًا بَطَلَتْ صَلَاتُهُ، وَإِنْ كَانَ سَاهِيًا سَجَدَ بَعْدَ السَّلَامِ.",
+          "fr": "S'il a rattrapé une unité complète ou plus, il fait avec l'imam la prosternation d'avant le salut, mais retarde celle d'après le salut jusqu'à avoir terminé sa prière, et se prosterne après son propre salut. S'il fait cette dernière avec l'imam volontairement, sa prière est nulle ; s'il le fait par oubli, il se prosterne après le salut.",
+          "en": "If he catches a complete rakʿa or more, he does the prostration before the salām with the imam, but delays the one after the salām until he completes his prayer, and prostrates after his own salām. If he prostrates [the latter] with the imam deliberately, his prayer is invalid; if forgetfully, he prostrates after the salām."
+        },
+        {
+          "ar": "وَإِنْ سَهَا الْمَسْبُوقُ بَعْدَ سَلَامِ الْإِمَامِ فَهُوَ كَالْمُصَلِّي وَحْدَهُ. وَإِذَا تَرَتَّبَ عَلَى الْمَسْبُوقِ بَعْدِيٌّ مِنْ جِهَةِ إِمَامِهِ وَقَبْلِيٌّ مِنْ جِهَةِ نَفْسِهِ أَجْزَأَهُ الْقَبْلِيُّ.",
+          "fr": "Si le retardataire commet un oubli après le salut de l'imam, il est comme celui qui prie seul. S'il doit une prosternation d'après le salut du fait de son imam et une prosternation d'avant le salut de son propre fait, celle d'avant le salut lui suffit.",
+          "en": "If the latecomer forgets something after the imam's salām, he is like one praying alone. If he owes a prostration after the salām because of his imam and one before the salām because of himself, the one before the salām suffices."
+        }
+      ]
+    },
+    {
+      "id": "piliers",
+      "title": {
+        "ar": "نسيان الأركان",
+        "fr": "L'oubli d'un pilier",
+        "en": "Forgetting a pillar"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَمَنْ نَسِيَ الرُّكُوعَ وَتَذَكَّرَهُ فِي السُّجُودِ رَجَعَ قَائِمًا، وَيُسْتَحَبُّ لَهُ أَنْ يُعِيدَ شَيْئًا مِنَ الْقِرَاءَةِ، ثُمَّ يَرْكَعُ، وَيَسْجُدُ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui a oublié l'inclinaison et s'en souvient pendant la prosternation revient en position debout ; il lui est recommandé de reprendre un peu de récitation, puis il s'incline, et se prosterne après le salut.",
+          "en": "Whoever forgets the bowing and remembers it in the prostration returns to standing; it is recommended that he repeat some of the recitation, then he bows, and prostrates after the salām."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ سَجْدَةً وَاحِدَةً وَتَذَكَّرَهَا بَعْدَ قِيَامِهِ رَجَعَ جَالِسًا وَسَجَدَهَا، إِلَّا أَنْ يَكُونَ قَدْ جَلَسَ قَبْلَ الْقِيَامِ فَلَا يُعِيدُ الْجُلُوسَ. وَمَنْ نَسِيَ سَجْدَتَيْنِ خَرَّ سَاجِدًا وَلَمْ يَجْلِسْ، وَيَسْجُدُ فِي جَمِيعِ ذَلِكَ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui a oublié une prosternation et s'en souvient après s'être levé revient en position assise et l'accomplit, sauf s'il s'était déjà assis avant de se lever : il ne refait pas la position assise. Celui qui a oublié les deux prosternations se laisse tomber directement en prosternation sans s'asseoir. Dans tous ces cas, il se prosterne après le salut.",
+          "en": "Whoever forgets one prostration and remembers it after standing returns to sitting and performs it, unless he had already sat before standing, in which case he does not repeat the sitting. Whoever forgets both prostrations goes straight down into prostration without sitting. In all of these cases he prostrates after the salām."
+        },
+        {
+          "ar": "وَإِنْ تَذَكَّرَ السُّجُودَ بَعْدَ رَفْعِ رَأْسِهِ مِنَ الرَّكْعَةِ الَّتِي تَلِيهَا، تَمَادَى عَلَى صَلَاتِهِ وَلَمْ يَرْجِعْ، وَأَلْغَى رَكْعَةَ السَّهْوِ، وَزَادَ رَكْعَةً فِي مَوْضِعِهَا بَانِيًا.",
+          "fr": "S'il ne se souvient de la prosternation qu'après s'être relevé de l'inclinaison de l'unité suivante, il poursuit sa prière sans revenir en arrière, annule l'unité de l'oubli et ajoute une unité à sa place, en complétant sa prière.",
+          "en": "If he remembers the prostration only after raising his head from the bowing of the following rakʿa, he continues his prayer without going back, cancels the rakʿa of the mistake, and adds a rakʿa in its place, building on what he has done."
+        },
+        {
+          "ar": "وَسَجَدَ قَبْلَ السَّلَامِ إِنْ كَانَتْ مِنَ الْأُولَيَيْنِ وَتَذَكَّرَ بَعْدَ عَقْدِ الثَّالِثَةِ، وَبَعْدَ السَّلَامِ إِنْ لَمْ تَكُنْ مِنَ الْأُولَيَيْنِ، أَوْ كَانَتْ مِنْهُمَا وَتَذَكَّرَ قَبْلَ عَقْدِ الثَّالِثَةِ، لِأَنَّ السُّورَةَ وَالْجُلُوسَ لَمْ يَفُوتَا.",
+          "fr": "Il se prosterne avant le salut si l'unité annulée était l'une des deux premières et qu'il s'en est souvenu après avoir accompli l'inclinaison de la troisième ; et après le salut si elle n'était pas l'une des deux premières, ou si elle l'était mais qu'il s'en est souvenu avant l'inclinaison de la troisième, car la sourate et la position assise n'ont alors pas été manquées.",
+          "en": "He prostrates before the salām if it was one of the first two rakʿas and he remembered after completing the bowing of the third; and after the salām if it was not one of the first two, or it was and he remembered before completing the bowing of the third, because the sūra and the sitting have not been missed."
+        },
+        {
+          "ar": "وَمَنْ سَلَّمَ شَاكًّا فِي كَمَالِ صَلَاتِهِ بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Celui qui salue en doutant d'avoir complété sa prière, sa prière est nulle.",
+          "en": "Whoever says the salām while doubting whether he has completed his prayer, his prayer is invalid."
+        }
+      ]
+    },
+    {
+      "id": "surerogatoire",
+      "title": {
+        "ar": "السهو في النافلة",
+        "fr": "L'oubli dans la prière surérogatoire",
+        "en": "Forgetfulness in voluntary prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَالسَّهْوُ فِي صَلَاةِ الْقَضَاءِ كَالسَّهْوِ فِي صَلَاةِ الْأَدَاءِ. وَالسَّهْوُ فِي النَّافِلَةِ كَالسَّهْوِ فِي الْفَرِيضَةِ إِلَّا فِي سِتِّ مَسَائِلَ: الْفَاتِحَةِ، وَالسُّورَةِ، وَالسِّرِّ، وَالْجَهْرِ، وَزِيَادَةِ رَكْعَةٍ، وَنِسْيَانِ بَعْضِ الْأَرْكَانِ إِنْ طَالَ.",
+          "fr": "L'oubli dans une prière de rattrapage est comme l'oubli dans une prière accomplie à son heure. L'oubli dans la prière surérogatoire est comme dans la prière obligatoire, sauf dans six cas : la Fātiḥa, la sourate, la voix basse, la voix haute, l'ajout d'une unité, et l'oubli de certains piliers si le temps est long.",
+          "en": "Forgetfulness in a make-up prayer is like forgetfulness in a prayer performed on time. Forgetfulness in voluntary prayer is like that in obligatory prayer except in six matters: the Fātiḥa, the sūra, silent recitation, audible recitation, adding a rakʿa, and forgetting some of the pillars if a long time passes."
+        },
+        {
+          "ar": "فَمَنْ نَسِيَ الْفَاتِحَةَ فِي النَّافِلَةِ وَتَذَكَّرَ بَعْدَ الرُّكُوعِ تَمَادَى وَسَجَدَ قَبْلَ السَّلَامِ، بِخِلَافِ الْفَرِيضَةِ فَإِنَّهُ يُلْغِي تِلْكَ الرَّكْعَةَ وَيَزِيدُ أُخْرَى وَيَتَمَادَى، وَيَكُونُ سُجُودُهُ كَمَا ذَكَرْنَا فِي تَارِكِ السُّجُودِ.",
+          "fr": "Celui qui oublie la Fātiḥa dans une prière surérogatoire et s'en souvient après l'inclinaison continue et se prosterne avant le salut ; contrairement à la prière obligatoire, où il annule cette unité, en ajoute une autre et continue, sa prosternation suivant alors ce que nous avons dit pour celui qui omet une prosternation.",
+          "en": "Whoever forgets the Fātiḥa in a voluntary prayer and remembers after bowing continues and prostrates before the salām; unlike the obligatory prayer, in which he cancels that rakʿa, adds another and continues, his prostration being as we described for one who omits a prostration."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ السُّورَةَ أَوِ الْجَهْرَ أَوِ السِّرَّ فِي النَّافِلَةِ وَتَذَكَّرَ بَعْدَ الرُّكُوعِ تَمَادَى وَلَا سُجُودَ عَلَيْهِ، بِخِلَافِ الْفَرِيضَةِ.",
+          "fr": "Celui qui oublie la sourate, la voix haute ou la voix basse dans une prière surérogatoire et s'en souvient après l'inclinaison continue sans prosternation, contrairement à la prière obligatoire.",
+          "en": "Whoever forgets the sūra, audible or silent recitation in a voluntary prayer and remembers after bowing continues and owes no prostration, unlike the obligatory prayer."
+        },
+        {
+          "ar": "وَمَنْ قَامَ إِلَى ثَالِثَةٍ فِي النَّافِلَةِ: فَإِنْ تَذَكَّرَ قَبْلَ عَقْدِ الرُّكُوعِ رَجَعَ وَسَجَدَ بَعْدَ السَّلَامِ، وَإِنْ عَقَدَ الثَّالِثَةَ تَمَادَى وَزَادَ الرَّابِعَةَ وَسَجَدَ قَبْلَ السَّلَامِ، بِخِلَافِ الْفَرِيضَةِ فَإِنَّهُ يَرْجِعُ مَتَى مَا ذَكَرَ وَيَسْجُدُ بَعْدَ السَّلَامِ.",
+          "fr": "Celui qui se lève pour une troisième unité dans une prière surérogatoire : s'il s'en souvient avant d'avoir accompli l'inclinaison, il revient [s'asseoir] et se prosterne après le salut ; s'il a accompli [l'inclinaison de] la troisième, il continue, ajoute une quatrième et se prosterne avant le salut. Contrairement à la prière obligatoire, où il revient dès qu'il s'en souvient et se prosterne après le salut.",
+          "en": "Whoever stands for a third rakʿa in a voluntary prayer: if he remembers before completing the bowing, he returns and prostrates after the salām; if he has completed the third, he continues, adds a fourth and prostrates before the salām. Unlike the obligatory prayer, in which he returns whenever he remembers and prostrates after the salām."
+        },
+        {
+          "ar": "وَمَنْ نَسِيَ رُكْنًا مِنَ النَّافِلَةِ كَالرُّكُوعِ أَوِ السُّجُودِ، وَلَمْ يَتَذَكَّرْ حَتَّى سَلَّمَ وَطَالَ، فَلَا إِعَادَةَ عَلَيْهِ، بِخِلَافِ الْفَرِيضَةِ فَإِنَّهُ يُعِيدُهَا أَبَدًا.",
+          "fr": "Celui qui oublie un pilier dans une prière surérogatoire, comme l'inclinaison ou la prosternation, et ne s'en souvient qu'après avoir salué et qu'un long moment s'est écoulé, n'a pas à la refaire ; contrairement à la prière obligatoire, qu'il doit refaire sans limite de temps.",
+          "en": "Whoever forgets a pillar of a voluntary prayer, such as the bowing or prostration, and does not remember until after the salām and a long time has passed, need not repeat it; unlike the obligatory prayer, which he must repeat whenever it is."
+        },
+        {
+          "ar": "وَمَنْ قَطَعَ النَّافِلَةَ عَامِدًا، أَوْ تَرَكَ مِنْهَا رَكْعَةً أَوْ سَجْدَةً عَامِدًا، أَعَادَهَا أَبَدًا. وَمَنْ تَنَهَّدَ فِي صَلَاتِهِ فَلَا شَيْءَ عَلَيْهِ، إِلَّا أَنْ يَنْطِقَ بِحُرُوفٍ.",
+          "fr": "Celui qui interrompt volontairement une prière surérogatoire, ou en omet volontairement une unité ou une prosternation, doit la refaire sans limite de temps. Celui qui soupire pendant sa prière n'a rien à faire, sauf s'il prononce des sons articulés.",
+          "en": "Whoever deliberately breaks off a voluntary prayer, or deliberately omits a rakʿa or prostration from it, must repeat it whenever it is. Whoever sighs in his prayer owes nothing, unless he utters letters."
+        }
+      ]
+    },
+    {
+      "id": "erreurs-imam",
+      "title": {
+        "ar": "سهو الإمام",
+        "fr": "Les oublis de l'imam",
+        "en": "The imam's mistakes"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَإِذَا سَهَا الْإِمَامُ بِنَقْصٍ أَوْ زِيَادَةٍ سَبَّحَ بِهِ الْمَأْمُومُ.",
+          "fr": "Quand l'imam commet un oubli par omission ou par ajout, celui qui le suit dit « Subḥāna Allāh » pour l'avertir.",
+          "en": "When the imam forgets by omitting or adding something, the follower says “Subḥāna Allāh” to alert him."
+        },
+        {
+          "ar": "وَإِذَا قَامَ إِمَامُكَ مِنْ رَكْعَتَيْنِ فَسَبِّحْ بِهِ، فَإِنْ فَارَقَ الْأَرْضَ فَاتْبَعْهُ. وَإِنْ جَلَسَ فِي الْأُولَى أَوْ فِي الثَّالِثَةِ فَقُمْ وَلَا تَجْلِسْ مَعَهُ.",
+          "fr": "Si ton imam se lève après deux unités [sans s'asseoir], dis « Subḥāna Allāh » ; s'il a quitté le sol, suis-le. S'il s'assied après la première ou la troisième unité, lève-toi et ne t'assieds pas avec lui.",
+          "en": "If your imam stands up after two rakʿas, say “Subḥāna Allāh”; if he has left the ground, follow him. If he sits after the first or the third, stand and do not sit with him."
+        },
+        {
+          "ar": "وَإِنْ سَجَدَ وَاحِدَةً وَتَرَكَ الثَّانِيَةَ فَسَبِّحْ بِهِ وَلَا تَقُمْ مَعَهُ، إِلَّا أَنْ تَخَافَ عَقْدَ رُكُوعِهِ فَاتْبَعْهُ، وَلَا تَجْلِسْ بَعْدَ ذَلِكَ مَعَهُ، لَا فِي ثَانِيَةٍ وَلَا فِي رَابِعَةٍ.",
+          "fr": "S'il fait une seule prosternation et omet la seconde, dis « Subḥāna Allāh » et ne te lève pas avec lui, sauf si tu crains qu'il n'accomplisse son inclinaison : suis-le alors, mais ne t'assieds plus avec lui ensuite, ni à la deuxième ni à la quatrième unité.",
+          "en": "If he makes one prostration and leaves out the second, say “Subḥāna Allāh” and do not stand with him, unless you fear he will complete his bowing; then follow him, but do not sit with him after that, neither in the second nor in the fourth rakʿa."
+        },
+        {
+          "ar": "فَإِذَا سَلَّمَ فَزِدْ رَكْعَةً أُخْرَى بَدَلًا مِنَ الرَّكْعَةِ الَّتِي أَلْغَيْتَهَا، بَانِيًا، وَتَسْجُدُ قَبْلَ السَّلَامِ. فَإِنْ كُنْتُمْ جَمَاعَةً فَالْأَفْضَلُ لَكُمْ أَنْ تُقَدِّمُوا وَاحِدًا يُتِمُّ بِكُمْ.",
+          "fr": "Quand il salue, ajoute une autre unité à la place de celle que tu as annulée, en complétant ta prière, et prosterne-toi avant le salut. Si vous êtes en groupe, il est préférable de désigner l'un d'entre vous pour vous diriger jusqu'à la fin.",
+          "en": "When he says the salām, add another rakʿa in place of the one you cancelled, building on your prayer, and prostrate before the salām. If you are a group, it is better for you to put one of you forward to complete the prayer with you."
+        },
+        {
+          "ar": "وَإِذَا زَادَ الْإِمَامُ سَجْدَةً ثَالِثَةً فَسَبِّحْ بِهِ وَلَا تَسْجُدْ مَعَهُ.",
+          "fr": "Si l'imam ajoute une troisième prosternation, dis « Subḥāna Allāh » et ne te prosterne pas avec lui.",
+          "en": "If the imam adds a third prostration, say “Subḥāna Allāh” and do not prostrate with him."
+        },
+        {
+          "ar": "وَإِذَا قَامَ الْإِمَامُ إِلَى خَامِسَةٍ تَبِعَهُ مَنْ تَيَقَّنَ مُوجِبَهَا أَوْ شَكَّ فِيهِ، وَجَلَسَ مَنْ تَيَقَّنَ زِيَادَتَهَا، فَإِنْ جَلَسَ الْأَوَّلُ وَقَامَ الثَّانِي بَطَلَتْ صَلَاتُهُ.",
+          "fr": "Si l'imam se lève pour une cinquième unité, le suit celui qui est certain qu'elle est due ou qui en doute, et reste assis celui qui est certain qu'elle est en trop. Si le premier reste assis ou si le second se lève, sa prière est nulle.",
+          "en": "If the imam stands for a fifth rakʿa, whoever is certain it is required or is in doubt follows him, and whoever is certain it is extra remains seated. If the first sits or the second stands, his prayer is invalid."
+        },
+        {
+          "ar": "وَإِذَا سَلَّمَ الْإِمَامُ قَبْلَ كَمَالِ الصَّلَاةِ سَبَّحَ بِهِ مَنْ خَلْفَهُ، فَإِنْ صَدَّقَهُ كَمَّلَ صَلَاتَهُ وَسَجَدَ بَعْدَ السَّلَامِ. وَإِنْ شَكَّ فِي خَبَرِهِ سَأَلَ عَدْلَيْنِ، وَجَازَ لَهُمَا الْكَلَامُ فِي ذَلِكَ.",
+          "fr": "Si l'imam salue avant d'avoir terminé la prière, ceux qui sont derrière lui disent « Subḥāna Allāh ». S'il les croit, il complète sa prière et se prosterne après le salut. S'il doute de ce qu'on lui signale, il interroge deux personnes dignes de confiance, et il leur est permis de parler à ce sujet.",
+          "en": "If the imam says the salām before completing the prayer, those behind him say “Subḥāna Allāh”. If he believes them, he completes his prayer and prostrates after the salām. If he doubts what they indicate, he asks two upright people, and they are permitted to speak about it."
+        },
+        {
+          "ar": "وَإِنْ تَيَقَّنَ الْكَمَالَ عَمِلَ عَلَى يَقِينِهِ وَتَرَكَ الْعَدْلَيْنِ، إِلَّا أَنْ يَكْثُرَ النَّاسُ خَلْفَهُ فَيَتْرُكَ يَقِينَهُ وَيَرْجِعَ إِلَيْهِمْ.",
+          "fr": "S'il est certain d'avoir terminé, il agit selon sa certitude et ne tient pas compte des deux témoins, sauf si les gens derrière lui sont nombreux : il délaisse alors sa certitude et se range à leur avis.",
+          "en": "If he is certain he has completed it, he acts on his certainty and disregards the two, unless there are many people behind him, in which case he leaves his certainty and defers to them."
+        }
+      ]
+    }
+  ]
+}

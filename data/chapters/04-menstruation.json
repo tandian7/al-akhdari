@@ -1,0 +1,61 @@
+{
+  "id": "menstruation",
+  "number": 4,
+  "title": {
+    "ar": "فصل في الحيض",
+    "fr": "Les menstrues",
+    "en": "Menstruation"
+  },
+  "sections": [
+    {
+      "id": "duree",
+      "title": {
+        "ar": "مدة الحيض",
+        "fr": "La durée des menstrues",
+        "en": "The length of menstruation"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَالنِّسَاءُ: مُبْتَدَأَةٌ، وَمُعْتَادَةٌ، وَحَامِلٌ.",
+          "fr": "Les femmes sont de trois catégories : celle qui a ses premières règles (mubtadaʾa), celle qui a une habitude établie (muʿtāda) et la femme enceinte.",
+          "en": "Women are of three kinds: the one menstruating for the first time (mubtadaʾa), the one with an established habit (muʿtāda), and the pregnant woman."
+        },
+        {
+          "ar": "وَأَكْثَرُ الْحَيْضِ لِلْمُبْتَدَأَةِ خَمْسَةَ عَشَرَ يَوْمًا. وَلِلْمُعْتَادَةِ عَادَتُهَا، فَإِنْ تَمَادَى بِهَا الدَّمُ زَادَتْ ثَلَاثَةَ أَيَّامٍ مَا لَمْ تُجَاوِزْ خَمْسَةَ عَشَرَ يَوْمًا.",
+          "fr": "La durée maximale des règles est de quinze jours pour celle qui a ses premières règles. Pour celle qui a une habitude, c'est la durée de son habitude ; si le sang continue, elle ajoute trois jours, tant qu'elle ne dépasse pas quinze jours.",
+          "en": "The maximum period for the first-time menstruant is fifteen days. For the woman with a habit, it is her usual length; if the blood continues, she adds three days, as long as she does not exceed fifteen days."
+        },
+        {
+          "ar": "وَلِلْحَامِلِ بَعْدَ ثَلَاثَةِ أَشْهُرٍ خَمْسَةَ عَشَرَ يَوْمًا وَنَحْوُهَا، وَبَعْدَ سِتَّةِ أَشْهُرٍ عِشْرُونَ وَنَحْوُهَا.",
+          "fr": "Pour la femme enceinte, après trois mois [de grossesse], c'est quinze jours environ, et après six mois, vingt jours environ.",
+          "en": "For the pregnant woman, after three months [of pregnancy] it is about fifteen days, and after six months about twenty."
+        },
+        {
+          "ar": "فَإِنْ تَقَطَّعَ الدَّمُ لَفَّقَتْ أَيَّامَهُ حَتَّى تُكَمِّلَ عَادَتَهَا.",
+          "fr": "Si le sang s'interrompt [puis reprend], elle additionne les jours de sang jusqu'à compléter son habitude.",
+          "en": "If the blood is intermittent, she adds the days of bleeding together until she completes her habit."
+        }
+      ]
+    },
+    {
+      "id": "interdits",
+      "title": {
+        "ar": "ما يحرم على الحائض",
+        "fr": "Ce qui est interdit pendant les menstrues",
+        "en": "What is forbidden during menstruation"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَلَا يَحِلُّ لِلْحَائِضِ صَلَاةٌ، وَلَا صَوْمٌ، وَلَا طَوَافٌ، وَلَا مَسُّ مُصْحَفٍ، وَلَا دُخُولُ مَسْجِدٍ. وَعَلَيْهَا قَضَاءُ الصَّوْمِ دُونَ الصَّلَاةِ، وَقِرَاءَتُهَا جَائِزَةٌ.",
+          "fr": "Il n'est pas permis à la femme en menstrues de prier, de jeûner, de faire le ṭawāf, de toucher le Coran ou d'entrer dans une mosquée. Elle doit rattraper le jeûne, mais pas la prière. Il lui est permis de réciter [le Coran].",
+          "en": "A menstruating woman may not pray, fast, perform ṭawāf, touch the Muṣḥaf or enter a mosque. She must make up the fast but not the prayer. Her reciting [the Qurʾān] is permitted."
+        },
+        {
+          "ar": "وَلَا يَحِلُّ لِزَوْجِهَا فَرْجُهَا، وَلَا مَا بَيْنَ سُرَّتِهَا وَرُكْبَتَيْهَا، حَتَّى تَغْتَسِلَ.",
+          "fr": "Son mari ne doit approcher ni son sexe, ni ce qui se trouve entre son nombril et ses genoux, tant qu'elle n'a pas fait le grand lavage.",
+          "en": "Her husband may not approach her private part, nor what is between her navel and her knees, until she has performed ghusl."
+        }
+      ]
+    }
+  ]
+}

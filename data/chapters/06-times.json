@@ -1,0 +1,56 @@
+{
+  "id": "heures",
+  "number": 6,
+  "title": {
+    "ar": "فصل في الأوقات",
+    "fr": "Les heures des prières",
+    "en": "The prayer times"
+  },
+  "sections": [
+    {
+      "id": "heures-prieres",
+      "title": {
+        "ar": "أوقات الصلوات",
+        "fr": "Les heures de chaque prière",
+        "en": "The time of each prayer"
+      },
+      "paragraphs": [
+        {
+          "ar": "الْوَقْتُ الْمُخْتَارُ لِلظُّهْرِ مِنْ زَوَالِ الشَّمْسِ إِلَى آخِرِ الْقَامَةِ، وَالْمُخْتَارُ لِلْعَصْرِ مِنَ الْقَامَةِ إِلَى الِاصْفِرَارِ، وَضَرُورِيُّهُمَا إِلَى الْغُرُوبِ.",
+          "fr": "L'heure de choix (mukhtār) du ẓuhr va du déclin du soleil jusqu'à la fin de la « hauteur » (quand l'ombre d'un objet égale sa taille). L'heure de choix du ʿaṣr va de cette « hauteur » jusqu'au jaunissement du soleil. Leur heure de nécessité (ḍarūrī) s'étend jusqu'au coucher du soleil.",
+          "en": "The preferred time (mukhtār) of Ẓuhr is from the sun's passing the meridian until the end of the “stature” (when an object's shadow equals its height). The preferred time of ʿAṣr is from the stature until the sun yellows. Their time of necessity (ḍarūrī) extends until sunset."
+        },
+        {
+          "ar": "وَالْمُخْتَارُ لِلْمَغْرِبِ: قَدْرُ مَا تُصَلَّى فِيهِ بَعْدَ شُرُوطِهَا. وَالْمُخْتَارُ لِلْعِشَاءِ مِنْ مَغِيبِ الشَّفَقِ إِلَى ثُلُثِ اللَّيْلِ الْأَوَّلِ، وَضَرُورِيُّهُمَا إِلَى طُلُوعِ الْفَجْرِ.",
+          "fr": "L'heure de choix du maghrib est le temps nécessaire pour la prier après en avoir rempli les conditions. L'heure de choix de la ʿishāʾ va de la disparition du crépuscule rouge jusqu'à la fin du premier tiers de la nuit. Leur heure de nécessité s'étend jusqu'à l'aube.",
+          "en": "The preferred time of Maghrib is the time needed to pray it after fulfilling its conditions. The preferred time of ʿIshāʾ is from the disappearance of the twilight to the end of the first third of the night. Their time of necessity extends until dawn."
+        },
+        {
+          "ar": "وَالْمُخْتَارُ لِلصُّبْحِ مِنَ الْفَجْرِ إِلَى الْإِسْفَارِ الْأَعْلَى، وَضَرُورِيُّهُ إِلَى طُلُوعِ الشَّمْسِ. وَالْقَضَاءُ فِي الْجَمِيعِ مَا وَرَاءَ ذَلِكَ.",
+          "fr": "L'heure de choix du ṣubḥ va de l'aube jusqu'à la pleine clarté, et son heure de nécessité jusqu'au lever du soleil. Au-delà de ces limites, toute prière est un rattrapage (qaḍāʾ).",
+          "en": "The preferred time of Ṣubḥ is from dawn until full daylight, and its time of necessity until sunrise. Beyond these, every prayer is a make-up (qaḍāʾ)."
+        },
+        {
+          "ar": "وَمَنْ أَخَّرَ الصَّلَاةَ حَتَّى خَرَجَ وَقْتُهَا فَعَلَيْهِ ذَنْبٌ عَظِيمٌ، إِلَّا أَنْ يَكُونَ نَاسِيًا أَوْ نَائِمًا.",
+          "fr": "Celui qui retarde la prière jusqu'à ce que son heure soit passée commet un grand péché, sauf s'il l'a oubliée ou s'il dormait.",
+          "en": "Whoever delays the prayer until its time has passed bears a great sin, unless he forgot it or was asleep."
+        }
+      ]
+    },
+    {
+      "id": "heures-interdites",
+      "title": {
+        "ar": "أوقات النهي عن النافلة",
+        "fr": "Les moments où la prière surérogatoire est interdite",
+        "en": "Times when voluntary prayer is forbidden"
+      },
+      "paragraphs": [
+        {
+          "ar": "وَلَا تُصَلَّى نَافِلَةٌ بَعْدَ صَلَاةِ الصُّبْحِ إِلَى ارْتِفَاعِ الشَّمْسِ، وَبَعْدَ صَلَاةِ الْعَصْرِ إِلَى صَلَاةِ الْمَغْرِبِ، وَبَعْدَ طُلُوعِ الْفَجْرِ إِلَّا الْوِرْدَ لِنَائِمٍ عَنْهُ، وَعِنْدَ جُلُوسِ إِمَامِ الْجُمُعَةِ عَلَى الْمِنْبَرِ، وَبَعْدَ الْجُمُعَةِ حَتَّى يَخْرُجَ مِنَ الْمَسْجِدِ.",
+          "fr": "On ne prie pas de prière surérogatoire : après la prière du ṣubḥ jusqu'à ce que le soleil soit monté ; après la prière du ʿaṣr jusqu'à la prière du maghrib ; après l'aube, sauf le wird [habituel de la nuit] pour celui qui l'a manqué en dormant ; quand l'imam du vendredi est assis sur le minbar ; et après la prière du vendredi jusqu'à ce qu'on soit sorti de la mosquée.",
+          "en": "No voluntary prayer is prayed: after the Ṣubḥ prayer until the sun has risen high; after the ʿAṣr prayer until the Maghrib prayer; after dawn, except the night wird for one who slept through it; when the Jumuʿa imam is sitting on the minbar; and after Jumuʿa until one has left the mosque."
+        }
+      ]
+    }
+  ]
+}
