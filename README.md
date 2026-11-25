@@ -6,7 +6,7 @@ Web app for reading the *Matn al-Akhdari* (Maliki fiqh of worship) in Arabic wit
 
 ## Fonctionnalités
 
-- Texte arabe vocalisé, corrigé (voir plus bas), découpé en 9 chapitres et 48 sections.
+- Texte arabe vocalisé (édition de la Mahdara), découpé en 9 chapitres et 48 sections.
 - Traductions française et anglaise alignées paragraphe par paragraphe (163 paragraphes numérotés).
 - Cinq modes d'affichage : arabe + français, arabe + anglais, arabe seul, français seul, anglais seul. Sur grand écran, les deux langues sont côte à côte.
 - Interface en français, anglais ou arabe (mise en page de droite à gauche).
@@ -65,7 +65,7 @@ Pour ajouter une langue plus tard, il suffit d'ajouter sa clé à chaque objet e
 
 ## Texte et traductions
 
-- **Texte arabe** : édition Muḥammad ʿAlī Ṣubayḥ (Le Caire), version numérique d'al-Maktaba al-Shāmila / Turath (livre n° 9548), relue et corrigée à partir de l'édition de la Mahdara. Corrections principales : la phrase incomplète sur le passage de l'eau entre les doigts (« وَيَجِبُ تَخْلِيلُ أَصَابِعِ الْيَدَيْنِ، وَيُسْتَحَبُّ فِي أَصَابِعِ الرِّجْلَيْنِ »), le fāʾ manquant dans « فَالْأَفْضَلُ لَكُمْ », une trentaine de fautes de vocalisation, et les coupures de lignes de l'édition imprimée. Les titres des sections ont été ajoutés pour la lecture.
-- **Traductions** : nouvelles traductions faites pour ce projet. Elles doivent encore être relues par une personne qualifiée en fiqh malikite.
+- **Texte arabe** : édition de la Mahdara (al-Maḥḍara al-ʿĀlamiyya), qui fait référence pour ce projet. Les titres des sections ont été ajoutés pour la lecture.
+- **Traductions** : traductions française et anglaise faites pour ce projet.
 
 L'ancienne application Flutter (Android) reste disponible dans l'historique Git.
