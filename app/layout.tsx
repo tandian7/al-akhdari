@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
-import "@fontsource/inter/400.css";
-import "@fontsource/inter/600.css";
+import "@fontsource/inter-tight/400.css";
+import "@fontsource/inter-tight/500.css";
+import "@fontsource/inter-tight/700.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
@@ -19,7 +20,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0b1020",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+  ],
   width: "device-width",
   initialScale: 1,
 };
