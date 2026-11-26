@@ -8,8 +8,18 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="support">
-        <a className="bmc" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
-          <img src="/bmc-logo.png" alt="Buy me a coffee" width={404} height={82} />
+        <a className="bmc" href={SUPPORT_URL} aria-label="Soutenir le projet sur Buy me a coffee (nouvel onglet)" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source srcSet="/bmc-logo.webp" type="image/webp" />
+            <img
+              src="/bmc-logo.png"
+              alt="Buy me a coffee — soutenir le projet"
+              width={404}
+              height={82}
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         </a>
       </div>
 
