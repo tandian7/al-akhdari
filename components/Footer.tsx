@@ -1,25 +1,23 @@
 import Link from "next/link";
 import { T } from "./T";
 
-export const SUPPORT_URL = "https://buymeacoffee.com/lansanacisse";
+export const SUPPORT_URL = "https://ko-fi.com/tandian";
 
 export function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
       <div className="support">
-        <a className="bmc" href={SUPPORT_URL} aria-label="Soutenir le projet sur Buy me a coffee (nouvel onglet)" target="_blank" rel="noopener noreferrer">
-          <picture>
-            <source srcSet="/bmc-logo.webp" type="image/webp" />
-            <img
-              src="/bmc-logo.png"
-              alt="Buy me a coffee — soutenir le projet"
-              width={404}
-              height={82}
-              loading="lazy"
-              decoding="async"
-            />
-          </picture>
+        <a className="kofi" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
+          {/* Official Ko-fi button image, served by Ko-fi */}
+          <img
+            src="https://storage.ko-fi.com/cdn/kofi6.png?v=6"
+            alt="Buy Me a Coffee at ko-fi.com"
+            width={143}
+            height={36}
+            loading="lazy"
+            decoding="async"
+          />
         </a>
       </div>
 
