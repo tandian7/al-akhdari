@@ -20,13 +20,13 @@ export function Header() {
           </span>
         </Link>
         <nav className="header-nav" aria-label="Navigation">
+          <LangToggle />
           <Link href="/#sommaire" className="header-link header-link-toc">
             <T k="contents" />
           </Link>
           <Link href="/a-propos/" className="header-link header-link-about">
             <T k="about" />
           </Link>
-          <LangToggle />
           <SettingsPanel />
         </nav>
       </div>
