@@ -9,7 +9,6 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { OG_IMAGE, pageSeo, SITE_NAME, SITE_URL } from "@/lib/seo";
-import { LanguageGate } from "@/components/LanguageGate";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
@@ -79,7 +78,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Header />
           <main id="main">{children}</main>
           <Footer />
-          <LanguageGate />
         </SettingsProvider>
       </body>
     </html>
