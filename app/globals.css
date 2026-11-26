@@ -436,9 +436,23 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 /* ───────────────── Footer ───────────────── */
 .site-footer { margin-top: 3rem; padding: 0 max(3vw, 16px) 1.5rem; }
 .support { text-align: center; padding: 2rem 0 2.5rem; }
-.kofi { display: inline-block; line-height: 0; transition: transform 0.2s; }
-.kofi:hover { transform: translateY(-2px); }
-.kofi img { display: block; height: 36px; width: auto; border: 0; }
+.kofi {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 12px;
+  background: #72a4f2;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.kofi:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); color: #fff; }
+.kofi-cup { flex: none; color: #fff; }
 .footer-bar {
   max-width: 1400px;
   margin: 0 auto;
