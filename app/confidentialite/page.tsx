@@ -27,7 +27,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/fr-fr/privacypolicy/">
             déclaration de confidentialité
           </a>
-          . Le bouton « Buy me a coffee » mène au site externe Buy Me a Coffee, qui a sa propre
+          . Le bouton Ko-fi mène au site externe Ko-fi, qui a sa propre
           politique de confidentialité.
         </p>
       </div>
@@ -48,7 +48,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/privacypolicy/">
             privacy statement
           </a>
-          . The “Buy me a coffee” button leads to the external Buy Me a Coffee site, which has its own
+          . The Ko-fi button leads to the external Ko-fi site, which has its own
           privacy policy.
         </p>
       </div>
@@ -67,7 +67,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/privacypolicy/">
             بيان الخصوصية
           </a>
-          . ويؤدي زر «Buy me a coffee» إلى موقع خارجي له سياسة خصوصية خاصة به.
+          . ويؤدي زر Ko-fi إلى موقع خارجي له سياسة خصوصية خاصة به.
         </p>
       </div>
     </article>
