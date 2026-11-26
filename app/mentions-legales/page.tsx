@@ -16,8 +16,7 @@ export default function LegalNotice() {
         </p>
         <h2>Hébergement</h2>
         <p>
-          GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107,
-          États-Unis.
+          Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.
         </p>
         <h2>Contenu</h2>
         <p>
@@ -34,7 +33,7 @@ export default function LegalNotice() {
           project repository, <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>Hosting</h2>
-        <p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
+        <p>Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA.</p>
         <h2>Content</h2>
         <p>
           The Arabic text of the Matn al-Akhdari is in the public domain. The translations and the
@@ -51,8 +50,7 @@ export default function LegalNotice() {
         </p>
         <h2>الاستضافة</h2>
         <p>
-          GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107،
-          الولايات المتحدة.
+          Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107، الولايات المتحدة.
         </p>
         <h2>المحتوى</h2>
         <p>نص متن الأخضري من الملك العام، والترجمات وشيفرة الموقع منشورة في مستودع المشروع.</p>

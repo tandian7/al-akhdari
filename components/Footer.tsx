@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="support">
         <a className="bmc" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
-          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/bmc-logo.png`} alt="Buy me a coffee" width={404} height={82} />
+          <img src="/bmc-logo.png" alt="Buy me a coffee" width={404} height={82} />
         </a>
       </div>
 

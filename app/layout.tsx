@@ -10,7 +10,7 @@ import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
-// GitHub Pages cannot send security headers, so the policy is set with a meta tag.
+// Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
 // Inline scripts are required by the static export and by the settings boot script.
 const CSP = [
   "default-src 'self'",

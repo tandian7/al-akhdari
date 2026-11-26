@@ -5,7 +5,7 @@
   "description": "Matn al-Akhdari — texte arabe avec traductions française et anglaise.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/check-data.mjs && next build",
     "typecheck": "tsc --noEmit",
     "check:data": "node scripts/check-data.mjs"
   },
