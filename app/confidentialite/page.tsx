@@ -27,7 +27,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/fr-fr/privacypolicy/">
             déclaration de confidentialité
           </a>
-          . Le bouton Ko-fi mène au site externe Ko-fi, qui a sa propre
+          . L'image du bouton Ko-fi est chargée depuis les serveurs de Ko-fi, et ce bouton mène au site externe Ko-fi, qui a sa propre
           politique de confidentialité.
         </p>
       </div>
@@ -48,7 +48,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/privacypolicy/">
             privacy statement
           </a>
-          . The Ko-fi button leads to the external Ko-fi site, which has its own
+          . The Ko-fi button image is loaded from Ko-fi's servers, and the button leads to the external Ko-fi site, which has its own
           privacy policy.
         </p>
       </div>
@@ -67,7 +67,7 @@ export default function Privacy() {
           <a href="https://www.cloudflare.com/privacypolicy/">
             بيان الخصوصية
           </a>
-          . ويؤدي زر Ko-fi إلى موقع خارجي له سياسة خصوصية خاصة به.
+          . وتُحمَّل صورة زر Ko-fi من خوادم Ko-fi، ويؤدي هذا الزر إلى موقع خارجي له سياسة خصوصية خاصة به.
         </p>
       </div>
     </article>
