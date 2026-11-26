@@ -17,9 +17,9 @@ export default function Privacy() {
           pouvez les effacer en vidant les données du site dans votre navigateur.
         </p>
         <p>
-          L'hébergeur, GitHub, peut enregistrer des données techniques de connexion, comme l'adresse
+          L'hébergeur, Cloudflare, peut enregistrer des données techniques de connexion, comme l'adresse
           IP, pour assurer la sécurité du service ; voir sa{" "}
-          <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">
+          <a href="https://www.cloudflare.com/fr-fr/privacypolicy/">
             déclaration de confidentialité
           </a>
           . Le bouton « Buy me a coffee » mène au site externe Buy Me a Coffee, qui a sa propre
@@ -39,9 +39,9 @@ export default function Privacy() {
           site's data in your browser.
         </p>
         <p>
-          The host, GitHub, may record technical connection data, such as IP addresses, to keep the
+          The host, Cloudflare, may record technical connection data, such as IP addresses, to keep the
           service secure; see its{" "}
-          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+          <a href="https://www.cloudflare.com/privacypolicy/">
             privacy statement
           </a>
           . The “Buy me a coffee” button leads to the external Buy Me a Coffee site, which has its own
@@ -60,8 +60,8 @@ export default function Privacy() {
           ويمكنك حذفها بمسح بيانات الموقع من متصفحك.
         </p>
         <p>
-          قد تسجّل جهة الاستضافة GitHub بيانات تقنية مثل عنوان IP لضمان أمان الخدمة؛ انظر{" "}
-          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+          قد تسجّل جهة الاستضافة Cloudflare بيانات تقنية مثل عنوان IP لضمان أمان الخدمة؛ انظر{" "}
+          <a href="https://www.cloudflare.com/privacypolicy/">
             بيان الخصوصية
           </a>
           . ويؤدي زر «Buy me a coffee» إلى موقع خارجي له سياسة خصوصية خاصة به.

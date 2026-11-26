@@ -4,7 +4,7 @@ Application web de lecture du **متن الأخضري في العبادات عل
 
 Web app for reading the *Matn al-Akhdari* (Maliki fiqh of worship) in Arabic with French and English translations.
 
-**Site : https://lansanacisse.github.io/al-akhdari/**
+**Site : https://al-akhdari.lansana6c.workers.dev**
 
 ## Fonctionnalités
 
