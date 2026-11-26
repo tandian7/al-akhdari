@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { T } from "./T";
 
-export const SUPPORT_URL = "https://ko-fi.com/I4K32BBXML";
+export const SUPPORT_URL = "https://ko-fi.com/tandian";
 
 export function Footer() {
   const year = new Date().getFullYear();
