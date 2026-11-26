@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
+import { L } from "@/components/T";
+import { pageMetadata, pageSeo } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Confidentialité — Privacy" };
+export const metadata: Metadata = pageMetadata({ ...pageSeo.privacy, path: "/confidentialite/" });
 
 export default function Privacy() {
   return (
     <article className="prose">
+      <h1>
+        <L text={{ fr: "Confidentialité", en: "Privacy", ar: "الخصوصية" }} />
+      </h1>
+
       <div className="t t-fr" lang="fr">
-        <h1>Confidentialité</h1>
         <p>
           Ce site ne collecte aucune donnée personnelle. Il n'utilise ni cookies, ni outil de mesure
           d'audience, ni publicité. Les polices sont hébergées sur le site lui-même.
@@ -28,7 +33,6 @@ export default function Privacy() {
       </div>
 
       <div className="t t-en" lang="en">
-        <h1>Privacy</h1>
         <p>
           This site collects no personal data. It uses no cookies, no analytics and no advertising.
           Fonts are hosted on the site itself.
@@ -50,7 +54,6 @@ export default function Privacy() {
       </div>
 
       <div className="t t-ar" lang="ar" dir="rtl">
-        <h1>الخصوصية</h1>
         <p>
           لا يجمع هذا الموقع أي بيانات شخصية، ولا يستخدم ملفات تعريف الارتباط ولا أدوات قياس
           الزيارات ولا الإعلانات. والخطوط مستضافة على الموقع نفسه.

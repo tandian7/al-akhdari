@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
+import { L } from "@/components/T";
+import { pageMetadata, pageSeo } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Mentions légales — Legal notice" };
+export const metadata: Metadata = pageMetadata({ ...pageSeo.legal, path: "/mentions-legales/" });
 
 const REPO = "https://github.com/lansanacisse/al-akhdari";
 
 export default function LegalNotice() {
   return (
     <article className="prose">
+      <h1>
+        <L text={{ fr: "Mentions légales", en: "Legal notice", ar: "الإشعارات القانونية" }} />
+      </h1>
+
       <div className="t t-fr" lang="fr">
-        <h1>Mentions légales</h1>
         <h2>Éditeur</h2>
         <p>
           Ce site est édité à titre personnel et non commercial par lansanacisse. Contact : via le
@@ -26,7 +31,6 @@ export default function LegalNotice() {
       </div>
 
       <div className="t t-en" lang="en">
-        <h1>Legal notice</h1>
         <h2>Publisher</h2>
         <p>
           This site is published privately and non-commercially by lansanacisse. Contact: through the
@@ -42,7 +46,6 @@ export default function LegalNotice() {
       </div>
 
       <div className="t t-ar" lang="ar" dir="rtl">
-        <h1>الإشعارات القانونية</h1>
         <h2>الناشر</h2>
         <p>
           يُنشر هذا الموقع بصفة شخصية وغير تجارية من قِبل lansanacisse. للتواصل: عبر مستودع المشروع{" "}

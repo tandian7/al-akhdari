@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { bookInfo, chapters } from "@/lib/book";
+import { homeJsonLd, pageMetadata, pageSeo } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { L, T } from "@/components/T";
+
+export const metadata: Metadata = pageMetadata({
+  ...pageSeo.home,
+  path: "/",
+  type: "book",
+  absoluteTitle: true,
+});
 
 const toArabicDigits = (n: number) =>
   String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
@@ -8,6 +18,7 @@ const toArabicDigits = (n: number) =>
 export default function Home() {
   return (
     <div className="home">
+      <JsonLd data={homeJsonLd()} />
       <section className="hero">
         <p className="hero-basmala" lang="ar" dir="rtl">
           بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ

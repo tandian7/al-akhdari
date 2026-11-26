@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { chapters, getChapter, getNeighbours, paragraphOffset } from "@/lib/book";
+import { chapterJsonLd, chapterPath, chapterSeo, pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
 
@@ -18,7 +20,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { id } = await params;
   const c = getChapter(id);
-  return c ? { title: `${c.title.fr} — ${c.title.ar}` } : {};
+  if (!c) return {};
+  const seo = chapterSeo[c.id] ?? { title: c.title.fr, description: c.title.fr };
+  return pageMetadata({ ...seo, path: chapterPath(c), type: "article" });
 }
 
 export default async function ChapterPage({ params }: { params: Promise<{ id: string }> }) {
@@ -29,6 +33,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ id: st
 
   return (
     <div className="chapter">
+      <JsonLd data={chapterJsonLd(chapter)} />
       <header className="chapter-head">
         {chapter.number > 0 && (
           <p className="chapter-kicker">

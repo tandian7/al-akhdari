@@ -115,7 +115,7 @@ export function Reader({ chapter, offset }: Props) {
                     className="para-num"
                     onClick={() => copyLink(id)}
                     title={copied === id ? "✓" : undefined}
-                    aria-label={`§${n}`}
+                    aria-label={`Copier le lien du paragraphe ${n}`}
                   >
                     {copied === id ? "✓" : arDigits(n)}
                   </button>

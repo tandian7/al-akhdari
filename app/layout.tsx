@@ -8,6 +8,7 @@ import "./globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
+import { OG_IMAGE, pageSeo, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
@@ -25,12 +26,23 @@ const CSP = [
 ].join("; ");
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
   title: {
-    default: "Matn al-Akhdari — متن الأخضري",
-    template: "%s · Matn al-Akhdari",
+    default: pageSeo.home.title,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    "Le Matn al-Akhdari (fiqh malikite des actes d'adoration) en arabe, avec traductions française et anglaise.",
+  description: pageSeo.home.description,
+  authors: [{ name: "lansanacisse" }],
+  robots: { index: true, follow: true },
+  formatDetection: { telephone: false, email: false, address: false },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "fr_FR",
+    images: [OG_IMAGE],
+  },
+  twitter: { card: "summary_large_image", images: [OG_IMAGE.url] },
 };
 
 export const viewport: Viewport = {
