@@ -34,7 +34,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: pageSeo.home.description,
-  authors: [{ name: "lansanacisse" }],
   robots: { index: true, follow: true },
   formatDetection: { telephone: false, email: false, address: false },
   openGraph: {
