@@ -16,7 +16,7 @@ export default function LegalNotice() {
       <div className="t t-fr" lang="fr">
         <h2>Éditeur</h2>
         <p>
-          Ce site est édité à titre personnel et non commercial par lansanacisse. Contact : via le
+          Ce site est un projet non commercial, édité par lansanacisse au service de la communauté. Contact : via le
           dépôt du projet, <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>Hébergement</h2>
@@ -33,7 +33,7 @@ export default function LegalNotice() {
       <div className="t t-en" lang="en">
         <h2>Publisher</h2>
         <p>
-          This site is published privately and non-commercially by lansanacisse. Contact: through the
+          This site is a non-commercial project, published by lansanacisse for the benefit of the community. Contact: through the
           project repository, <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>Hosting</h2>
@@ -48,7 +48,7 @@ export default function LegalNotice() {
       <div className="t t-ar" lang="ar" dir="rtl">
         <h2>الناشر</h2>
         <p>
-          يُنشر هذا الموقع بصفة شخصية وغير تجارية من قِبل lansanacisse. للتواصل: عبر مستودع المشروع{" "}
+          هذا الموقع مشروع غير تجاري، ينشره lansanacisse خدمةً للمجتمع. للتواصل: عبر مستودع المشروع{" "}
           <a href={`${REPO}/issues`}>github.com/lansanacisse/al-akhdari</a>.
         </p>
         <h2>الاستضافة</h2>
