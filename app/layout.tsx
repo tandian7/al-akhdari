@@ -8,18 +8,22 @@ import "./globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
+import { ADSENSE_CLIENT, ADSENSE_SCRIPT } from "@/lib/ads";
 import { OG_IMAGE, pageSeo, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { bootScript, defaultSettings } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
 // Inline scripts are required by the static export and by the settings boot script.
+// Google AdSense and its consent message load scripts, images and frames from many
+// Google domains, hence the https: sources.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
-  "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data:",
-  "font-src 'self'",
-  "connect-src 'self'",
+  "script-src 'self' 'unsafe-inline' https:",
+  "style-src 'self' 'unsafe-inline' https:",
+  "img-src 'self' data: https:",
+  "font-src 'self' https:",
+  "connect-src 'self' https:",
+  "frame-src https:",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'none'",
@@ -70,6 +74,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <meta httpEquiv="Content-Security-Policy" content={CSP} />
         )}
         <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+        <script async src={ADSENSE_SCRIPT} crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>
       <body>

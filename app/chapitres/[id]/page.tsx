@@ -6,6 +6,8 @@ import { chapterJsonLd, chapterPath, chapterSeo, pageMetadata } from "@/lib/seo"
 import { JsonLd } from "@/components/JsonLd";
 import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
+import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOTS } from "@/lib/ads";
 
 export function generateStaticParams() {
   return chapters.map((c) => ({ id: c.id }));
@@ -56,6 +58,8 @@ export default async function ChapterPage({ params }: { params: Promise<{ id: st
       </header>
 
       <Reader chapter={chapter} offset={paragraphOffset(id)} />
+
+      <AdSlot key={chapter.id} slot={AD_SLOTS.chapter} />
 
       <nav className="chapter-nav" aria-label="Chapitres">
         {prev ? (

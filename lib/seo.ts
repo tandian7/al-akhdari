@@ -78,7 +78,7 @@ export const pageSeo = {
   privacy: {
     title: "Confidentialité",
     description:
-      "Politique de confidentialité d'al-akhdari.org : aucune donnée personnelle collectée, aucun cookie, réglages gardés dans votre navigateur.",
+      "Politique de confidentialité d'al-akhdari.org : publicité Google AdSense, cookies et consentement, réglages gardés dans votre navigateur.",
   },
 };
 
