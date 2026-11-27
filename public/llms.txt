@@ -1,0 +1,21 @@
+# Matn al-Akhdari
+
+> Lecture en ligne du Matn al-Akhdari (متن الأخضري في العبادات على مذهب الإمام مالك), court traité de fiqh malikite d'Abū Zayd ʿAbd al-Raḥmān al-Akhḍarī (m. 983 H) sur la purification et la prière. Texte arabe vocalisé (édition de la Mahdara) avec traductions française et anglaise, paragraphe par paragraphe. Accès libre et gratuit.
+
+Le site propose le texte complet en 9 chapitres et 163 paragraphes numérotés. Chaque paragraphe a sa propre ancre (#pN, par exemple #p12) pour être cité précisément.
+
+## Chapitres
+
+- [Introduction](https://al-akhdari.org/chapitres/introduction/): basmala et louange d'ouverture
+- [Obligations du mukallaf](https://al-akhdari.org/chapitres/obligations/): foi, repentir, interdits
+- [Purification](https://al-akhdari.org/chapitres/purification/): ablutions (wuḍūʾ) et grand lavage (ghusl)
+- [Tayammum](https://al-akhdari.org/chapitres/tayammum/): purification sèche
+- [Menstrues](https://al-akhdari.org/chapitres/menstruation/): règles relatives au ḥayḍ
+- [Lochies](https://al-akhdari.org/chapitres/lochies/): règles relatives au nifās
+- [Heures de prière](https://al-akhdari.org/chapitres/heures/): temps des cinq prières
+- [La prière](https://al-akhdari.org/chapitres/priere/): conditions, obligations, sunnas et actes méritoires
+- [Prosternation d'oubli](https://al-akhdari.org/chapitres/oubli/): sujūd al-sahw
+
+## À propos
+
+- [À propos](https://al-akhdari.org/a-propos/): présentation du traité, de l'auteur et de la source du texte arabe
