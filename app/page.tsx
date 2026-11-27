@@ -4,6 +4,8 @@ import { bookInfo, chapters } from "@/lib/book";
 import { homeJsonLd, pageMetadata, pageSeo } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { L, T } from "@/components/T";
+import { AdSlot } from "@/components/AdSlot";
+import { AD_SLOTS } from "@/lib/ads";
 
 export const metadata: Metadata = pageMetadata({
   ...pageSeo.home,
@@ -72,6 +74,8 @@ export default function Home() {
           })}
         </ol>
       </section>
+
+      <AdSlot slot={AD_SLOTS.home} />
     </div>
   );
 }

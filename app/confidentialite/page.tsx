@@ -12,9 +12,28 @@ export default function Privacy() {
       </h1>
 
       <div className="t t-fr" lang="fr">
+        <h2>Publicité</h2>
         <p>
-          Ce site ne collecte aucune donnée personnelle. Il n'utilise ni cookies, ni outil de mesure
-          d'audience, ni publicité. Les polices sont hébergées sur le site lui-même.
+          Le site est financé par la publicité, diffusée par Google AdSense. Google et ses partenaires
+          utilisent des cookies et des identifiants similaires pour afficher les annonces, en mesurer
+          les performances et lutter contre la fraude. Avec votre accord, ils les utilisent aussi pour
+          vous montrer des annonces personnalisées selon vos visites sur ce site et sur d'autres.
+        </p>
+        <p>
+          Lors de votre première visite, un message de consentement vous permet d'accepter ou de
+          refuser ces cookies. Vous pouvez modifier votre choix à tout moment avec le lien « Paramètres
+          de confidentialité » affiché en bas de page. Si vous refusez, des annonces non personnalisées
+          peuvent tout de même s'afficher. Pour en savoir plus :{" "}
+          <a href="https://policies.google.com/technologies/partner-sites?hl=fr">
+            comment Google utilise les données des sites partenaires
+          </a>{" "}
+          et{" "}
+          <a href="https://adssettings.google.com/">paramètres des annonces Google</a>.
+        </p>
+        <h2>Ce que le site lui-même ne fait pas</h2>
+        <p>
+          En dehors de la publicité, le site n'utilise ni compte, ni formulaire, ni outil de mesure
+          d'audience. Les polices sont hébergées sur le site lui-même.
         </p>
         <p>
           Vos réglages (langue, mode d'affichage, taille du texte, thème) sont enregistrés uniquement
@@ -33,9 +52,26 @@ export default function Privacy() {
       </div>
 
       <div className="t t-en" lang="en">
+        <h2>Advertising</h2>
         <p>
-          This site collects no personal data. It uses no cookies, no analytics and no advertising.
-          Fonts are hosted on the site itself.
+          The site is funded by advertising served by Google AdSense. Google and its partners use
+          cookies and similar identifiers to serve ads, measure their performance and prevent fraud.
+          With your consent, they also use them to show you personalised ads based on your visits to
+          this and other sites.
+        </p>
+        <p>
+          On your first visit, a consent message lets you accept or refuse these cookies. You can
+          change your choice at any time with the “Privacy settings” link shown at the bottom of the
+          page. If you refuse, non-personalised ads may still be shown. Learn more:{" "}
+          <a href="https://policies.google.com/technologies/partner-sites">
+            how Google uses data from partner sites
+          </a>{" "}
+          and <a href="https://adssettings.google.com/">Google ad settings</a>.
+        </p>
+        <h2>What the site itself does not do</h2>
+        <p>
+          Apart from advertising, the site has no accounts, no forms and no analytics. Fonts are
+          hosted on the site itself.
         </p>
         <p>
           Your settings (language, display mode, text size, theme) are stored only in your browser
@@ -54,9 +90,25 @@ export default function Privacy() {
       </div>
 
       <div className="t t-ar" lang="ar" dir="rtl">
+        <h2>الإعلانات</h2>
         <p>
-          لا يجمع هذا الموقع أي بيانات شخصية، ولا يستخدم ملفات تعريف الارتباط ولا أدوات قياس
-          الزيارات ولا الإعلانات. والخطوط مستضافة على الموقع نفسه.
+          يُموَّل الموقع بالإعلانات التي تعرضها خدمة Google AdSense. وتستخدم Google وشركاؤها ملفات
+          تعريف الارتباط ومعرّفات مشابهة لعرض الإعلانات وقياس أدائها ومكافحة الاحتيال، كما تستخدمها
+          بعد موافقتك لعرض إعلانات مخصّصة بحسب زياراتك لهذا الموقع ولغيره.
+        </p>
+        <p>
+          عند زيارتك الأولى تظهر رسالة تتيح لك قبول ملفات تعريف الارتباط هذه أو رفضها، ويمكنك تغيير
+          اختيارك في أي وقت عبر رابط «إعدادات الخصوصية» أسفل الصفحة. وإذا رفضت فقد تظهر إعلانات غير
+          مخصّصة. لمزيد من المعلومات:{" "}
+          <a href="https://policies.google.com/technologies/partner-sites?hl=ar">
+            كيف تستخدم Google بيانات المواقع الشريكة
+          </a>{" "}
+          و<a href="https://adssettings.google.com/">إعدادات إعلانات Google</a>.
+        </p>
+        <h2>ما لا يفعله الموقع نفسه</h2>
+        <p>
+          فيما عدا الإعلانات، لا يحتوي الموقع على حسابات ولا نماذج ولا أدوات لقياس الزيارات. والخطوط
+          مستضافة على الموقع نفسه.
         </p>
         <p>
           تُحفظ إعداداتك (اللغة، طريقة العرض، حجم الخط، المظهر) في متصفحك فقط، ولا تُرسل إلى أي خادم،

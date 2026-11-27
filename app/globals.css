@@ -536,3 +536,8 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
   .toc-card { transition: none; }
 }
 
+
+/* Advertising (Google AdSense) */
+.ad-slot { max-width: 960px; margin: 3rem auto; min-height: 100px; }
+.ad-slot ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+@media print { .ad-slot { display: none; } }
