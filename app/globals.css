@@ -520,6 +520,8 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 
 
 /* Advertising (Google AdSense) */
-.ad-slot { max-width: 960px; margin: 3rem auto; min-height: 100px; }
+html, body { overflow-x: clip; }
+.ad-slot { max-width: min(960px, 100%); margin: 3rem auto; min-height: 100px; overflow: hidden; }
 .ad-slot ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
 @media print { .ad-slot { display: none; } }
