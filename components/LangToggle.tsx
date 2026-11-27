@@ -10,11 +10,11 @@ const OPTIONS: { lang: "fr" | "en"; label: string; name: string; mode: Mode }[] 
 ];
 
 /** Quick switch between the French and English translations (and interface).
- *  Hidden on the home page. */
+ *  Shown only on chapter pages, where the translation is read. */
 export function LangToggle() {
   const { settings, update } = useSettings();
   const pathname = usePathname();
-  if (pathname === "/") return null;
+  if (!pathname?.startsWith("/chapitres/")) return null;
   return (
     <div className="lang-toggle" role="group" aria-label="Langue de traduction / Translation language">
       {OPTIONS.map((o) => (
