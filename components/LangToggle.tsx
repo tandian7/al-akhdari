@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import type { Mode } from "@/lib/settings";
 import { useSettings } from "./SettingsProvider";
 
@@ -8,9 +9,12 @@ const OPTIONS: { lang: "fr" | "en"; label: string; name: string; mode: Mode }[] 
   { lang: "en", label: "EN", name: "English", mode: "ar-en" },
 ];
 
-/** Quick switch between the French and English translations (and interface). */
+/** Quick switch between the French and English translations (and interface).
+ *  Hidden on the home page. */
 export function LangToggle() {
   const { settings, update } = useSettings();
+  const pathname = usePathname();
+  if (pathname === "/") return null;
   return (
     <div className="lang-toggle" role="group" aria-label="Langue de traduction / Translation language">
       {OPTIONS.map((o) => (
