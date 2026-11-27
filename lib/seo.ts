@@ -7,7 +7,7 @@ export const OG_IMAGE = {
   url: "/og-image.png",
   width: 1200,
   height: 630,
-  alt: "Matn al-Akhdari — متن الأخضري, en arabe, français et anglais",
+  alt: "Matn al-Akhdari (متن الأخضري) en arabe, français et anglais",
 };
 
 /** French titles (≤ 42 characters, the template adds « | Matn al-Akhdari ») and descriptions (≤ 155). */
@@ -61,7 +61,7 @@ export const chapterSeo: Record<string, { title: string; description: string }> 
 
 export const pageSeo = {
   home: {
-    title: "Matn al-Akhdari — fiqh malikite en arabe et français",
+    title: "Matn al-Akhdari : fiqh malikite en arabe et en français",
     description:
       "Lisez le Matn al-Akhdari, traité de fiqh malikite sur la purification et la prière, en arabe vocalisé avec traduction française et anglaise.",
   },
@@ -158,7 +158,7 @@ export function homeJsonLd() {
         hasPart: chapters.map((c) => ({
           "@type": "Chapter",
           position: c.number,
-          name: `${c.title.ar} — ${c.title.fr}`,
+          name: `${c.title.ar} / ${c.title.fr}`,
           url: `${SITE_URL}${chapterPath(c)}`,
         })),
       },
@@ -175,7 +175,7 @@ export function chapterJsonLd(c: Chapter) {
       {
         "@type": "Chapter",
         "@id": `${url}#chapitre`,
-        name: `${c.title.ar} — ${c.title.fr}`,
+        name: `${c.title.ar} / ${c.title.fr}`,
         position: c.number,
         url,
         inLanguage: ["ar", "fr", "en"],
