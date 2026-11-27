@@ -31,7 +31,6 @@ export const ui = {
     fr: "Un court traité de fiqh des actes d'adoration selon l'école malikite, en arabe avec traduction française et anglaise.",
     en: "A short treatise on the fiqh of worship in the Maliki school, in Arabic with French and English translations.",
   },
-  supportUs: { ar: "ادعمنا", fr: "Nous soutenir", en: "Support us" },
   legal: { ar: "الإشعارات القانونية", fr: "Mentions légales", en: "Legal notice" },
   privacy: { ar: "الخصوصية", fr: "Confidentialité", en: "Privacy" },
   skipToContent: { ar: "تخطَّ إلى المحتوى", fr: "Aller au contenu", en: "Skip to content" },
