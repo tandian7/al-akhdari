@@ -6,8 +6,8 @@ export const ADSENSE_CLIENT = "ca-pub-1071395622592946";
  * An empty value hides the slot.
  */
 export const AD_SLOTS = {
-  home: "",
-  chapter: "",
+  home: "7484449670",
+  chapter: "1054772692",
 } as const;
 
 export const ADSENSE_SCRIPT = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
