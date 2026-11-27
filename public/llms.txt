@@ -19,3 +19,11 @@ Le site propose le texte complet en 9 chapitres et 163 paragraphes numérotés. 
 ## À propos
 
 - [À propos](https://al-akhdari.org/a-propos/): présentation du traité, de l'auteur et de la source du texte arabe
+
+## English version
+
+The whole site is also available in English, with the English translation shown by default:
+
+- [Home](https://al-akhdari.org/en/)
+- [Chapters](https://al-akhdari.org/en/chapters/introduction/) (same chapter slugs as the French version, under /en/chapters/)
+- [About](https://al-akhdari.org/en/about/)

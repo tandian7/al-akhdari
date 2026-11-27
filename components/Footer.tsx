@@ -1,17 +1,18 @@
 import Link from "next/link";
 import { T } from "./T";
+import { paths, type PageLang } from "@/lib/routes";
 
-export function Footer() {
+export function Footer({ lang }: { lang: PageLang }) {
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
       <div className="footer-bar">
         <p className="footer-copy">© {year} Matn al-Akhdari</p>
-        <nav className="footer-links" aria-label="Liens légaux">
-          <Link href="/mentions-legales/">
+        <nav className="footer-links" aria-label={lang === "en" ? "Legal links" : "Liens légaux"}>
+          <Link href={paths.legal(lang)}>
             <T k="legal" />
           </Link>
-          <Link href="/confidentialite/">
+          <Link href={paths.privacy(lang)}>
             <T k="privacy" />
           </Link>
         </nav>

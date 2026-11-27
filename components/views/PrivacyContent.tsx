@@ -1,10 +1,6 @@
-import type { Metadata } from "next";
 import { L } from "@/components/T";
-import { pageMetadata, pageSeo } from "@/lib/seo";
 
-export const metadata: Metadata = pageMetadata({ ...pageSeo.privacy, path: "/confidentialite/" });
-
-export default function Privacy() {
+export function PrivacyContent() {
   return (
     <article className="prose">
       <h1>

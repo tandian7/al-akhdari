@@ -1,27 +1,20 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { bookInfo, chapters } from "@/lib/book";
-import { homeJsonLd, pageMetadata, pageSeo } from "@/lib/seo";
+import { homeJsonLd } from "@/lib/seo";
+import { paths, type PageLang } from "@/lib/routes";
 import { JsonLd } from "@/components/JsonLd";
 import { L, T } from "@/components/T";
 import { AdSlot } from "@/components/AdSlot";
 import { HomeIntro } from "@/components/HomeIntro";
 import { AD_SLOTS } from "@/lib/ads";
 
-export const metadata: Metadata = pageMetadata({
-  ...pageSeo.home,
-  path: "/",
-  type: "book",
-  absoluteTitle: true,
-});
-
 const toArabicDigits = (n: number) =>
   String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
 
-export default function Home() {
+export function HomeView({ lang }: { lang: PageLang }) {
   return (
     <div className="home">
-      <JsonLd data={homeJsonLd()} />
+      <JsonLd data={homeJsonLd(lang)} />
       <section className="hero">
         <p className="hero-basmala" lang="ar" dir="rtl">
           بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
@@ -40,7 +33,7 @@ export default function Home() {
         <p className="hero-tagline">
           <T k="tagline" />
         </p>
-        <Link href={`/chapitres/${chapters[0].id}/`} className="btn-primary">
+        <Link href={paths.chapter(lang, chapters[0].id)} className="btn-primary">
           <T k="startReading" />
         </Link>
       </section>
@@ -54,7 +47,7 @@ export default function Home() {
             const count = c.sections.reduce((a, s) => a + s.paragraphs.length, 0);
             return (
               <li key={c.id}>
-                <Link href={`/chapitres/${c.id}/`} className="toc-card">
+                <Link href={paths.chapter(lang, c.id)} className="toc-card">
                   <span className="toc-num" aria-hidden="true">
                     {toArabicDigits(c.number)}
                   </span>

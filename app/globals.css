@@ -115,7 +115,10 @@ html[data-ui="ar"] .brand-latin { display: none; }
 .header-nav > a { color: var(--mu); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
 .header-nav > a:hover { color: var(--tx); }
 .lang-toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--el); border: 1px solid var(--bd); }
-.lang-toggle button {
+.lang-toggle a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
   border: 0;
   background: transparent;
   color: var(--mu);
@@ -127,8 +130,9 @@ html[data-ui="ar"] .brand-latin { display: none; }
   border-radius: 999px;
   cursor: pointer;
 }
-.lang-toggle button[aria-pressed="true"] { background: var(--tx); color: var(--bg); }
-@media (max-width: 420px) { .lang-toggle button { padding: 0.2rem 0.4rem; font-size: 0.7rem; } }
+.lang-toggle a:hover { color: var(--tx); }
+.lang-toggle a[aria-current="true"], .lang-toggle a[aria-current="true"]:hover { background: var(--tx); color: var(--bg); }
+@media (max-width: 420px) { .lang-toggle a { padding: 0.2rem 0.4rem; font-size: 0.7rem; } }
 
 .icon-btn {
   display: inline-flex;

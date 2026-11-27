@@ -1,10 +1,6 @@
-import type { Metadata } from "next";
 import { L } from "@/components/T";
-import { pageMetadata, pageSeo } from "@/lib/seo";
 
-export const metadata: Metadata = pageMetadata({ ...pageSeo.legal, path: "/mentions-legales/" });
-
-export default function LegalNotice() {
+export function LegalContent() {
   return (
     <article className="prose">
       <h1>
