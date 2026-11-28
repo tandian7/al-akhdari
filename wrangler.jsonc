@@ -4,6 +4,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "al-akhdari",
   "compatibility_date": "2026-11-01",
+  // Needed by `wrangler preview` (preview deployment of each branch / PR).
+  "previews": {},
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",

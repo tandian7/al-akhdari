@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { alternatePath, pageLangOf } from "@/lib/routes";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
 import { FONT_STEPS, type Mode } from "@/lib/settings";
@@ -24,6 +26,20 @@ const UI_LANGS: { value: Lang; label: string }[] = [
 export function SettingsPanel() {
   const { settings, update } = useSettings();
   const [open, setOpen] = useState(false);
+  const pathname = usePathname() ?? "/";
+  const pageLang = pageLangOf(pathname);
+  // The translation shown follows the page language (French or English URL).
+  const modes = MODES.filter((m) => !m.value.includes(pageLang === "fr" ? "en" : "fr"));
+
+  /** French and English switch to the other version of the page; Arabic only changes the interface. */
+  const chooseUi = (lang: Lang) => {
+    if (lang === "ar" || lang === pageLang) {
+      update({ ui: lang });
+      return;
+    }
+    update({ ui: lang, mode: settings.mode === "ar" ? "ar" : lang === "en" ? "ar-en" : "ar-fr" });
+    location.assign(alternatePath(pathname, lang) + location.hash);
+  };
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -67,7 +83,7 @@ export function SettingsPanel() {
               <T k="displayedText" />
             </legend>
             <div className="choice-list">
-              {MODES.map((m) => (
+              {modes.map((m) => (
                 <label key={m.value} className="choice">
                   <input
                     type="radio"
@@ -93,7 +109,7 @@ export function SettingsPanel() {
                   key={l.value}
                   type="button"
                   aria-pressed={settings.ui === l.value}
-                  onClick={() => update({ ui: l.value })}
+                  onClick={() => chooseUi(l.value)}
                   lang={l.value}
                 >
                   {l.label}

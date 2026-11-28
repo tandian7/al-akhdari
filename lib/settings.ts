@@ -1,4 +1,5 @@
 import type { Lang } from "./book";
+import type { PageLang } from "./routes";
 
 export type Mode = "ar" | "fr" | "en" | "ar-fr" | "ar-en";
 export type Theme = "dark" | "light";
@@ -41,23 +42,45 @@ export function sanitizeSettings(raw: unknown): Settings {
   };
 }
 
+/** Default settings on a page in this language. */
+export function defaultSettingsFor(lang: PageLang): Settings {
+  return { ...defaultSettings, ui: lang, mode: lang === "en" ? "ar-en" : "ar-fr" };
+}
+
+/**
+ * The page language (from the URL) decides the interface language, unless the
+ * reader chose the Arabic interface, and the translation shown.
+ */
+export function settingsForPage(s: Settings, lang: PageLang): Settings {
+  const other: PageLang = lang === "fr" ? "en" : "fr";
+  let mode = s.mode;
+  if (mode === `ar-${other}`) mode = lang === "en" ? "ar-en" : "ar-fr";
+  else if (mode === other) mode = lang;
+  return { ...s, ui: s.ui === "ar" ? "ar" : lang, mode };
+}
+
 /**
  * Runs before the page is painted (inlined in <head>), so stored preferences
  * apply without a flash of the default layout. Kept dependency-free on purpose.
+ * Same rules as sanitizeSettings + settingsForPage.
  */
-export const bootScript = `(function(){try{
-var d=${JSON.stringify(defaultSettings)};
+export function bootScript(lang: PageLang): string {
+  return `(function(){try{
+var L=${JSON.stringify(lang)},O=L==="fr"?"en":"fr";
+var d=${JSON.stringify(defaultSettingsFor(lang))};
 var s=JSON.parse(localStorage.getItem(${JSON.stringify(STORAGE_KEY)})||"{}");
 var r=document.documentElement;
 var ok=function(v,l){return l.indexOf(v)>=0};
-var ui=ok(s.ui,["ar","fr","en"])?s.ui:d.ui;
+var ui=s.ui==="ar"?"ar":L;
 var mode=ok(s.mode,["ar","fr","en","ar-fr","ar-en"])?s.mode:d.mode;
+if(mode==="ar-"+O)mode="ar-"+L;else if(mode===O)mode=L;
 var theme=ok(s.theme,["dark","light"])?s.theme:d.theme;
 var font=ok(s.font,[0,1,2,3,4])?s.font:d.font;
 r.dataset.ui=ui; r.dataset.mode=mode; r.dataset.theme=theme; r.dataset.font=String(font);
 r.dataset.tashkil=s.tashkil===false?"off":"on";
 r.lang=ui; r.dir=ui==="ar"?"rtl":"ltr";
 }catch(e){}})();`;
+}
 
 export function applySettings(s: Settings) {
   const r = document.documentElement;

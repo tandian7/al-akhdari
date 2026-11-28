@@ -1,41 +1,22 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import type { Metadata } from "next";
-import { chapters, getChapter, getNeighbours, paragraphOffset } from "@/lib/book";
-import { chapterJsonLd, chapterPath, chapterSeo, pageMetadata } from "@/lib/seo";
+import { getChapter, getNeighbours, paragraphOffset } from "@/lib/book";
+import { chapterJsonLd } from "@/lib/seo";
+import { paths, type PageLang } from "@/lib/routes";
 import { JsonLd } from "@/components/JsonLd";
 import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOTS } from "@/lib/ads";
 
-export function generateStaticParams() {
-  return chapters.map((c) => ({ id: c.id }));
-}
-
-export const dynamicParams = false;
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}): Promise<Metadata> {
-  const { id } = await params;
-  const c = getChapter(id);
-  if (!c) return {};
-  const seo = chapterSeo[c.id] ?? { title: c.title.fr, description: c.title.fr };
-  return pageMetadata({ ...seo, path: chapterPath(c), type: "article" });
-}
-
-export default async function ChapterPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
+export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
   const chapter = getChapter(id);
   if (!chapter) notFound();
   const { prev, next } = getNeighbours(id);
 
   return (
     <div className="chapter">
-      <JsonLd data={chapterJsonLd(chapter)} />
+      <JsonLd data={chapterJsonLd(chapter, lang)} />
       <header className="chapter-head">
         {chapter.number > 0 && (
           <p className="chapter-kicker">
@@ -61,9 +42,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ id: st
 
       <AdSlot key={chapter.id} slot={AD_SLOTS.chapter} />
 
-      <nav className="chapter-nav" aria-label="Chapitres">
+      <nav className="chapter-nav" aria-label={lang === "en" ? "Chapters" : "Chapitres"}>
         {prev ? (
-          <Link href={`/chapitres/${prev.id}/`} className="chapter-nav-link prev">
+          <Link href={paths.chapter(lang, prev.id)} className="chapter-nav-link prev">
             <span className="chapter-nav-dir">
               <T k="previous" />
             </span>
@@ -75,7 +56,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ id: st
           <span />
         )}
         {next ? (
-          <Link href={`/chapitres/${next.id}/`} className="chapter-nav-link next">
+          <Link href={paths.chapter(lang, next.id)} className="chapter-nav-link next">
             <span className="chapter-nav-dir">
               <T k="next" />
             </span>

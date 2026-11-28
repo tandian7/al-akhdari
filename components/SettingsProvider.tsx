@@ -4,10 +4,13 @@ import { createContext, useCallback, useContext, useEffect, useState } from "rea
 import {
   applySettings,
   defaultSettings,
+  defaultSettingsFor,
   sanitizeSettings,
+  settingsForPage,
   STORAGE_KEY,
   type Settings,
 } from "@/lib/settings";
+import type { PageLang } from "@/lib/routes";
 
 interface Ctx {
   settings: Settings;
@@ -19,21 +22,27 @@ const SettingsContext = createContext<Ctx>({
   update: () => {},
 });
 
-function readStored(): Settings {
+function readStored(lang: PageLang): Settings {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? sanitizeSettings(JSON.parse(raw)) : defaultSettings;
+    return raw ? settingsForPage(sanitizeSettings(JSON.parse(raw)), lang) : defaultSettingsFor(lang);
   } catch {
-    return defaultSettings;
+    return defaultSettingsFor(lang);
   }
 }
 
-export function SettingsProvider({ children }: { children: React.ReactNode }) {
-  const [settings, setSettings] = useState<Settings>(defaultSettings);
+export function SettingsProvider({
+  lang,
+  children,
+}: {
+  lang: PageLang;
+  children: React.ReactNode;
+}) {
+  const [settings, setSettings] = useState<Settings>(() => defaultSettingsFor(lang));
 
   useEffect(() => {
-    setSettings(readStored());
-  }, []);
+    setSettings(readStored(lang));
+  }, [lang]);
 
   const update = useCallback((patch: Partial<Settings>) => {
     setSettings((prev) => {

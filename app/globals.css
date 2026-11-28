@@ -115,7 +115,10 @@ html[data-ui="ar"] .brand-latin { display: none; }
 .header-nav > a { color: var(--mu); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
 .header-nav > a:hover { color: var(--tx); }
 .lang-toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--el); border: 1px solid var(--bd); }
-.lang-toggle button {
+.lang-toggle a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
   border: 0;
   background: transparent;
   color: var(--mu);
@@ -127,8 +130,9 @@ html[data-ui="ar"] .brand-latin { display: none; }
   border-radius: 999px;
   cursor: pointer;
 }
-.lang-toggle button[aria-pressed="true"] { background: var(--tx); color: var(--bg); }
-@media (max-width: 420px) { .lang-toggle button { padding: 0.2rem 0.4rem; font-size: 0.7rem; } }
+.lang-toggle a:hover { color: var(--tx); }
+.lang-toggle a[aria-current="true"], .lang-toggle a[aria-current="true"]:hover { background: var(--tx); color: var(--bg); }
+@media (max-width: 420px) { .lang-toggle a { padding: 0.2rem 0.4rem; font-size: 0.7rem; } }
 
 .icon-btn {
   display: inline-flex;
@@ -266,6 +270,11 @@ html[dir="ltr"] .toc-ar { text-align: left; }
 html[data-ui="ar"] .toc-tr { display: none; }
 .toc-meta { color: var(--mu); font-size: 0.85rem; font-weight: 500; white-space: nowrap; }
 .toc { max-width: 960px; margin: 0 auto; }
+.home-intro { max-width: 46rem; margin: clamp(3rem, 7vw, 5rem) auto 0; line-height: 1.7; }
+.home-intro h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1.2; margin: 0 0 1rem; }
+.home-intro h3 { font-size: 1.1rem; font-weight: 500; letter-spacing: -0.02em; margin: 2rem 0 0.4rem; }
+.home-intro p { margin: 0 0 1rem; }
+.home-intro .t-ar { font-size: 1.15em; }
 
 /* ───────────────── Chapter ───────────────── */
 .chapter { max-width: 1240px; margin: 0 auto; padding: 2.5rem max(3vw, 16px) 4rem; }
