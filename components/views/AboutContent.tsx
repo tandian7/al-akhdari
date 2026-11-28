@@ -1,10 +1,6 @@
-import type { Metadata } from "next";
 import { L } from "@/components/T";
-import { pageMetadata, pageSeo } from "@/lib/seo";
 
-export const metadata: Metadata = pageMetadata({ ...pageSeo.about, path: "/a-propos/" });
-
-export default function About() {
+export function AboutContent() {
   return (
     <article className="prose">
       <h1>

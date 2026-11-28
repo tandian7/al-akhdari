@@ -1,16 +1,15 @@
-import type { Metadata, Viewport } from "next";
 import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
 import "@fontsource/inter-tight/400.css";
 import "@fontsource/inter-tight/500.css";
 import "@fontsource/inter-tight/700.css";
-import "./globals.css";
+import "@/app/globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { ADSENSE_CLIENT, ADSENSE_SCRIPT } from "@/lib/ads";
-import { OG_IMAGE, pageSeo, SITE_NAME, SITE_URL } from "@/lib/seo";
-import { bootScript, defaultSettings } from "@/lib/settings";
+import type { PageLang } from "@/lib/routes";
+import { bootScript, defaultSettingsFor } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
 // Inline scripts are required by the static export and by the settings boot script.
@@ -29,43 +28,17 @@ const CSP = [
   "form-action 'none'",
 ].join("; ");
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
-  applicationName: SITE_NAME,
-  title: {
-    default: pageSeo.home.title,
-    template: `%s | ${SITE_NAME}`,
-  },
-  description: pageSeo.home.description,
-  robots: { index: true, follow: true },
-  formatDetection: { telephone: false, email: false, address: false },
-  openGraph: {
-    type: "website",
-    siteName: SITE_NAME,
-    locale: "fr_FR",
-    images: [OG_IMAGE],
-  },
-  twitter: { card: "summary_large_image", images: [OG_IMAGE.url] },
-};
-
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
-  ],
-  width: "device-width",
-  initialScale: 1,
-};
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+/** The <html> document shared by the French and English root layouts. */
+export function RootShell({ lang, children }: { lang: PageLang; children: React.ReactNode }) {
+  const d = defaultSettingsFor(lang);
   return (
     <html
-      lang={defaultSettings.ui}
+      lang={d.ui}
       dir="ltr"
-      data-ui={defaultSettings.ui}
-      data-mode={defaultSettings.mode}
-      data-theme={defaultSettings.theme}
-      data-font={defaultSettings.font}
+      data-ui={d.ui}
+      data-mode={d.mode}
+      data-theme={d.theme}
+      data-font={d.font}
       data-tashkil="on"
       suppressHydrationWarning
     >
@@ -76,13 +49,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="referrer" content="strict-origin-when-cross-origin" />
         <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
         <script async src={ADSENSE_SCRIPT} crossOrigin="anonymous" />
-        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <script dangerouslySetInnerHTML={{ __html: bootScript(lang) }} />
       </head>
       <body>
-        <SettingsProvider>
-          <Header />
+        <SettingsProvider lang={lang}>
+          <Header lang={lang} />
           <main id="main">{children}</main>
-          <Footer />
+          <Footer lang={lang} />
         </SettingsProvider>
       </body>
     </html>
