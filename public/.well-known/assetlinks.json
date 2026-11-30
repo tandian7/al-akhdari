@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "org.alakhdari.app",
       "sha256_cert_fingerprints": [
+        "7D:39:C5:A4:53:1A:68:94:B7:98:AC:A9:AE:E0:38:2A:E0:DE:73:26:55:8C:62:FC:9C:B6:8D:80:39:2A:DC:76",
         "57:B9:50:04:52:DF:08:1E:5C:44:F8:7B:97:09:57:2E:02:F5:A3:2C:F0:A5:50:4D:E1:D7:34:8E:36:DE:D7:2A"
       ]
     }
