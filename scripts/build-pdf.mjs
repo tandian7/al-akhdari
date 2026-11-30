@@ -32,7 +32,7 @@ const text = {
     note: "La traduction est en cours de relecture et peut encore être corrigée.",
     contents: "Sommaire",
     chapter: "Chapitre",
-    header: "Matn al-Akhdari · arabe – français",
+    header: "Matn al-Akhdari · arabe et français",
   },
   en: {
     title: "The Matn of al-Akhdari on Worship according to the School of Imam Mālik",
@@ -43,7 +43,7 @@ const text = {
     note: "The translation is being reviewed and may still be corrected.",
     contents: "Contents",
     chapter: "Chapter",
-    header: "Matn al-Akhdari · Arabic – English",
+    header: "Matn al-Akhdari · Arabic and English",
   },
 };
 
