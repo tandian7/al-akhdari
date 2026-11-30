@@ -290,6 +290,7 @@ html[data-ui="ar"] .toc-tr { display: none; }
 }
 .chapter-head h1 { margin: 0; display: grid; gap: 0.4rem; font-weight: 400; }
 .chapter-title-ar { font-size: clamp(2.2rem, 5.5vw, 3.8rem); font-weight: 700; line-height: 1.4; }
+.chapter-lead { max-width: 40rem; margin: 1.5rem auto 0; color: var(--mu); line-height: 1.7; text-align: center; }
 .chapter-title-tr { color: var(--mu); font-size: 1.15rem; font-weight: 500; letter-spacing: -0.02em; }
 
 /* translated titles follow the displayed-text mode */
