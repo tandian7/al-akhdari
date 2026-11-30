@@ -8,10 +8,10 @@ android {
 
     defaultConfig {
         applicationId = "org.alakhdari.app"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 36
         // Raise both for every new upload to the Play Console.
-        versionCode = 1
+        versionCode = 2
         versionName = "1.0.0"
     }
 
