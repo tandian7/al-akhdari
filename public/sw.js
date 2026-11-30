@@ -1,0 +1,118 @@
+// Service worker of al-akhdari.org: makes the site installable and readable offline.
+// - On install, every page listed in sitemap.xml is cached, with the CSS, JS and
+//   fonts they use, so the whole book can be read without a connection.
+// - Pages: network first (always the latest text), cache when offline.
+// - /_next/static (hashed, never changes): cache first.
+// - Other sites (AdSense…) and the PDFs are never cached.
+const CACHE = "akhdari-v1";
+const OFFLINE_FALLBACK = "/";
+
+const sameOrigin = (url) => new URL(url, self.location.origin).origin === self.location.origin;
+
+async function precacheAll() {
+  const cache = await caches.open(CACHE);
+  let pages = ["/", "/en/"];
+  try {
+    const xml = await (await fetch("/sitemap.xml", { cache: "no-store" })).text();
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+    pages = [...new Set([...pages, ...locs])];
+  } catch {}
+  const assets = new Set();
+  await Promise.all(
+    pages.map(async (path) => {
+      try {
+        const res = await fetch(path, { cache: "no-store" });
+        if (!res.ok) return;
+        const html = await res.clone().text();
+        await cache.put(path, res);
+        for (const m of html.matchAll(/(?:href|src)="(\/_next\/static\/[^"]+)"/g)) assets.add(m[1]);
+      } catch {}
+    }),
+  );
+  await Promise.all(
+    [...assets].map(async (path) => {
+      try {
+        const res = await fetch(path);
+        if (!res.ok) return;
+        if (path.endsWith(".css")) {
+          const css = await res.clone().text();
+          for (const m of css.matchAll(/url\((?:"|')?(\/_next\/static\/[^)"']+)/g)) {
+            const font = await fetch(m[1]).catch(() => null);
+            if (font && font.ok) await cache.put(m[1], font);
+          }
+        }
+        await cache.put(path, res);
+      } catch {}
+    }),
+  );
+}
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(precacheAll().then(() => self.skipWaiting()));
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener("fetch", (event) => {
+  const req = event.request;
+  if (req.method !== "GET" || !sameOrigin(req.url)) return;
+  const url = new URL(req.url);
+  if (url.pathname.startsWith("/pdf/")) return;
+
+  if (url.pathname.startsWith("/_next/static/")) {
+    event.respondWith(
+      caches.match(req).then(
+        (hit) =>
+          hit ||
+          fetch(req).then((res) => {
+            if (res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
+            return res;
+          }),
+      ),
+    );
+    return;
+  }
+
+  if (req.mode === "navigate" || (req.headers.get("accept") || "").includes("text/html")) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(url.pathname, copy));
+          }
+          return res;
+        })
+        .catch(async () => {
+          const cache = await caches.open(CACHE);
+          return (
+            (await cache.match(url.pathname)) ||
+            (await cache.match(url.pathname.endsWith("/") ? url.pathname : `${url.pathname}/`)) ||
+            (await cache.match(url.pathname.startsWith("/en/") ? "/en/" : OFFLINE_FALLBACK)) ||
+            Response.error()
+          );
+        }),
+    );
+    return;
+  }
+
+  // Other same-origin files (icons, images…): cache, refreshed in the background.
+  event.respondWith(
+    caches.match(req).then((hit) => {
+      const fresh = fetch(req)
+        .then((res) => {
+          if (res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
+          return res;
+        })
+        .catch(() => hit);
+      return hit || fresh;
+    }),
+  );
+});

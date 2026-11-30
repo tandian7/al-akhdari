@@ -170,7 +170,15 @@ export function baseMetadata(lang: PageLang): Metadata {
     description: seo.home.description,
     robots: { index: true, follow: true },
     formatDetection: { telephone: false, email: false, address: false },
-    icons: { icon: "/icon.svg" },
+    icons: {
+      icon: [
+        { url: "/icon.svg", type: "image/svg+xml" },
+        { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      ],
+      apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+    },
+    manifest: "/manifest.webmanifest",
+    appleWebApp: { capable: true, title: "al-Akhdari", statusBarStyle: "default" },
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
