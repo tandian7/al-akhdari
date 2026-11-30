@@ -36,10 +36,17 @@ async function precacheAll() {
         if (!res.ok) return;
         if (path.endsWith(".css")) {
           const css = await res.clone().text();
-          for (const m of css.matchAll(/url\((?:"|')?(\/_next\/static\/[^)"']+)/g)) {
-            const font = await fetch(m[1]).catch(() => null);
-            if (font && font.ok) await cache.put(m[1], font);
-          }
+          // Fonts are referenced relative to the stylesheet (../media/…).
+          const base = new URL(path, self.location.origin);
+          const fonts = [...css.matchAll(/url\(\s*["']?([^)"']+\.woff2?)["']?\s*\)/g)].map(
+            (m) => new URL(m[1], base).pathname,
+          );
+          await Promise.all(
+            [...new Set(fonts)].map(async (font) => {
+              const r = await fetch(font).catch(() => null);
+              if (r && r.ok) await cache.put(font, r);
+            }),
+          );
         }
         await cache.put(path, res);
       } catch {}
