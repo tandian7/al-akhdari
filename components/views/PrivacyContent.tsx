@@ -44,6 +44,19 @@ export function PrivacyContent() {
           </a>
           .
         </p>
+        <h2>Application Android</h2>
+        <p>
+          L'application « Matn al-Akhdari » (Google Play, identifiant org.alakhdari.app) affiche ce
+          site dans le navigateur Chrome du téléphone. Cette politique s'applique donc aussi à
+          l'application : mêmes annonces Google AdSense, mêmes réglages enregistrés sur l'appareil.
+          Pour la lecture hors connexion, le texte du livre est enregistré dans la mémoire du
+          navigateur de votre téléphone ; rien n'est envoyé ailleurs. L'application ne demande aucune
+          autorisation en dehors de l'accès à Internet et ne crée aucun compte.
+        </p>
+        <h2>Contact</h2>
+        <p>
+          Pour toute question sur vos données : <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
+        </p>
       </div>
 
       <div className="t t-en" lang="en">
@@ -81,6 +94,18 @@ export function PrivacyContent() {
           </a>
           .
         </p>
+        <h2>Android app</h2>
+        <p>
+          The “Matn al-Akhdari” app (Google Play, ID org.alakhdari.app) shows this site in the phone's
+          Chrome browser. This policy therefore also applies to the app: the same Google AdSense ads
+          and the same settings stored on the device. For offline reading, the text of the book is
+          saved in your phone's browser storage; nothing is sent elsewhere. The app asks for no
+          permission other than Internet access and creates no account.
+        </p>
+        <h2>Contact</h2>
+        <p>
+          For any question about your data: <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
+        </p>
       </div>
 
       <div className="t t-ar" lang="ar" dir="rtl">
@@ -114,6 +139,17 @@ export function PrivacyContent() {
             بيان الخصوصية
           </a>
           .
+        </p>
+        <h2>تطبيق أندرويد</h2>
+        <p>
+          يعرض تطبيق «متن الأخضري» (على Google Play، المعرّف org.alakhdari.app) هذا الموقع داخل متصفح
+          Chrome في الهاتف، فتنطبق عليه سياسة الخصوصية هذه أيضًا: الإعلانات نفسها والإعدادات نفسها
+          المحفوظة على الجهاز. وللقراءة دون اتصال يُحفظ نص الكتاب في ذاكرة المتصفح على هاتفك ولا يُرسل
+          إلى أي مكان آخر. ولا يطلب التطبيق أي إذن غير الاتصال بالإنترنت ولا ينشئ أي حساب.
+        </p>
+        <h2>التواصل</h2>
+        <p>
+          لأي سؤال عن بياناتك: <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
         </p>
       </div>
     </article>
