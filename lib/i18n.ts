@@ -4,6 +4,7 @@ import type { Localized } from "./book";
 export const ui = {
   contents: { ar: "المحتويات", fr: "Sommaire", en: "Contents" },
   startReading: { ar: "ابدأ القراءة", fr: "Commencer la lecture", en: "Start reading" },
+  downloadPdf: { ar: "تحميل PDF", fr: "Télécharger le PDF", en: "Download the PDF" },
   about: { ar: "عن المشروع", fr: "À propos", en: "About" },
   home: { ar: "الرئيسية", fr: "Accueil", en: "Home" },
   settings: { ar: "الإعدادات", fr: "Réglages", en: "Settings" },
