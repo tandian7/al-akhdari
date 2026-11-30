@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="offline_title">يلزم الاتصال بالإنترنت مرة واحدة</string>
+    <string name="offline_text">اتصل بالإنترنت عند الفتح الأول ليُحفظ نص متن الأخضري كاملًا على هاتفك، ثم يعمل التطبيق بدون اتصال.</string>
+    <string name="offline_retry">إعادة المحاولة</string>
+</resources>
