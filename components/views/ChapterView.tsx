@@ -8,11 +8,13 @@ import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
 import { AdSlot } from "@/components/AdSlot";
 import { AD_SLOTS } from "@/lib/ads";
+import { chapterLeads } from "@/lib/chapterLeads";
 
 export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
   const chapter = getChapter(id);
   if (!chapter) notFound();
   const { prev, next } = getNeighbours(id);
+  const lead = chapterLeads[chapter.id]?.[lang];
 
   return (
     <div className="chapter">
@@ -36,6 +38,11 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
             </span>
           </span>
         </h1>
+        {lead && (
+          <p className="chapter-lead" lang={lang}>
+            {lead}
+          </p>
+        )}
       </header>
 
       <Reader chapter={chapter} offset={paragraphOffset(id)} />
