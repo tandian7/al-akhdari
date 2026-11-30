@@ -19,6 +19,9 @@
   Cache-Control: public, max-age=2592000
 /*.ico
   Cache-Control: public, max-age=2592000
+/pdf/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
 /ads.txt
   Cache-Control: public, max-age=86400
 /robots.txt
