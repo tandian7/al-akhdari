@@ -6,6 +6,7 @@ import "@fontsource/inter-tight/700.css";
 import "@/app/globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { ServiceWorker } from "@/components/ServiceWorker";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { ADSENSE_CLIENT, ADSENSE_SCRIPT } from "@/lib/ads";
 import type { PageLang } from "@/lib/routes";
@@ -57,6 +58,7 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
           <main id="main">{children}</main>
           <Footer lang={lang} />
         </SettingsProvider>
+        <ServiceWorker />
       </body>
     </html>
   );
