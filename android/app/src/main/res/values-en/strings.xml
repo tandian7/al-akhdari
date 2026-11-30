@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launch_url">https://al-akhdari.org/en/</string>
+    <string name="offline_title">Internet needed once</string>
+    <string name="offline_text">Connect to the Internet for the first launch: the full text of the Matn al-Akhdari is then saved on your phone. After that, the app works offline.</string>
+    <string name="offline_retry">Try again</string>
+</resources>

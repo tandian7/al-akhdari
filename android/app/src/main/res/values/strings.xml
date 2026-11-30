@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matn al-Akhdari</string>
+    <string name="launch_url">https://al-akhdari.org/</string>
+    <string name="asset_statements" translatable="false">
+        [{ \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+           \"target\": { \"namespace\": \"web\", \"site\": \"https://al-akhdari.org\" } }]
+    </string>
+    <string name="offline_title">Connexion nécessaire une seule fois</string>
+    <string name="offline_text">Connectez-vous à Internet pour la première ouverture : le texte complet du Matn al-Akhdari est alors enregistré sur votre téléphone. Ensuite, l\'application fonctionne sans réseau.</string>
+    <string name="offline_retry">Réessayer</string>
+</resources>
