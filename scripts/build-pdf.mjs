@@ -84,11 +84,11 @@ function html(lang) {
         })
         .join("");
       const kicker = c.number > 0 ? `<p class="kicker">${t.chapter} ${c.number}</p>` : "";
-      return `<article class="chapter">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(c.title[lang])}</span></h2>${sections}</article>`;
+      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(c.title[lang])}</span></h2>${sections}</article>`;
     })
     .join("");
   const toc = chapters
-    .map((c) => `<li><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(c.title[lang])}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></li>`)
+    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(c.title[lang])}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
     .join("");
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Matn al-Akhdari</title>
@@ -115,8 +115,8 @@ body { margin: 0; color: #0a0a0a; font: 10pt/1.5 "Inter Tight", sans-serif; lett
 .toc { break-after: page; }
 .toc h2 { font-size: 20pt; font-weight: 600; letter-spacing: -0.03em; margin: 0 0 6mm; }
 .toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5mm; }
-.toc li { display: flex; justify-content: space-between; align-items: baseline; background: #f5f4f2; border-radius: 3mm; padding: 2.5mm 4mm; }
-.toc li [lang="ar"] { font-size: 13pt; }
+.toc li a { color: inherit; text-decoration: none; display: flex; justify-content: space-between; align-items: baseline; background: #f5f4f2; border-radius: 3mm; padding: 2.5mm 4mm; }
+.toc li a [lang="ar"] { font-size: 13pt; }
 .chapter { break-before: page; }
 .toc + .chapter { break-before: auto; }
 .kicker { text-align: center; margin: 0 0 2mm; }
@@ -167,7 +167,7 @@ try {
     const out = join(outDir, `matn-al-akhdari-ar-${lang}.pdf`);
     writeFileSync(src, html(lang));
     execFileSync(bin, ["--headless", "--no-sandbox", "--disable-gpu", "--allow-file-access-from-files",
-      "--no-pdf-header-footer", "--virtual-time-budget=10000", `--print-to-pdf=${out}`, pathToFileURL(src).href],
+      "--no-pdf-header-footer", "--generate-pdf-document-outline", "--virtual-time-budget=10000", `--print-to-pdf=${out}`, pathToFileURL(src).href],
       { stdio: "ignore" });
     console.log(`✓ ${out}`);
   }
