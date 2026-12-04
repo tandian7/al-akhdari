@@ -66,6 +66,13 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
           <Footer lang={lang} />
         </SettingsProvider>
         <ServiceWorker />
+        {process.env.NODE_ENV === "production" && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon='{"token": "a000033ac52441aeaab916d232bbe109"}'
+          />
+      )}
       </body>
     </html>
   );
