@@ -9,6 +9,7 @@ import { Header } from "@/components/Header";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SettingsProvider } from "@/components/SettingsProvider";
 import { ADSENSE_CLIENT, ADSENSE_SCRIPT } from "@/lib/ads";
+import { GA_BOOT_SCRIPT, GA_SCRIPT } from "@/lib/analytics";
 import type { PageLang } from "@/lib/routes";
 import { bootScript, defaultSettingsFor } from "@/lib/settings";
 
@@ -50,6 +51,12 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
         <meta name="referrer" content="strict-origin-when-cross-origin" />
         <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
         <script async src={ADSENSE_SCRIPT} crossOrigin="anonymous" />
+        {process.env.NODE_ENV === "production" && (
+          <>
+            <script dangerouslySetInnerHTML={{ __html: GA_BOOT_SCRIPT }} />
+            <script async src={GA_SCRIPT} />
+          </>
+        )}
         <script dangerouslySetInnerHTML={{ __html: bootScript(lang) }} />
       </head>
       <body>
