@@ -26,10 +26,17 @@ export function PrivacyContent() {
           et{" "}
           <a href="https://adssettings.google.com/">paramètres des annonces Google</a>.
         </p>
+        <h2>Mesure d'audience</h2>
+        <p>
+          Le site utilise Google Analytics pour compter les visites et savoir quelles pages sont lues.
+          Ces statistiques servent uniquement à améliorer le site. Les cookies de mesure ne sont déposés
+          qu'avec votre accord, donné dans le même message de consentement que pour la publicité. Sans
+          accord, Google ne reçoit que des données limitées, sans cookie.
+        </p>
         <h2>Ce que le site lui-même ne fait pas</h2>
         <p>
-          En dehors de la publicité, le site n'utilise ni compte, ni formulaire, ni outil de mesure
-          d'audience. Les polices sont hébergées sur le site lui-même.
+          En dehors de la publicité et de la mesure d'audience, le site n'utilise ni compte ni
+          formulaire. Les polices sont hébergées sur le site lui-même.
         </p>
         <p>
           Vos réglages (langue, mode d'affichage, taille du texte, thème) sont enregistrés uniquement
@@ -76,9 +83,16 @@ export function PrivacyContent() {
           </a>{" "}
           and <a href="https://adssettings.google.com/">Google ad settings</a>.
         </p>
+        <h2>Audience measurement</h2>
+        <p>
+          The site uses Google Analytics to count visits and see which pages are read. These statistics
+          are only used to improve the site. Measurement cookies are only set with your consent, given in
+          the same consent message as for advertising. Without consent, Google only receives limited data,
+          without cookies.
+        </p>
         <h2>What the site itself does not do</h2>
         <p>
-          Apart from advertising, the site has no accounts, no forms and no analytics. Fonts are
+          Apart from advertising and audience measurement, the site has no accounts and no forms. Fonts are
           hosted on the site itself.
         </p>
         <p>
@@ -124,9 +138,16 @@ export function PrivacyContent() {
           </a>{" "}
           و<a href="https://adssettings.google.com/">إعدادات إعلانات Google</a>.
         </p>
+        <h2>قياس الزيارات</h2>
+        <p>
+          يستخدم الموقع Google Analytics لإحصاء الزيارات ومعرفة الصفحات المقروءة، ولا تُستخدم هذه
+          الإحصاءات إلا لتحسين الموقع. ولا تُوضع ملفات تعريف الارتباط الخاصة بالقياس إلا بعد موافقتك عبر
+          رسالة الموافقة نفسها الخاصة بالإعلانات، وبدون موافقتك لا تتلقى Google إلا بيانات محدودة دون
+          ملفات تعريف ارتباط.
+        </p>
         <h2>ما لا يفعله الموقع نفسه</h2>
         <p>
-          فيما عدا الإعلانات، لا يحتوي الموقع على حسابات ولا نماذج ولا أدوات لقياس الزيارات. والخطوط
+          فيما عدا الإعلانات وقياس الزيارات، لا يحتوي الموقع على حسابات ولا نماذج. والخطوط
           مستضافة على الموقع نفسه.
         </p>
         <p>
