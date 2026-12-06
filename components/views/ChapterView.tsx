@@ -6,8 +6,6 @@ import { paths, type PageLang } from "@/lib/routes";
 import { JsonLd } from "@/components/JsonLd";
 import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
-import { AdSlot } from "@/components/AdSlot";
-import { AD_SLOTS } from "@/lib/ads";
 import { chapterLeads } from "@/lib/chapterLeads";
 
 export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
@@ -47,7 +45,6 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
 
       <Reader chapter={chapter} offset={paragraphOffset(id)} />
 
-      <AdSlot key={chapter.id} slot={AD_SLOTS.chapter} />
 
       <nav className="chapter-nav" aria-label={lang === "en" ? "Chapters" : "Chapitres"}>
         {prev ? (

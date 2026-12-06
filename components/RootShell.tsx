@@ -8,15 +8,13 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SettingsProvider } from "@/components/SettingsProvider";
-import { ADSENSE_CLIENT, ADSENSE_SCRIPT } from "@/lib/ads";
 import { GA_INIT, GA_SCRIPT } from "@/lib/analytics";
 import type { PageLang } from "@/lib/routes";
 import { bootScript, defaultSettingsFor } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
 // Inline scripts are required by the static export and by the settings boot script.
-// Google AdSense and its consent message load scripts, images and frames from many
-// Google domains, hence the https: sources.
+// Google Analytics and Cloudflare load scripts from other domains, hence the https: sources.
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https:",
@@ -55,8 +53,6 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
           </>
         )}
         <meta name="referrer" content="strict-origin-when-cross-origin" />
-        <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
-        <script async src={ADSENSE_SCRIPT} crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: bootScript(lang) }} />
       </head>
       <body>

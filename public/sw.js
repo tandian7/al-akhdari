@@ -3,7 +3,7 @@
 //   fonts they use, so the whole book can be read without a connection.
 // - Pages: network first (always the latest text), cache when offline.
 // - /_next/static (hashed, never changes): cache first.
-// - Other sites (AdSense…) and the PDFs are never cached.
+// - Other sites and the PDFs are never cached.
 const CACHE = "akhdari-v1";
 const OFFLINE_FALLBACK = "/";
 
