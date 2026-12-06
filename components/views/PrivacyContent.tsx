@@ -10,14 +10,9 @@ export function PrivacyContent() {
       <div className="t t-fr" lang="fr">
         <h2>Mesure d'audience</h2>
         <p>
-          Le site utilise Google Analytics pour mesurer sa fréquentation : nombre de visites, pages
-          lues, durée de lecture, pays, type d'appareil et site d'origine. Google Analytics dépose
-          pour cela des cookies dans votre navigateur. Le site n'a accès qu'à des statistiques
-          globales, qui servent uniquement à l'améliorer. Pour en savoir plus :{" "}
-          <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>
-          . Vous pouvez aussi bloquer Google Analytics sur tous les sites avec le{" "}
-          <a href="https://tools.google.com/dlpage/gaoptout?hl=fr">module de désactivation</a>{" "}
-          proposé par Google.
+          Le site ne dépose aucun cookie. Sa fréquentation est mesurée avec Cloudflare Web
+          Analytics, qui ne compte que des statistiques globales (pages vues, pays, type
+          d'appareil) sans cookie ni identifiant personnel.
         </p>
         <h2>Ce que le site lui-même ne fait pas</h2>
         <p>
@@ -41,7 +36,7 @@ export function PrivacyContent() {
         <p>
           L'application « Matn al-Akhdari » (Google Play, identifiant org.alakhdari.app) affiche ce
           site dans le navigateur Chrome du téléphone. Cette politique s'applique donc aussi à
-          l'application : même mesure d'audience Google Analytics,
+          l'application : même mesure d'audience sans cookie,
           mêmes réglages enregistrés sur l'appareil.
           Pour la lecture hors connexion, le texte du livre est enregistré dans la mémoire du
           navigateur de votre téléphone ; rien n'est envoyé ailleurs. L'application ne demande aucune
@@ -56,13 +51,9 @@ export function PrivacyContent() {
       <div className="t t-en" lang="en">
         <h2>Audience measurement</h2>
         <p>
-          The site uses Google Analytics to measure its audience: number of visits, pages read,
-          reading time, country, device type and referring site. To do this, Google Analytics sets
-          cookies in your browser. The site only sees aggregate statistics, used solely to improve
-          it. Learn more:{" "}
-          <a href="https://policies.google.com/privacy">Google privacy policy</a>. You can also block
-          Google Analytics on all sites with Google's{" "}
-          <a href="https://tools.google.com/dlpage/gaoptout">opt-out browser add-on</a>.
+          The site sets no cookies. Its audience is measured with Cloudflare Web Analytics, which
+          only counts aggregate statistics (page views, country, device type) without cookies or
+          personal identifiers.
         </p>
         <h2>What the site itself does not do</h2>
         <p>
@@ -85,7 +76,7 @@ export function PrivacyContent() {
         <h2>Android app</h2>
         <p>
           The “Matn al-Akhdari” app (Google Play, ID org.alakhdari.app) shows this site in the phone's
-          Chrome browser. This policy therefore also applies to the app: the same Google Analytics audience measurement
+          Chrome browser. This policy therefore also applies to the app: the same cookie-free audience measurement
           and the same settings stored on the device. For offline reading, the text of the book is
           saved in your phone's browser storage; nothing is sent elsewhere. The app asks for no
           permission other than Internet access and creates no account.
@@ -99,13 +90,9 @@ export function PrivacyContent() {
       <div className="t t-ar" lang="ar" dir="rtl">
         <h2>قياس الزيارات</h2>
         <p>
-          يستخدم الموقع خدمة Google Analytics لقياس عدد الزيارات والصفحات المقروءة ومدة القراءة والبلد
-          ونوع الجهاز والموقع الذي جاء منه الزائر، وتضع هذه الخدمة لذلك ملفات تعريف الارتباط في متصفحك.
-          ولا يطّلع الموقع إلا على إحصاءات إجمالية تُستخدم لتحسينه فقط. لمزيد من المعلومات:{" "}
-          <a href="https://policies.google.com/privacy?hl=ar">سياسة الخصوصية لدى Google</a>، ويمكنك
-          أيضًا منع Google Analytics في جميع المواقع عبر{" "}
-          <a href="https://tools.google.com/dlpage/gaoptout?hl=ar">إضافة إيقاف التتبّع</a> التي توفرها
-          Google.
+          لا يضع الموقع أي ملفات تعريف ارتباط. ويُقاس عدد زيارته بخدمة Cloudflare Web Analytics التي
+          لا تحسب إلا إحصاءات إجمالية (الصفحات المعروضة، البلد، نوع الجهاز) دون ملفات تعريف ارتباط
+          ولا معرّفات شخصية.
         </p>
         <h2>ما لا يفعله الموقع نفسه</h2>
         <p>

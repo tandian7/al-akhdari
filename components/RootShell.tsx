@@ -8,13 +8,12 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SettingsProvider } from "@/components/SettingsProvider";
-import { GA_INIT, GA_SCRIPT } from "@/lib/analytics";
 import type { PageLang } from "@/lib/routes";
 import { bootScript, defaultSettingsFor } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
 // Inline scripts are required by the static export and by the settings boot script.
-// Google Analytics and Cloudflare load scripts from other domains, hence the https: sources.
+// Cloudflare loads a script from another domain, hence the https: sources.
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https:",
@@ -45,12 +44,6 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
       <head>
         {process.env.NODE_ENV === "production" && (
           <meta httpEquiv="Content-Security-Policy" content={CSP} />
-        )}
-        {process.env.NODE_ENV === "production" && (
-          <>
-            <script async src={GA_SCRIPT} />
-            <script dangerouslySetInnerHTML={{ __html: GA_INIT }} />
-          </>
         )}
         <meta name="referrer" content="strict-origin-when-cross-origin" />
         <script dangerouslySetInnerHTML={{ __html: bootScript(lang) }} />
