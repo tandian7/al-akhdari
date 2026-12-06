@@ -137,18 +137,17 @@ html[data-ui="ar"] .brand-latin { display: none; }
 .icon-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
   min-height: 40px;
-  background: var(--tx);
-  color: var(--bg);
+  background: none;
+  color: var(--mu);
   border: 0;
-  border-radius: 999px;
-  padding: 0.55rem 1.15rem;
-  font-size: 0.9rem;
+  padding: 0;
+  font-family: inherit;
+  font-size: 0.95rem;
   font-weight: 500;
   cursor: pointer;
 }
-.icon-btn:hover { opacity: 0.85; }
+.icon-btn:hover, .icon-btn[aria-expanded="true"] { color: var(--tx); }
 
 
 /* ───────────────── Settings panel ───────────────── */
@@ -492,8 +491,7 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 .footer-links a:hover { color: var(--tx); }
 
 @media (max-width: 640px) {
-  .icon-btn { width: 44px; height: 44px; padding: 0; justify-content: center; }
-  .icon-btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .icon-btn { min-height: 44px; font-size: 0.85rem; }
   .settings { position: static; }
   .settings-panel {
     position: fixed;
@@ -525,8 +523,7 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
   .header-nav { gap: 0.55rem; }
   .brand-ar { font-size: 1.2rem; }
   .header-nav > a { font-size: 0.78rem; }
-  .icon-btn { width: 38px; height: 38px; min-height: 38px; }
-  .icon-btn svg { width: 16px; height: 16px; }
+  .icon-btn { min-height: 38px; font-size: 0.78rem; }
 }
 
 @media (max-width: 330px) {
@@ -534,7 +531,7 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
   .header-nav { gap: 0.45rem; }
   .brand-ar { font-size: 1.05rem; }
   .header-nav > a { font-size: 0.72rem; }
-  .icon-btn { width: 34px; height: 34px; min-height: 34px; }
+  .icon-btn { min-height: 34px; font-size: 0.72rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
