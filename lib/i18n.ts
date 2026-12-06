@@ -34,6 +34,7 @@ export const ui = {
   },
   legal: { ar: "الإشعارات القانونية", fr: "Mentions légales", en: "Legal notice" },
   privacy: { ar: "الخصوصية", fr: "Confidentialité", en: "Privacy" },
+  support: { ar: "ادعمنا على Ko-fi", fr: "Soutenir sur Ko-fi", en: "Support on Ko-fi" },
   skipToContent: { ar: "تخطَّ إلى المحتوى", fr: "Aller au contenu", en: "Skip to content" },
 } satisfies Record<string, Localized>;
 

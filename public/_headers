@@ -31,8 +31,6 @@
 /.well-known/assetlinks.json
   Content-Type: application/json
   Cache-Control: public, max-age=3600
-/ads.txt
-  Cache-Control: public, max-age=86400
 /robots.txt
   Cache-Control: public, max-age=86400
 /sitemap.xml

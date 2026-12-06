@@ -4,9 +4,7 @@ import { homeJsonLd } from "@/lib/seo";
 import { paths, type PageLang } from "@/lib/routes";
 import { JsonLd } from "@/components/JsonLd";
 import { L, T } from "@/components/T";
-import { AdSlot } from "@/components/AdSlot";
 import { HomeIntro } from "@/components/HomeIntro";
-import { AD_SLOTS } from "@/lib/ads";
 
 const toArabicDigits = (n: number) =>
   String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
@@ -89,7 +87,6 @@ export function HomeView({ lang }: { lang: PageLang }) {
 
       <HomeIntro />
 
-      <AdSlot slot={AD_SLOTS.home} />
     </div>
   );
 }
