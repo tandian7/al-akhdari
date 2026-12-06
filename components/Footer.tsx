@@ -6,6 +6,17 @@ export function Footer({ lang }: { lang: PageLang }) {
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
+      <div className="footer-support">
+        <a
+          className="kofi-btn"
+          href="https://ko-fi.com/tandian"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="https://storage.ko-fi.com/cdn/cup-border.png" alt="" width={24} height={19} />
+          <T k="support" />
+        </a>
+      </div>
       <div className="footer-bar">
         <p className="footer-copy">© {year} Matn al-Akhdari</p>
         <nav className="footer-links" aria-label={lang === "en" ? "Legal links" : "Liens légaux"}>
@@ -15,9 +26,6 @@ export function Footer({ lang }: { lang: PageLang }) {
           <Link href={paths.privacy(lang)}>
             <T k="privacy" />
           </Link>
-          <a href="https://ko-fi.com/tandian" target="_blank" rel="noopener noreferrer">
-            <T k="support" />
-          </a>
         </nav>
       </div>
     </footer>

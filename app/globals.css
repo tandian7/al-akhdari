@@ -489,6 +489,22 @@ html[data-mode="ar-en"] .para-en { margin-top: 0.5rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; }
 .footer-links a { color: var(--mu); text-underline-offset: 3px; }
 .footer-links a:hover { color: var(--tx); }
+.footer-support { display: flex; justify-content: center; margin-bottom: 1.5rem; }
+.kofi-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background: #2f74d0;
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.kofi-btn:hover { background: #1f6fc5; }
+.kofi-btn img { display: block; width: 24px; height: auto; }
+@media print { .footer-support { display: none; } }
 
 @media (max-width: 640px) {
   .icon-btn { min-height: 44px; font-size: 0.85rem; }
