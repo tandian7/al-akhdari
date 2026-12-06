@@ -44,7 +44,7 @@ export function PrivacyContent() {
         </p>
         <h2>Contact</h2>
         <p>
-          Pour toute question sur vos données : <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
+          Pour toute question sur vos données : <a href="mailto:contactreply.dev@gmail.com">contactreply.dev@gmail.com</a>.
         </p>
       </div>
 
@@ -83,7 +83,7 @@ export function PrivacyContent() {
         </p>
         <h2>Contact</h2>
         <p>
-          For any question about your data: <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
+          For any question about your data: <a href="mailto:contactreply.dev@gmail.com">contactreply.dev@gmail.com</a>.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export function PrivacyContent() {
         </p>
         <h2>التواصل</h2>
         <p>
-          لأي سؤال عن بياناتك: <a href="mailto:lansana6c@gmail.com">lansana6c@gmail.com</a>.
+          لأي سؤال عن بياناتك: <a href="mailto:contactreply.dev@gmail.com">contactreply.dev@gmail.com</a>.
         </p>
       </div>
     </article>
