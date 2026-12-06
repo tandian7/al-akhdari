@@ -15,7 +15,7 @@ export function Footer({ lang }: { lang: PageLang }) {
           <Link href={paths.privacy(lang)}>
             <T k="privacy" />
           </Link>
-          <a href="https://ko-fi.com/lansanacisse" target="_blank" rel="noopener noreferrer">
+          <a href="https://ko-fi.com/tandian" target="_blank" rel="noopener noreferrer">
             <T k="support" />
           </a>
         </nav>
