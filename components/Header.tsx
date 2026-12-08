@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { LangToggle } from "./LangToggle";
 import { SettingsPanel } from "./SettingsPanel";
 import { L, T } from "./T";
 import { bookInfo } from "@/lib/book";
@@ -21,7 +20,6 @@ export function Header({ lang }: { lang: PageLang }) {
           </span>
         </Link>
         <nav className="header-nav" aria-label="Navigation">
-          <LangToggle />
           <Link href={`${paths.home(lang)}#sommaire`} className="header-link header-link-toc">
             <T k="contents" />
           </Link>
