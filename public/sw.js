@@ -1,10 +1,12 @@
 // Service worker of al-akhdari.org: makes the site installable and readable offline.
 // - On install, every page listed in sitemap.xml is cached, with the CSS, JS and
 //   fonts they use, so the whole book can be read without a connection.
-// - Pages: network first (always the latest text), cache when offline.
+// - Pages and the page data Next.js fetches when moving between pages (RSC):
+//   network first (always the latest version), cache when offline.
 // - /_next/static (hashed, never changes): cache first.
 // - Other sites and the PDFs are never cached.
-const CACHE = "akhdari-v1";
+// Bump the version to drop every copy kept by older versions of this file.
+const CACHE = "akhdari-v2";
 const OFFLINE_FALLBACK = "/";
 
 const sameOrigin = (url) => new URL(url, self.location.origin).origin === self.location.origin;
@@ -83,6 +85,24 @@ self.addEventListener("fetch", (event) => {
             return res;
           }),
       ),
+    );
+    return;
+  }
+
+  // Page data fetched by Next.js on client-side navigation (RSC payload). Served from the cache
+  // first, it kept old versions of the site on screen: network first, like pages.
+  const isRsc = req.headers.get("RSC") === "1" || url.searchParams.has("_rsc") || url.pathname.endsWith(".txt");
+  if (isRsc) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(req, copy));
+          }
+          return res;
+        })
+        .catch(async () => (await caches.match(req)) || (await caches.match(req, { ignoreSearch: true })) || Response.error()),
     );
     return;
   }
