@@ -114,25 +114,6 @@ html[data-ui="ar"] .brand-latin { display: none; }
 .header-nav { display: flex; align-items: center; gap: 1rem; flex-wrap: nowrap; white-space: nowrap; }
 .header-nav > a { color: var(--mu); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
 .header-nav > a:hover { color: var(--tx); }
-.lang-toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--el); border: 1px solid var(--bd); }
-.lang-toggle a {
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  border: 0;
-  background: transparent;
-  color: var(--mu);
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  padding: 0.25rem 0.55rem;
-  border-radius: 999px;
-  cursor: pointer;
-}
-.lang-toggle a:hover { color: var(--tx); }
-.lang-toggle a[aria-current="true"], .lang-toggle a[aria-current="true"]:hover { background: var(--tx); color: var(--bg); }
-@media (max-width: 420px) { .lang-toggle a { padding: 0.2rem 0.4rem; font-size: 0.7rem; } }
 
 .icon-btn {
   display: inline-flex;
@@ -313,7 +294,8 @@ html[data-mode="ar-en"] .tr-en,
 html[data-mode="en"] .tr-en { display: inline; }
 
 .reader { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
-@media (min-width: 1000px) { .reader { grid-template-columns: 230px minmax(0, 1fr); } }
+/* Two columns only when the section list is shown (chapters with several sections). */
+@media (min-width: 1000px) { .reader:has(> .toc-side) { grid-template-columns: 230px minmax(0, 1fr); } }
 
 .toc-side { display: none; }
 @media (min-width: 1000px) {
