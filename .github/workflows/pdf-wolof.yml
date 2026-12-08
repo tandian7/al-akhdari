@@ -1,0 +1,36 @@
+# Builds the Arabic + Wolof review PDF on the wolof-test branch and commits it,
+# so the Cloudflare preview of the branch serves /pdf/matn-al-akhdari-ar-wo.pdf.
+name: PDF arabe-wolof (test)
+
+on:
+  push:
+    branches: [wolof-test]
+    paths:
+      - data/translations/wo.json
+      - scripts/build-pdf.mjs
+      - .github/workflows/pdf-wolof.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Build the Arabic + Wolof PDF
+        run: node scripts/build-pdf.mjs
+        env:
+          PDF_LANGS: wo
+          CHROME_PATH: google-chrome
+      - name: Commit the PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/pdf/matn-al-akhdari-ar-wo.pdf
+          git diff --cached --quiet || (git commit -m "PDF arabe-wolof de relecture" && git push)
