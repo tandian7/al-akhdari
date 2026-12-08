@@ -59,7 +59,7 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
           <script
             defer
             src="https://static.cloudflareinsights.com/beacon.min.js"
-            data-cf-beacon='{"token": "a000033ac52441aeaab916d232bbe109"}'
+            data-cf-beacon='{"token": "ec68f0b81dba49ef8064ce56404a162e"}'
           />
       )}
       </body>
