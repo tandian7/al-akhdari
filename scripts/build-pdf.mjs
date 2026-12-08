@@ -19,6 +19,13 @@ const chapters = readdirSync(join(root, "data/chapters"))
   .sort()
   .map((f) => JSON.parse(readFileSync(join(root, "data/chapters", f), "utf8")));
 
+// Wolof translation under review (data/translations/wo.json): one text per paragraph, in book order.
+// Builds public/pdf/matn-al-akhdari-ar-wo.pdf. PDF_LANGS=wo (comma-separated) builds only the listed languages.
+const woPath = join(root, "data/translations/wo.json");
+const wo = existsSync(woPath) ? JSON.parse(readFileSync(woPath, "utf8")) : null;
+const paragraphCount = chapters.reduce((n, c) => n + c.sections.reduce((m, s) => m + s.paragraphs.length, 0), 0);
+if (wo && wo.length !== paragraphCount) throw new Error(`wo.json has ${wo.length} paragraphs, expected ${paragraphCount}.`);
+
 const today = new Date();
 const stamp = { fr: today.toLocaleDateString("fr-FR"), en: today.toLocaleDateString("en-GB") };
 
@@ -44,6 +51,17 @@ const text = {
     contents: "Contents",
     chapter: "Chapter",
     header: "Matn al-Akhdari · Arabic and English",
+  },
+  wo: {
+    title: "Matn al-Akhdari ci làkku wolof",
+    author: "Abū Zayd ʿAbd al-Raḥmān ibn Muḥammad al-Ṣaghīr al-Akhḍarī (m. 983 H)",
+    edition: "Texte arabe vocalisé avec traduction en wolof",
+    version: `Version de travail du ${stamp.fr}`,
+    online: "Lecture en ligne :",
+    note: "Document de relecture : la traduction wolof est à corriger.",
+    contents: "Sommaire",
+    chapter: "Chapitre",
+    header: "Matn al-Akhdari · arabe et wolof",
   },
 };
 
@@ -77,18 +95,18 @@ function html(lang) {
           const rows = s.paragraphs
             .map((p) => {
               n += 1;
-              return `<div class="row"><p class="tr">${esc(p[lang])}</p><span class="num">${arDigits(n)}</span><p class="ar" lang="ar" dir="rtl">${esc(p.ar)}</p></div>`;
+              return `<div class="row"><p class="tr">${esc(lang === "wo" ? wo[n - 1] : p[lang])}</p><span class="num">${arDigits(n)}</span><p class="ar" lang="ar" dir="rtl">${esc(p.ar)}</p></div>`;
             })
             .join("");
-          return `<section><h3><span>${esc(s.title[lang])}</span><span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
+          return `<section><h3><span>${esc(s.title[lang] ?? "")}</span><span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
         })
         .join("");
       const kicker = c.number > 0 ? `<p class="kicker">${t.chapter} ${c.number}</p>` : "";
-      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(c.title[lang])}</span></h2>${sections}</article>`;
+      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(c.title[lang] ?? "")}</span></h2>${sections}</article>`;
     })
     .join("");
   const toc = chapters
-    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(c.title[lang])}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
+    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(c.title[lang] ?? "")}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
     .join("");
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Matn al-Akhdari</title>
@@ -162,7 +180,9 @@ const tmp = mkdtempSync(join(tmpdir(), "akhdari-pdf-"));
 const outDir = join(root, "public/pdf");
 mkdirSync(outDir, { recursive: true });
 try {
-  for (const lang of ["fr", "en"]) {
+  const langs = (process.env.PDF_LANGS || ["fr", "en", ...(wo ? ["wo"] : [])].join(",")).split(",");
+  for (const lang of langs) {
+    if (!text[lang] || (lang === "wo" && !wo)) throw new Error(`Unknown or missing language: ${lang}`);
     const src = join(tmp, `${lang}.html`);
     const out = join(outDir, `matn-al-akhdari-ar-${lang}.pdf`);
     writeFileSync(src, html(lang));
