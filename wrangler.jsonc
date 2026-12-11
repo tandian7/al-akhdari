@@ -4,12 +4,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "al-akhdari",
   "compatibility_date": "2026-11-01",
-  // Needed by `wrangler preview` (preview deployment of each branch / PR).
-  "previews": {},
-  // Production only on al-akhdari.org: no *.workers.dev URL for the main site.
-  // Branch previews (*-al-akhdari.<account>.workers.dev) stay available for testing.
+  // Production only on al-akhdari.org: no *.workers.dev URL, and no preview
+  // URL per version or branch either. Nothing else answers for this site.
   "workers_dev": false,
-  "preview_urls": true,
+  "preview_urls": false,
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
