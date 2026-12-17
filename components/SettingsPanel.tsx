@@ -75,7 +75,7 @@ export function SettingsPanel() {
             <legend>
               <T k="interfaceLang" />
             </legend>
-            <div className="segmented">
+            <div className="segmented segmented-list">
               {UI_LANGS.map((l) => (
                 <button
                   key={l.value}
