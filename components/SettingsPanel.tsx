@@ -7,14 +7,15 @@ import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
 import { FONT_STEPS, type Mode } from "@/lib/settings";
 import type { Lang } from "@/lib/book";
-import type { UiKey } from "@/lib/i18n";
 
-const MODES: { value: Mode; label: UiKey }[] = [
-  { value: "ar-fr", label: "modeArFr" },
-  { value: "ar-en", label: "modeArEn" },
-  { value: "ar", label: "modeAr" },
-  { value: "fr", label: "modeFr" },
-  { value: "en", label: "modeEn" },
+/** Translations shown under the Arabic. Those without a text yet are listed as coming soon. */
+const TRANSLATIONS: { label: string; mode?: Mode }[] = [
+  { label: "Français", mode: "ar-fr" },
+  { label: "English", mode: "ar-en" },
+  { label: "Wolof" },
+  { label: "Fulfulde" },
+  { label: "Adlam" },
+  { label: "N'Ko" },
 ];
 
 const UI_LANGS: { value: Lang; label: string }[] = [
@@ -28,8 +29,6 @@ export function SettingsPanel() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname() ?? "/";
   const pageLang = pageLangOf(pathname);
-  // The translation shown follows the page language (French or English URL).
-  const modes = MODES.filter((m) => !m.value.includes(pageLang === "fr" ? "en" : "fr"));
 
   /** French and English switch to the other version of the page; Arabic only changes the interface. */
   const chooseUi = (lang: Lang) => {
@@ -37,7 +36,7 @@ export function SettingsPanel() {
       update({ ui: lang });
       return;
     }
-    update({ ui: lang, mode: settings.mode === "ar" ? "ar" : lang === "en" ? "ar-en" : "ar-fr" });
+    update({ ui: lang });
     location.assign(alternatePath(pathname, lang) + location.hash);
   };
   const panelRef = useRef<HTMLDivElement>(null);
@@ -74,30 +73,9 @@ export function SettingsPanel() {
         <div id="settings-panel" className="settings-panel" role="dialog" aria-label="Settings">
           <fieldset>
             <legend>
-              <T k="displayedText" />
-            </legend>
-            <div className="choice-list">
-              {modes.map((m) => (
-                <label key={m.value} className="choice">
-                  <input
-                    type="radio"
-                    name="mode"
-                    checked={settings.mode === m.value}
-                    onChange={() => update({ mode: m.value })}
-                  />
-                  <span>
-                    <T k={m.label} />
-                  </span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>
               <T k="interfaceLang" />
             </legend>
-            <div className="segmented">
+            <div className="segmented segmented-list">
               {UI_LANGS.map((l) => (
                 <button
                   key={l.value}
@@ -114,27 +92,55 @@ export function SettingsPanel() {
 
           <fieldset>
             <legend>
+              <T k="displayedText" />
+            </legend>
+            <div className="segmented segmented-list">
+              {TRANSLATIONS.map((t) => (
+                <button
+                  key={t.label}
+                  type="button"
+                  aria-pressed={t.mode ? settings.mode === t.mode : false}
+                  disabled={!t.mode}
+                  onClick={() => t.mode && update({ mode: t.mode })}
+                >
+                  <span>{t.label}</span>
+                  {!t.mode && (
+                    <small>
+                      <T k="soon" />
+                    </small>
+                  )}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>
               <T k="fontSize" />
             </legend>
             <div className="segmented">
               <button
                 type="button"
+                className="font-step font-step-down"
                 aria-label="A−"
                 disabled={settings.font <= 0}
                 onClick={() => update({ font: settings.font - 1 })}
               >
-                A−
+                A
               </button>
-              <span className="font-indicator" aria-live="polite">
-                {settings.font + 1} / {FONT_STEPS}
+              <span className="font-indicator" aria-live="polite" aria-label={`${settings.font + 1} / ${FONT_STEPS}`}>
+                {Array.from({ length: FONT_STEPS }, (_, i) => (
+                  <span key={i} className={i <= settings.font ? "on" : undefined} />
+                ))}
               </span>
               <button
                 type="button"
+                className="font-step font-step-up"
                 aria-label="A+"
                 disabled={settings.font >= FONT_STEPS - 1}
                 onClick={() => update({ font: settings.font + 1 })}
               >
-                A+
+                A
               </button>
             </div>
           </fieldset>
