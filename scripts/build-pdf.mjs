@@ -34,6 +34,13 @@ for (const lang of ["ff"]) {
   if (list.length !== paragraphCount) throw new Error(`${lang}.json has ${list.length} paragraphs, expected ${paragraphCount}.`);
   review[lang] = list;
 }
+// Chapter titles of a review translation (data/translations/<lang>-titres.json, keyed by chapter id).
+const reviewTitles = {};
+for (const lang of Object.keys(review)) {
+  const file = join(root, `data/translations/${lang}-titres.json`);
+  reviewTitles[lang] = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
+}
+const adlamDigits = (s) => String(s).replace(/\d/g, (d) => String.fromCodePoint(0x1e950 + Number(d)));
 
 const today = new Date();
 const stamp = { fr: today.toLocaleDateString("fr-FR"), en: today.toLocaleDateString("en-GB") };
@@ -61,17 +68,23 @@ const text = {
     chapter: "Chapter",
     header: "Matn al-Akhdari · Arabic and English",
   },
-  // Pular in the Adlam script, written right to left.
+  // Pular in the Adlam script, written right to left. Nothing in French or English:
+  // only Arabic and Adlam, with Adlam digits. The credits are those of the translator's title page.
   ff: {
     title: "𞤂𞤢𞤿𞤣𞤢𞤪𞥅𞤭𞤴𞤵 𞤫 𞤨𞤵𞤤𞤢𞤪",
-    author: "Abū Zayd ʿAbd al-Raḥmān ibn Muḥammad al-Ṣaghīr al-Akhḍarī (m. 983 H)",
-    edition: "Texte arabe vocalisé avec traduction en pular (écriture adlam)",
-    version: `Version de travail du ${stamp.fr}`,
-    online: "Lecture en ligne :",
-    note: "Document de relecture : la traduction pular est à vérifier.",
-    contents: "Sommaire",
-    chapter: "Chapitre",
-    header: "Matn al-Akhdari · arabe et pular",
+    author: "أبو زيد عبد الرحمن بن محمد الصغير الأخضري (ت ٩٨٣ هـ)",
+    credits: [
+      "𞤑𞤮 𞤬𞤭𞤪𞤼𞤭 𞤲𞤣𞥅𞤫 𞤯𞤮 𞤣𞤫𞤬𞤼𞤫𞤪𞥅𞤫 𞤫 𞤯𞤫𞤲𞤺𞤢𞤤 𞤆𞤵𞤤𞤢𞤪 𞤳𞤮",
+      "𞤕𞤫𞤪𞤲𞤮 𞤧𞥄𞤢𞤣𞤵 𞤦𞥄𞤢𞤪𞤭 𞤺𞤫𞤯𞤢𞤤𞤶𞤮 𞤢𞤤𞤬𞥄𞤢 𞤵𞤥𞤢𞤪𞤵",
+      "𞤪𞤢𞤬𞤭𞤴𞤵 𞤫 𞤶𞤢𞤥𞤢𞤩𞥅𞤫 𞤲𞤫𞤲𞥅𞤫 𞤺𞤢𞤤𞥅𞤫 𞤳𞤮 𞤥𞤭 𞤶𞤭𞤦𞤭𞤲𞤢𞤲𞤣𞥅𞤫",
+      "𞤘𞤭𞤲𞥅𞤫 𞤳𞤵𞤥𞤭 𞤥𞤢𞤥𞤵𞤲 𞤷𞤢𞤲𞤺𞤭𞤤.",
+      "𞤸𞤭𞤼𞤢𞤲𞤣𞥅𞤫 𞥒𞥐𞥒𞥖 𞤘𞤢𞤦𞤮𞤲",
+      "𞤳𞤮 𞤧𞤢𞤼𞤭 𞤲𞤣𞥅𞤫 𞤳𞤮 𞤕𞤫𞤪𞤲𞤮 𞤢𞤴𞤧𞤢 𞤧𞤮",
+    ],
+    version: `نسخة للمراجعة · ${adlamDigits(stamp.fr)}`,
+    contents: "الفهرس",
+    header: "متن الأخضري",
+    pageDigits: "adlam",
     tag: "ff-Adlm",
     rtl: true,
   },
@@ -103,7 +116,8 @@ function html(lang) {
   const t = text[lang];
   // Text of paragraph n (1-based) and of titles in this language; titles are not translated yet for review languages.
   const para = (p, n) => (review[lang] ? review[lang][n - 1] : p[lang]);
-  const title = (o) => o[lang] ?? "";
+  const title = (o) => (review[lang] ? "" : o[lang] ?? "");
+  const chapterTitle = (c) => (review[lang] ? reviewTitles[lang][c.id] ?? "" : c.title[lang] ?? "");
   const tr = t.tag ? ` lang="${t.tag}"${t.rtl ? ' dir="rtl"' : ""}` : "";
   let n = 0;
   const body = chapters
@@ -116,25 +130,28 @@ function html(lang) {
               return `<div class="row"><p class="tr"${tr}>${esc(para(p, n))}</p><span class="num">${arDigits(n)}</span><p class="ar" lang="ar" dir="rtl">${esc(p.ar)}</p></div>`;
             })
             .join("");
-          return `<section><h3><span>${esc(title(s.title))}</span><span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
+          const st = title(s.title);
+          return `<section><h3>${st ? `<span${tr}>${esc(st)}</span>` : "<span></span>"}<span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
         })
         .join("");
-      const kicker = c.number > 0 ? `<p class="kicker">${t.chapter} ${c.number}</p>` : "";
-      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(title(c.title))}</span></h2>${sections}</article>`;
+      const kicker = c.number > 0 && t.chapter ? `<p class="kicker">${t.chapter} ${c.number}</p>` : "";
+      const ct = chapterTitle(c);
+      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span>${ct ? `<span class="h-tr"${tr}>${esc(ct)}</span>` : ""}</h2>${sections}</article>`;
     })
     .join("");
   const toc = chapters
-    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(title(c.title))}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
+    .map((c) => `<li><a href="#ch-${c.id}"><span${tr}>${review[lang] ? esc(chapterTitle(c)) : `${c.number > 0 ? `${c.number}. ` : ""}${esc(chapterTitle(c))}`}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
     .join("");
 
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Matn al-Akhdari</title>
+  return `<!doctype html><html lang="${t.tag ?? lang}"><head><meta charset="utf-8"><title>${t.pageDigits ? "متن الأخضري" : "Matn al-Akhdari"}</title>
 ${fontCss()}
 <style>
+@counter-style adlam { system: numeric; symbols: "𞥐" "𞥑" "𞥒" "𞥓" "𞥔" "𞥕" "𞥖" "𞥗" "𞥘" "𞥙"; }
 @page { size: A4; margin: 18mm 16mm 18mm;
-  @top-left { content: "${t.header}"; font: 8pt "Inter Tight"; color: #727070; }
+  @top-left { content: "${t.header}"; font: ${t.pageDigits ? '9pt Amiri' : '8pt "Inter Tight"'}; color: #727070; }
   @bottom-left { content: "al-akhdari.org"; font: 600 8pt "Inter Tight"; color: #0a0a0a; }
-  @bottom-center { content: "${t.version}"; font: 8pt "Inter Tight"; color: #727070; }
-  @bottom-right { content: counter(page); font: 8pt "Inter Tight"; color: #727070; } }
+  @bottom-center { content: "${t.version}"; font: ${t.pageDigits ? '8pt Amiri, "Noto Sans Adlam"' : '8pt "Inter Tight"'}; color: #727070; }
+  @bottom-right { content: counter(page${t.pageDigits ? `, ${t.pageDigits}` : ""}); font: 8pt ${t.pageDigits ? '"Noto Sans Adlam"' : '"Inter Tight"'}; color: #727070; } }
 @page :first { @top-left { content: none; } }
 * { box-sizing: border-box; }
 body { margin: 0; color: #0a0a0a; font: 10pt/1.5 "Inter Tight", sans-serif; letter-spacing: -0.01em; }
@@ -148,6 +165,12 @@ body { margin: 0; color: #0a0a0a; font: 10pt/1.5 "Inter Tight", sans-serif; lett
 .cover h1 .h-tr { font-size: 15pt; font-weight: 500; letter-spacing: -0.03em; }
 .cover .author { color: #727070; margin: 6mm 0 2mm; }
 .cover .edition { margin: 0; }
+.cover .credits p { margin: 0; font-size: 11pt; line-height: 1.8; }
+.cover .author[lang="ar"] { font-size: 14pt; }
+.toc h2[lang="ar"] { font-family: Amiri, serif; text-align: right; letter-spacing: 0; }
+.toc li a [lang="ff-Adlm"] { font-size: 10.5pt; }
+.chapter h2 .h-tr[lang="ff-Adlm"] { font-size: 13pt; color: #0a0a0a; }
+h3 [lang="ff-Adlm"] { font-weight: 400; }
 .cover .meta { margin-top: 18mm; font-size: 9pt; color: #727070; }
 .cover .meta strong { color: #0a0a0a; }
 .toc { break-after: page; }
@@ -174,11 +197,15 @@ h3 [lang="ar"] { font-size: 12.5pt; font-weight: 700; }
 <section class="cover">
   <p class="basmala" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
   <h1><span class="h-ar" lang="ar" dir="rtl">متن الأخضري في العبادات على مذهب الإمام مالك</span><span class="h-tr"${tr}>${t.title}</span></h1>
-  <p class="author">${t.author}</p>
+${t.credits
+  ? `<p class="author" lang="ar" dir="rtl">${t.author}</p>
+  <div class="credits"${tr}>${t.credits.map((l) => `<p>${l}</p>`).join("")}</div>
+  <div class="meta"><p><strong>al-akhdari.org</strong></p><p lang="ar" dir="rtl">${t.version}</p></div>`
+  : `<p class="author">${t.author}</p>
   <p class="edition">${t.edition}</p>
-  <div class="meta"><p>${t.online} <strong>al-akhdari.org</strong></p><p>${t.version} · ${t.note}</p></div>
+  <div class="meta"><p>${t.online} <strong>al-akhdari.org</strong></p><p>${t.version} · ${t.note}</p></div>`}
 </section>
-<section class="toc"><h2>${t.contents}</h2><ol>${toc}</ol></section>
+<section class="toc"><h2${t.pageDigits ? ' lang="ar" dir="rtl"' : ""}>${t.contents}</h2><ol>${toc}</ol></section>
 ${body}
 </body></html>`;
 }

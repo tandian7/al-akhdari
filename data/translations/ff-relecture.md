@@ -19,6 +19,7 @@ Ont été retirés : les 18 intertitres « فصل » (listés plus bas, utiles p
    - paragraphe 115 : 𞤦𞤮𞤲𞥅𞤭
    - paragraphe 134 : 𞤲𞤣𞤫𞤪
 4. **Signes d'allongement et de gémination** (𞥅 𞥄 𞥆). Ils sont gardés exactement dans l'ordre où ils ont été saisis dans le document Word, parfois juste après la consonne (par exemple « 𞤶𞤵𞤤𞤩𞥅𞤫 »). Vérifier que l'affichage avec la police Noto Sans Adlam est correct dans le PDF de relecture.
+6. **Titres.** Le PDF pular ne contient que de l'arabe et de l'adlam. Les titres de 7 chapitres reprennent les intertitres du traducteur (`ff-titres.json`). L'introduction, le premier chapitre et les sous-sections n'ont pas de titre pular : ils restent en arabe seul. À compléter si le traducteur le souhaite.
 5. **Écarts entre les deux PDF.** La version pular seul retire ou modifie quelques mots par rapport à la version bilingue (liste ci-dessous). Le texte de `ff.json` suit la version bilingue. Pour chaque écart, choisir la bonne version. Certains écarts d'une lettre peuvent venir de la reconstitution du PDF de 34 pages.
 
 ## Écarts entre la version bilingue et la version pular seul
