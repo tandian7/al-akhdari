@@ -13,7 +13,6 @@ export const ui = {
   interfaceLang: { ar: "اللغة", fr: "Langue", en: "Language" },
   displayedText: { ar: "الترجمة", fr: "Traduction", en: "Translation" },
   soon: { ar: "قريبًا", fr: "bientôt", en: "soon" },
-  fontSize: { ar: "حجم الخط", fr: "Taille de la police", en: "Font size" },
   tashkil: { ar: "التشكيل", fr: "Voyelles", en: "Vowel marks" },
   shown: { ar: "ظاهر", fr: "Affichées", en: "Shown" },
   hidden: { ar: "مخفي", fr: "Masquées", en: "Hidden" },

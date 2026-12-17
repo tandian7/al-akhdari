@@ -5,7 +5,6 @@ import { alternatePath, paths, trOfPath } from "@/lib/routes";
 import { TRANSLATIONS, type Tr } from "@/lib/translations";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
-import { FONT_STEPS } from "@/lib/settings";
 import type { Lang } from "@/lib/book";
 
 const UI_LANGS: { value: Lang; label: string }[] = [
@@ -21,7 +20,7 @@ function readFrom(fallback: string): string {
 }
 
 /**
- * The settings page. Language, font size, vowel marks and theme apply at once. The
+ * The settings page. Language, vowel marks and theme apply at once. The
  * translation is a page of its own: "Done" goes back to the page the reader came from,
  * in the translation chosen here.
  */
@@ -102,36 +101,6 @@ export function SettingsForm({ tr }: { tr: Tr }) {
         </div>
       </fieldset>
 
-      <fieldset>
-        <legend>
-          <T k="fontSize" />
-        </legend>
-        <div className="segmented">
-          <button
-            type="button"
-            className="font-step font-step-down"
-            aria-label="A−"
-            disabled={settings.font <= 0}
-            onClick={() => update({ font: settings.font - 1 })}
-          >
-            A
-          </button>
-          <span className="font-indicator" aria-live="polite" aria-label={`${settings.font + 1} / ${FONT_STEPS}`}>
-            {Array.from({ length: FONT_STEPS }, (_, i) => (
-              <span key={i} className={i <= settings.font ? "on" : undefined} />
-            ))}
-          </span>
-          <button
-            type="button"
-            className="font-step font-step-up"
-            aria-label="A+"
-            disabled={settings.font >= FONT_STEPS - 1}
-            onClick={() => update({ font: settings.font + 1 })}
-          >
-            A
-          </button>
-        </div>
-      </fieldset>
 
       <fieldset>
         <legend>

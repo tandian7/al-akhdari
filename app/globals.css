@@ -23,15 +23,10 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 
-/* Text sizes (5 steps) */
+/* Text sizes: Arabic and translation */
 :root { --fs-ar: 1.75rem; --fs-tr: 1.08rem; }
 /* One line height for every text of the site, Arabic included (room for the vowel marks). */
 :root { --lh: 1.8; }
-html[data-font="0"] { --fs-ar: 1.35rem; --fs-tr: 0.94rem; }
-html[data-font="1"] { --fs-ar: 1.55rem; --fs-tr: 1rem; }
-html[data-font="2"] { --fs-ar: 1.75rem; --fs-tr: 1.08rem; }
-html[data-font="3"] { --fs-ar: 2rem; --fs-tr: 1.18rem; }
-html[data-font="4"] { --fs-ar: 2.3rem; --fs-tr: 1.3rem; }
 
 *,
 *::before,
@@ -190,9 +185,6 @@ html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 .settings-form .segmented button[aria-pressed="true"] { background: none; color: var(--tx); font-weight: 600; }
 .settings-form .segmented button[aria-pressed="true"]::after { content: "✓"; font-weight: 600; }
 .settings-form .segmented button:disabled { opacity: 0.35; }
-/* Font size: one row, A − dots − A. */
-.settings-form .segmented:has(.font-indicator) { flex-direction: row; align-items: center; }
-.settings-form .segmented:has(.font-indicator) button { justify-content: center; }
 
 
 /* One text colour for every choice, one grey for the headings, one style for the
@@ -227,12 +219,6 @@ html[data-ui="ar"] .settings-form legend { font-size: 0.95rem; }
 .segmented a:not([aria-current="page"]):hover { background: var(--el2); color: var(--tx); }
 .segmented button[aria-pressed="true"], .segmented a[aria-current="page"] { background: var(--tx); color: var(--bg); font-weight: 600; }
 .segmented button:disabled { opacity: 0.3; cursor: default; }
-.font-step { flex: 0 0 3rem !important; font-weight: 600 !important; }
-.font-step-down { font-size: 0.8rem !important; }
-.font-step-up { font-size: 1.15rem !important; }
-.font-indicator { flex: 1; display: flex; justify-content: center; gap: 0.35rem; }
-.font-indicator span { width: 7px; height: 7px; border: 1.5px solid var(--tx); }
-.font-indicator span.on { background: var(--tx); }
 
 /* ───────────────── Home ───────────────── */
 .home { max-width: 1240px; margin: 0 auto; padding: 0 max(3vw, 16px) 4rem; }

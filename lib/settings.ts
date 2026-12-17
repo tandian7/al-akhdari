@@ -11,7 +11,6 @@ export type Theme = "dark" | "light";
 export interface Settings {
   ui: Lang;
   uiSet: boolean;
-  font: number; // 0 = smallest … 4 = largest
   theme: Theme;
   tashkil: boolean;
 }
@@ -21,12 +20,9 @@ export const STORAGE_KEY = "akhdari:settings";
 export const defaultSettings: Settings = {
   ui: "fr",
   uiSet: false,
-  font: 2,
   theme: "light",
   tashkil: true,
 };
-
-export const FONT_STEPS = 5;
 
 const UI_LANGS: Lang[] = ["ar", "fr", "en"];
 
@@ -37,10 +33,6 @@ export function sanitizeSettings(raw: unknown): Settings {
     ui: UI_LANGS.includes(s.ui as Lang) ? (s.ui as Lang) : defaultSettings.ui,
     // Before uiSet existed, only the Arabic interface was kept from page to page.
     uiSet: s.uiSet === true || (s.uiSet === undefined && s.ui === "ar"),
-    font:
-      Number.isInteger(s.font) && (s.font as number) >= 0 && (s.font as number) < FONT_STEPS
-        ? (s.font as number)
-        : defaultSettings.font,
     theme: s.theme === "dark" || s.theme === "light" ? s.theme : defaultSettings.theme,
     tashkil: typeof s.tashkil === "boolean" ? s.tashkil : defaultSettings.tashkil,
   };
@@ -70,8 +62,7 @@ var ok=function(v,l){return l.indexOf(v)>=0};
 var set=s.uiSet===true||(s.uiSet===undefined&&s.ui==="ar");
 var ui=set&&ok(s.ui,["ar","fr","en"])?s.ui:d.ui;
 var theme=ok(s.theme,["dark","light"])?s.theme:d.theme;
-var font=ok(s.font,[0,1,2,3,4])?s.font:d.font;
-r.dataset.ui=ui; r.dataset.theme=theme; r.dataset.font=String(font);
+r.dataset.ui=ui; r.dataset.theme=theme;
 r.dataset.tashkil=s.tashkil===false?"off":"on";
 r.lang=ui; r.dir=ui==="ar"?"rtl":"ltr";
 }catch(e){}})();`;
@@ -81,7 +72,6 @@ export function applySettings(s: Settings) {
   const r = document.documentElement;
   r.dataset.ui = s.ui;
   r.dataset.theme = s.theme;
-  r.dataset.font = String(s.font);
   r.dataset.tashkil = s.tashkil ? "on" : "off";
   r.lang = s.ui;
   r.dir = s.ui === "ar" ? "rtl" : "ltr";
