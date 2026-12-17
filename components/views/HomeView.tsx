@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { bookInfo, chapters } from "@/lib/book";
 import { homeJsonLd } from "@/lib/seo";
-import { paths, type PageLang } from "@/lib/routes";
+import { paths } from "@/lib/routes";
+import { trInfo, type Tr } from "@/lib/translations";
 import { JsonLd } from "@/components/JsonLd";
 import { L, T } from "@/components/T";
 import { HomeIntro } from "@/components/HomeIntro";
@@ -9,10 +10,11 @@ import { HomeIntro } from "@/components/HomeIntro";
 const toArabicDigits = (n: number) =>
   String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
 
-export function HomeView({ lang }: { lang: PageLang }) {
+export function HomeView({ tr }: { tr: Tr }) {
+  const info = trInfo(tr);
   return (
     <div className="home">
-      <JsonLd data={homeJsonLd(lang)} />
+      <JsonLd data={homeJsonLd(tr)} />
       <section className="hero">
         <p className="hero-basmala" lang="ar" dir="rtl">
           بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
@@ -32,15 +34,16 @@ export function HomeView({ lang }: { lang: PageLang }) {
           <T k="tagline" />
         </p>
         <div className="hero-actions">
-          <Link href={paths.chapter(lang, chapters[0].id)} className="btn-primary">
+          <Link href={paths.chapter(tr, chapters[0].id)} className="btn-primary">
             <T k="startReading" />
           </Link>
-          {/* PDF in the page's language: Arabic + French on /, Arabic + English on /en/. */}
+          {/* PDF of the page's translation (Arabic + that translation), when there is one. */}
+          {info.pdf && (
           <a
-            href={`/pdf/matn-al-akhdari-ar-${lang}.pdf`}
+            href={`/pdf/matn-al-akhdari-ar-${tr}.pdf`}
             download
             type="application/pdf"
-            hrefLang={lang}
+            hrefLang={info.hreflang}
             className="btn-secondary"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -51,6 +54,7 @@ export function HomeView({ lang }: { lang: PageLang }) {
             </svg>
             <T k="downloadPdf" />
           </a>
+          )}
         </div>
       </section>
 
@@ -63,7 +67,7 @@ export function HomeView({ lang }: { lang: PageLang }) {
             const count = c.sections.reduce((a, s) => a + s.paragraphs.length, 0);
             return (
               <li key={c.id}>
-                <Link href={paths.chapter(lang, c.id)} className="toc-card">
+                <Link href={paths.chapter(tr, c.id)} className="toc-card">
                   <span className="toc-num" aria-hidden="true">
                     {toArabicDigits(c.number)}
                   </span>

@@ -32,10 +32,10 @@ export function HomeIntro() {
 
         <h3>Lire le Matn al-Akhdari sur ce site</h3>
         <p>
-          Le texte arabe vocalisé suit l'édition de la Mahdara, avec une traduction française et
-          anglaise pour chaque paragraphe. Vous pouvez lire l'arabe seul, la traduction seule ou les
-          deux côte à côte, masquer les voyelles (tashkīl) pour vous exercer, et partager un
-          paragraphe précis en cliquant sur son numéro.
+          Le texte arabe vocalisé suit l'édition de la Mahdara. Chaque paragraphe est accompagné de
+          sa traduction, en français ou en anglais, à choisir dans les réglages. Vous pouvez aussi
+          masquer les voyelles (tashkīl) pour vous exercer, et partager un paragraphe précis en
+          cliquant sur son numéro.
         </p>
       </div>
 
@@ -68,10 +68,9 @@ export function HomeIntro() {
 
         <h3>Reading the Matn al-Akhdari on this site</h3>
         <p>
-          The vowelled Arabic text follows the Mahdara edition, with a French and an English
-          translation for every paragraph. You can read the Arabic alone, the translation alone or
-          both side by side, hide the vowel marks (tashkīl) to practise, and share a specific
-          paragraph by clicking its number.
+          The vowelled Arabic text follows the Mahdara edition. Every paragraph comes with its
+          translation, in English or French, to choose in the settings. You can also hide the
+          vowel marks (tashkīl) to practise, and share a specific paragraph by clicking its number.
         </p>
       </div>
 

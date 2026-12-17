@@ -2,21 +2,27 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getChapter, getNeighbours, paragraphOffset } from "@/lib/book";
 import { chapterJsonLd } from "@/lib/seo";
-import { paths, type PageLang } from "@/lib/routes";
+import { paths } from "@/lib/routes";
+import { trInfo, type Tr } from "@/lib/translations";
+import { bookParagraphs, chapterTitle, sectionTitle } from "@/lib/trText";
 import { JsonLd } from "@/components/JsonLd";
 import { Reader } from "@/components/Reader";
 import { L, T } from "@/components/T";
 import { chapterLeads } from "@/lib/chapterLeads";
 
-export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
+export function ChapterView({ id, tr }: { id: string; tr: Tr }) {
   const chapter = getChapter(id);
   if (!chapter) notFound();
+  const info = trInfo(tr);
   const { prev, next } = getNeighbours(id);
-  const lead = chapterLeads[chapter.id]?.[lang];
+  const lead = tr === "fr" || tr === "en" ? chapterLeads[chapter.id]?.[tr] : undefined;
+  const offset = paragraphOffset(id);
+  const count = chapter.sections.reduce((n, s) => n + s.paragraphs.length, 0);
+  const title = chapterTitle(tr, chapter);
 
   return (
     <div className="chapter">
-      <JsonLd data={chapterJsonLd(chapter, lang)} />
+      <JsonLd data={chapterJsonLd(chapter, tr)} />
       <header className="chapter-head">
         {chapter.number > 0 && (
           <p className="chapter-kicker">
@@ -27,28 +33,39 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
           <span className="chapter-title-ar" lang="ar" dir="rtl">
             {chapter.title.ar}
           </span>
-          <span className="chapter-title-tr">
-            <span className="tr-fr" lang="fr">
-              {chapter.title.fr}
+          {title && (
+            <span className="chapter-title-tr" lang={info.hreflang} dir={info.dir}>
+              {title}
             </span>
-            <span className="tr-en" lang="en">
-              {chapter.title.en}
-            </span>
-          </span>
+          )}
         </h1>
         {lead && (
-          <p className="chapter-lead" lang={lang}>
+          <p className="chapter-lead" lang={tr}>
             {lead}
           </p>
         )}
       </header>
 
-      <Reader chapter={chapter} offset={paragraphOffset(id)} />
+      <Reader
+        chapter={{
+          sections: chapter.sections.map((s) => ({
+            id: s.id,
+            title: s.title,
+            paragraphs: s.paragraphs.map((p) => ({ ar: p.ar })),
+          })),
+        }}
+        offset={offset}
+        tr={{
+          lang: info.hreflang,
+          dir: info.dir,
+          paragraphs: bookParagraphs(tr).slice(offset, offset + count),
+          sectionTitles: chapter.sections.map((s) => sectionTitle(tr, s)),
+        }}
+      />
 
-
-      <nav className="chapter-nav" aria-label={lang === "en" ? "Chapters" : "Chapitres"}>
+      <nav className="chapter-nav" aria-label={tr === "en" ? "Chapters" : tr === "fr" ? "Chapitres" : "الفصول"}>
         {prev ? (
-          <Link href={paths.chapter(lang, prev.id)} className="chapter-nav-link prev">
+          <Link href={paths.chapter(tr, prev.id)} className="chapter-nav-link prev">
             <span className="chapter-nav-dir">
               <T k="previous" />
             </span>
@@ -60,7 +77,7 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
           <span />
         )}
         {next ? (
-          <Link href={paths.chapter(lang, next.id)} className="chapter-nav-link next">
+          <Link href={paths.chapter(tr, next.id)} className="chapter-nav-link next">
             <span className="chapter-nav-dir">
               <T k="next" />
             </span>

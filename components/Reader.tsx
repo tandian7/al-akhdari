@@ -1,19 +1,26 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { Chapter } from "@/lib/book";
+import type { Localized } from "@/lib/book";
 import { stripTashkil } from "@/lib/settings";
 import { useSettings } from "./SettingsProvider";
 import { L, T } from "./T";
 
 const arDigits = (n: number) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
 
-interface Props {
-  chapter: Chapter;
-  offset: number; // paragraph numbering continues across the book
+/** What the reader needs of a chapter: the Arabic text and the section titles (interface languages). */
+export interface ReaderChapter {
+  sections: { id: string; title: Localized; paragraphs: { ar: string }[] }[];
 }
 
-export function Reader({ chapter, offset }: Props) {
+interface Props {
+  chapter: ReaderChapter;
+  offset: number; // paragraph numbering continues across the book
+  /** The page's translation: its texts, one per paragraph of the chapter, and section titles. */
+  tr: { lang: string; dir: "ltr" | "rtl"; paragraphs: string[]; sectionTitles: string[] };
+}
+
+export function Reader({ chapter, offset, tr }: Props) {
   const { settings } = useSettings();
   const [active, setActive] = useState(chapter.sections[0]?.id);
   const [copied, setCopied] = useState<string | null>(null);
@@ -49,6 +56,7 @@ export function Reader({ chapter, offset }: Props) {
 
   const ar = (text: string) => (settings.tashkil ? text : stripTashkil(text));
   let n = offset;
+  let k = 0; // index of the paragraph within the chapter
 
   return (
     <div className="reader">
@@ -89,24 +97,22 @@ export function Reader({ chapter, offset }: Props) {
             </ol>
           </details>
         )}
-        {chapter.sections.map((section) => (
+        {chapter.sections.map((section, si) => (
           <section key={section.id} id={section.id} className="section">
             <h2 className="section-title">
               <span className="section-title-ar" lang="ar" dir="rtl">
                 {ar(section.title.ar)}
               </span>
-              <span className="section-title-tr">
-                <span className="tr-fr" lang="fr">
-                  {section.title.fr}
+              {tr.sectionTitles[si] && (
+                <span className="section-title-tr" lang={tr.lang} dir={tr.dir}>
+                  {tr.sectionTitles[si]}
                 </span>
-                <span className="tr-en" lang="en">
-                  {section.title.en}
-                </span>
-              </span>
+              )}
             </h2>
 
             {section.paragraphs.map((p) => {
               n += 1;
+              k += 1;
               const id = `p${n}`;
               return (
                 <article key={id} id={id} className="para">
@@ -122,11 +128,8 @@ export function Reader({ chapter, offset }: Props) {
                   <p className="para-ar" lang="ar" dir="rtl">
                     {ar(p.ar)}
                   </p>
-                  <p className="para-fr" lang="fr" dir="ltr">
-                    {p.fr}
-                  </p>
-                  <p className="para-en" lang="en" dir="ltr">
-                    {p.en}
+                  <p className="para-tr" lang={tr.lang} dir={tr.dir}>
+                    {tr.paragraphs[k - 1]}
                   </p>
                 </article>
               );

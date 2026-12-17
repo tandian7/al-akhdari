@@ -1,52 +1,47 @@
+import { TRANSLATIONS, trInfo, type Tr } from "./translations";
+
 /**
- * URLs of the French (default) and English versions of the site.
- * Every French page has an English counterpart, linked with hreflang.
+ * URLs. The first segment gives the translation: French at the root, then /en/,
+ * /wolof/, /fulfulde/, /adlam/, /nko/. The home page and the chapters exist in every
+ * translation that is online; the about, legal and privacy pages only in French and English.
  */
 export type PageLang = "fr" | "en";
 export const PAGE_LANGS: PageLang[] = ["fr", "en"];
 
-type PageKey = "home" | "about" | "legal" | "privacy";
+type InfoPage = "about" | "legal" | "privacy";
 
-const pages: Record<PageLang, Record<PageKey, string> & { chapters: string }> = {
-  fr: {
-    home: "/",
-    about: "/a-propos/",
-    legal: "/mentions-legales/",
-    privacy: "/confidentialite/",
-    chapters: "/chapitres/",
-  },
-  en: {
-    home: "/en/",
-    about: "/en/about/",
-    legal: "/en/legal-notice/",
-    privacy: "/en/privacy/",
-    chapters: "/en/chapters/",
-  },
+const infoPages: Record<PageLang, Record<InfoPage, string>> = {
+  fr: { about: "/a-propos/", legal: "/mentions-legales/", privacy: "/confidentialite/" },
+  en: { about: "/en/about/", legal: "/en/legal-notice/", privacy: "/en/privacy/" },
 };
+
+/** Language of the about / legal / privacy pages linked from a translation's pages. */
+export const infoLang = (tr: Tr): PageLang => (tr === "en" ? "en" : "fr");
 
 export const paths = {
-  home: (lang: PageLang) => pages[lang].home,
-  about: (lang: PageLang) => pages[lang].about,
-  legal: (lang: PageLang) => pages[lang].legal,
-  privacy: (lang: PageLang) => pages[lang].privacy,
-  chapter: (lang: PageLang, id: string) => `${pages[lang].chapters}${id}/`,
+  home: (tr: Tr) => (tr === "fr" ? "/" : `/${trInfo(tr).slug}/`),
+  chapter: (tr: Tr, id: string) =>
+    tr === "fr" ? `/chapitres/${id}/` : `/${trInfo(tr).slug}/chapters/${id}/`,
+  about: (tr: Tr) => infoPages[infoLang(tr)].about,
+  legal: (tr: Tr) => infoPages[infoLang(tr)].legal,
+  privacy: (tr: Tr) => infoPages[infoLang(tr)].privacy,
 };
 
-/** Language of the page at this path. */
-export function pageLangOf(pathname: string): PageLang {
-  return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "fr";
+/** Translation of the page at this path (French when the first segment is not a translation). */
+export function trOfPath(pathname: string): Tr {
+  const first = pathname.split("/")[1] ?? "";
+  return TRANSLATIONS.find((t) => t.slug !== "" && t.slug === first)?.code ?? "fr";
 }
 
-/** Same page in the other language (the home page if there is no match). */
-export function alternatePath(pathname: string, to: PageLang): string {
-  const from = pageLangOf(pathname);
+/** Same page in another translation: the chapter if it is one, otherwise the home page. */
+export function alternatePath(pathname: string, to: Tr): string {
   const p = pathname.endsWith("/") ? pathname : `${pathname}/`;
-  if (from === to) return p;
-  const src = pages[from];
-  const dst = pages[to];
-  for (const k of ["home", "about", "legal", "privacy"] as const) {
-    if (p === src[k]) return dst[k];
+  const m = p.match(/^\/(?:[^/]+\/)?(?:chapitres|chapters)\/([^/]+)\/$/);
+  if (m) return paths.chapter(to, m[1]);
+  for (const page of ["about", "legal", "privacy"] as const) {
+    for (const l of PAGE_LANGS) {
+      if (p === infoPages[l][page] && (to === "fr" || to === "en")) return infoPages[to][page];
+    }
   }
-  if (p.startsWith(src.chapters)) return `${dst.chapters}${p.slice(src.chapters.length)}`;
-  return dst.home;
+  return paths.home(to);
 }

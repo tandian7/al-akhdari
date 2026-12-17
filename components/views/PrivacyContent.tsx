@@ -20,7 +20,7 @@ export function PrivacyContent() {
           formulaire. Les polices sont hébergées sur le site lui-même.
         </p>
         <p>
-          Vos réglages (langue, mode d'affichage, taille du texte, thème) sont enregistrés uniquement
+          Vos réglages (langue, taille du texte, voyelles, thème) sont enregistrés uniquement
           dans votre navigateur (stockage local). Ils ne sont jamais envoyés à un serveur, et vous
           pouvez les effacer en vidant les données du site dans votre navigateur.
         </p>
@@ -61,7 +61,7 @@ export function PrivacyContent() {
           hosted on the site itself.
         </p>
         <p>
-          Your settings (language, display mode, text size, theme) are stored only in your browser
+          Your settings (language, text size, vowel marks, theme) are stored only in your browser
           (local storage). They are never sent to a server, and you can erase them by clearing this
           site's data in your browser.
         </p>

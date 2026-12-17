@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { chapters, getChapter } from "@/lib/book";
-import { chapterPath, chapterSeoFor, pageMetadata } from "@/lib/seo";
+import { chapterAlt, chapterSeoOf, pageMetadata } from "@/lib/seo";
 import { ChapterView } from "@/components/views/ChapterView";
 
 export function generateStaticParams() {
@@ -17,16 +17,10 @@ export async function generateMetadata({
   const { id } = await params;
   const c = getChapter(id);
   if (!c) return {};
-  const seo = chapterSeoFor("fr")[c.id] ?? { title: c.title.fr, description: c.title.fr };
-  return pageMetadata({
-    ...seo,
-    lang: "fr",
-    alt: { fr: chapterPath(c, "fr"), en: chapterPath(c, "en") },
-    type: "article",
-  });
+  return pageMetadata({ ...chapterSeoOf(c, "fr"), tr: "fr", alt: chapterAlt(c), type: "article" });
 }
 
 export default async function ChapterPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  return <ChapterView id={id} lang="fr" />;
+  return <ChapterView id={id} tr="fr" />;
 }

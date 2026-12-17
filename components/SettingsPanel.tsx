@@ -2,21 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { alternatePath, pageLangOf } from "@/lib/routes";
+import { alternatePath, trOfPath } from "@/lib/routes";
+import { TRANSLATIONS } from "@/lib/translations";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
-import { FONT_STEPS, type Mode } from "@/lib/settings";
+import { FONT_STEPS } from "@/lib/settings";
 import type { Lang } from "@/lib/book";
-
-/** Translations shown under the Arabic. Those without a text yet are listed as coming soon. */
-const TRANSLATIONS: { label: string; mode?: Mode }[] = [
-  { label: "Français", mode: "ar-fr" },
-  { label: "English", mode: "ar-en" },
-  { label: "Wolof" },
-  { label: "Fulfulde" },
-  { label: "Adlam" },
-  { label: "N'Ko" },
-];
 
 const UI_LANGS: { value: Lang; label: string }[] = [
   { value: "fr", label: "Français" },
@@ -28,17 +19,9 @@ export function SettingsPanel() {
   const { settings, update } = useSettings();
   const [open, setOpen] = useState(false);
   const pathname = usePathname() ?? "/";
-  const pageLang = pageLangOf(pathname);
-
-  /** French and English switch to the other version of the page; Arabic only changes the interface. */
-  const chooseUi = (lang: Lang) => {
-    if (lang === "ar" || lang === pageLang) {
-      update({ ui: lang });
-      return;
-    }
-    update({ ui: lang });
-    location.assign(alternatePath(pathname, lang) + location.hash);
-  };
+  const pageTr = trOfPath(pathname);
+  /** The interface language only changes the interface; the page and its translation stay. */
+  const chooseUi = (lang: Lang) => update({ ui: lang, uiSet: true });
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -94,23 +77,27 @@ export function SettingsPanel() {
             <legend>
               <T k="displayedText" />
             </legend>
+            {/* Each translation has its own pages: choosing one opens the same page in it. */}
             <div className="segmented segmented-list">
-              {TRANSLATIONS.map((t) => (
-                <button
-                  key={t.label}
-                  type="button"
-                  aria-pressed={t.mode ? settings.mode === t.mode : false}
-                  disabled={!t.mode}
-                  onClick={() => t.mode && update({ mode: t.mode })}
-                >
-                  <span>{t.label}</span>
-                  {!t.mode && (
+              {TRANSLATIONS.map((t) =>
+                t.live ? (
+                  <a
+                    key={t.code}
+                    href={alternatePath(pathname, t.code)}
+                    hrefLang={t.hreflang}
+                    aria-current={t.code === pageTr ? "page" : undefined}
+                  >
+                    <span>{t.label}</span>
+                  </a>
+                ) : (
+                  <button key={t.code} type="button" disabled>
+                    <span>{t.label}</span>
                     <small>
                       <T k="soon" />
                     </small>
-                  )}
-                </button>
-              ))}
+                  </button>
+                ),
+              )}
             </div>
           </fieldset>
 

@@ -2,16 +2,17 @@ import Link from "next/link";
 import { SettingsPanel } from "./SettingsPanel";
 import { L, T } from "./T";
 import { bookInfo } from "@/lib/book";
-import { paths, type PageLang } from "@/lib/routes";
+import { paths } from "@/lib/routes";
+import type { Tr } from "@/lib/translations";
 
-export function Header({ lang }: { lang: PageLang }) {
+export function Header({ tr }: { tr: Tr }) {
   return (
     <header className="site-header">
       <a href="#main" className="skip-link">
         <T k="skipToContent" />
       </a>
       <div className="header-inner">
-        <Link href={paths.home(lang)} className="brand">
+        <Link href={paths.home(tr)} className="brand">
           <span className="brand-ar" lang="ar" dir="rtl">
             {bookInfo.shortTitle.ar}
           </span>
@@ -20,10 +21,10 @@ export function Header({ lang }: { lang: PageLang }) {
           </span>
         </Link>
         <nav className="header-nav" aria-label="Navigation">
-          <Link href={`${paths.home(lang)}#sommaire`} className="header-link header-link-toc">
+          <Link href={`${paths.home(tr)}#sommaire`} className="header-link header-link-toc">
             <T k="contents" />
           </Link>
-          <Link href={paths.about(lang)} className="header-link header-link-about">
+          <Link href={paths.about(tr)} className="header-link header-link-about">
             <T k="about" />
           </Link>
           <SettingsPanel />

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { AboutContent } from "@/components/views/AboutContent";
-import { altPaths, pageMetadata, seoFor } from "@/lib/seo";
+import { altPaths, homeSeo, pageMetadata, seoFor } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   ...seoFor("fr").about,
-  lang: "fr",
+  tr: "fr",
   alt: altPaths("about"),
 });
 

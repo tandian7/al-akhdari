@@ -8,7 +8,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SettingsProvider } from "@/components/SettingsProvider";
-import type { PageLang } from "@/lib/routes";
+import type { Tr } from "@/lib/translations";
 import { bootScript, defaultSettingsFor } from "@/lib/settings";
 
 // Same policy as public/_headers (sent by Cloudflare), kept as a meta tag as a fallback.
@@ -27,15 +27,14 @@ const CSP = [
   "form-action 'none'",
 ].join("; ");
 
-/** The <html> document shared by the French and English root layouts. */
-export function RootShell({ lang, children }: { lang: PageLang; children: React.ReactNode }) {
-  const d = defaultSettingsFor(lang);
+/** The <html> document shared by the root layouts (French, and the other translations). */
+export function RootShell({ tr, children }: { tr: Tr; children: React.ReactNode }) {
+  const d = defaultSettingsFor(tr);
   return (
     <html
       lang={d.ui}
-      dir="ltr"
+      dir={d.ui === "ar" ? "rtl" : "ltr"}
       data-ui={d.ui}
-      data-mode={d.mode}
       data-theme={d.theme}
       data-font={d.font}
       data-tashkil="on"
@@ -46,13 +45,13 @@ export function RootShell({ lang, children }: { lang: PageLang; children: React.
           <meta httpEquiv="Content-Security-Policy" content={CSP} />
         )}
         <meta name="referrer" content="strict-origin-when-cross-origin" />
-        <script dangerouslySetInnerHTML={{ __html: bootScript(lang) }} />
+        <script dangerouslySetInnerHTML={{ __html: bootScript(tr) }} />
       </head>
       <body>
-        <SettingsProvider lang={lang}>
-          <Header lang={lang} />
+        <SettingsProvider tr={tr}>
+          <Header tr={tr} />
           <main id="main">{children}</main>
-          <Footer lang={lang} />
+          <Footer tr={tr} />
         </SettingsProvider>
         <ServiceWorker />
         {process.env.NODE_ENV === "production" && (
