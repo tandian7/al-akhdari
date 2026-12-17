@@ -94,7 +94,7 @@ export function SettingsPanel() {
             <legend>
               <T k="displayedText" />
             </legend>
-            <div className="segmented segmented-grid">
+            <div className="segmented segmented-list">
               {TRANSLATIONS.map((t) => (
                 <button
                   key={t.label}

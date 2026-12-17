@@ -160,9 +160,9 @@ html[data-ui="ar"] .settings-panel legend { font-size: 0.9rem; }
   padding: 0.25rem;
   align-items: center;
 }
-.segmented-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 20px; }
-.segmented-grid button { display: grid; justify-items: center; align-content: center; line-height: 1.15; padding: 0.45rem 0.4rem; }
-.segmented-grid small { font-size: 0.68rem; font-weight: 500; }
+.segmented-list { flex-direction: column; align-items: stretch; border-radius: 20px; }
+.segmented-list button { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; text-align: start; }
+.segmented-list small { font-size: 0.72rem; font-weight: 500; }
 .segmented button {
   flex: 1;
   border: 0;
