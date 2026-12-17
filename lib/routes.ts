@@ -25,6 +25,8 @@ export const paths = {
   about: (tr: Tr) => infoPages[infoLang(tr)].about,
   legal: (tr: Tr) => infoPages[infoLang(tr)].legal,
   privacy: (tr: Tr) => infoPages[infoLang(tr)].privacy,
+  /** Settings page, in each translation so that its interface matches (Arabic on /adlam/). */
+  settings: (tr: Tr) => (tr === "fr" ? "/reglages/" : `/${trInfo(tr).slug}/settings/`),
 };
 
 /** Translation of the page at this path (French when the first segment is not a translation). */

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SettingsPanel } from "./SettingsPanel";
+import { SettingsLink } from "./SettingsLink";
 import { L, T } from "./T";
 import { bookInfo } from "@/lib/book";
 import { paths } from "@/lib/routes";
@@ -27,7 +27,7 @@ export function Header({ tr }: { tr: Tr }) {
           <Link href={paths.about(tr)} className="header-link header-link-about">
             <T k="about" />
           </Link>
-          <SettingsPanel />
+          <SettingsLink tr={tr} />
         </nav>
       </div>
     </header>
