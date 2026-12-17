@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Chapter } from "@/lib/book";
+import type { PageLang } from "@/lib/routes";
 import { stripTashkil } from "@/lib/settings";
 import { useSettings } from "./SettingsProvider";
 import { L, T } from "./T";
@@ -11,9 +12,11 @@ const arDigits = (n: number) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦�
 interface Props {
   chapter: Chapter;
   offset: number; // paragraph numbering continues across the book
+  /** Page language: only this translation goes into the HTML, next to the Arabic. */
+  lang: PageLang;
 }
 
-export function Reader({ chapter, offset }: Props) {
+export function Reader({ chapter, offset, lang }: Props) {
   const { settings } = useSettings();
   const [active, setActive] = useState(chapter.sections[0]?.id);
   const [copied, setCopied] = useState<string | null>(null);
@@ -55,13 +58,13 @@ export function Reader({ chapter, offset }: Props) {
       {chapter.sections.length > 1 && (
         <aside className="toc-side" aria-label="Sections">
           <p className="toc-side-title">
-            <T k="sections" />
+            <T k="sections" lang={lang} />
           </p>
           <ol>
             {chapter.sections.map((s) => (
               <li key={s.id}>
                 <a href={`#${s.id}`} aria-current={active === s.id ? "location" : undefined}>
-                  <L text={s.title} />
+                  <L text={s.title} lang={lang} />
                 </a>
               </li>
             ))}
@@ -73,7 +76,7 @@ export function Reader({ chapter, offset }: Props) {
         {chapter.sections.length > 1 && (
           <details className="toc-mobile">
             <summary>
-              <T k="sections" />
+              <T k="sections" lang={lang} />
             </summary>
             <ol>
               {chapter.sections.map((s) => (
@@ -82,7 +85,7 @@ export function Reader({ chapter, offset }: Props) {
                     href={`#${s.id}`}
                     onClick={(e) => e.currentTarget.closest("details")?.removeAttribute("open")}
                   >
-                    <L text={s.title} />
+                    <L text={s.title} lang={lang} />
                   </a>
                 </li>
               ))}
@@ -96,11 +99,8 @@ export function Reader({ chapter, offset }: Props) {
                 {ar(section.title.ar)}
               </span>
               <span className="section-title-tr">
-                <span className="tr-fr" lang="fr">
-                  {section.title.fr}
-                </span>
-                <span className="tr-en" lang="en">
-                  {section.title.en}
+                <span className={`tr-${lang}`} lang={lang}>
+                  {section.title[lang]}
                 </span>
               </span>
             </h2>
@@ -122,11 +122,8 @@ export function Reader({ chapter, offset }: Props) {
                   <p className="para-ar" lang="ar" dir="rtl">
                     {ar(p.ar)}
                   </p>
-                  <p className="para-fr" lang="fr" dir="ltr">
-                    {p.fr}
-                  </p>
-                  <p className="para-en" lang="en" dir="ltr">
-                    {p.en}
+                  <p className={`para-${lang}`} lang={lang} dir="ltr">
+                    {p[lang]}
                   </p>
                 </article>
               );

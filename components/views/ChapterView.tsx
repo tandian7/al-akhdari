@@ -20,7 +20,7 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
       <header className="chapter-head">
         {chapter.number > 0 && (
           <p className="chapter-kicker">
-            <T k="chapter" /> {chapter.number}
+            <T k="chapter" lang={lang} /> {chapter.number}
           </p>
         )}
         <h1>
@@ -28,11 +28,8 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
             {chapter.title.ar}
           </span>
           <span className="chapter-title-tr">
-            <span className="tr-fr" lang="fr">
-              {chapter.title.fr}
-            </span>
-            <span className="tr-en" lang="en">
-              {chapter.title.en}
+            <span className={`tr-${lang}`} lang={lang}>
+              {chapter.title[lang]}
             </span>
           </span>
         </h1>
@@ -43,17 +40,17 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
         )}
       </header>
 
-      <Reader chapter={chapter} offset={paragraphOffset(id)} />
+      <Reader chapter={chapter} offset={paragraphOffset(id)} lang={lang} />
 
 
       <nav className="chapter-nav" aria-label={lang === "en" ? "Chapters" : "Chapitres"}>
         {prev ? (
           <Link href={paths.chapter(lang, prev.id)} className="chapter-nav-link prev">
             <span className="chapter-nav-dir">
-              <T k="previous" />
+              <T k="previous" lang={lang} />
             </span>
             <span className="chapter-nav-title">
-              <L text={prev.title} />
+              <L text={prev.title} lang={lang} />
             </span>
           </Link>
         ) : (
@@ -62,10 +59,10 @@ export function ChapterView({ id, lang }: { id: string; lang: PageLang }) {
         {next ? (
           <Link href={paths.chapter(lang, next.id)} className="chapter-nav-link next">
             <span className="chapter-nav-dir">
-              <T k="next" />
+              <T k="next" lang={lang} />
             </span>
             <span className="chapter-nav-title">
-              <L text={next.title} />
+              <L text={next.title} lang={lang} />
             </span>
           </Link>
         ) : (
