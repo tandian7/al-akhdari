@@ -1,0 +1,36 @@
+# Builds the Arabic + Pular (Adlam) review PDF on the pular-test branch and commits it.
+# The Pular translation is under review: it is not shown on the site.
+name: PDF arabe-pular (test)
+
+on:
+  push:
+    branches: [pular-test]
+    paths:
+      - data/translations/ff.json
+      - scripts/build-pdf.mjs
+      - .github/workflows/pdf-pular.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Build the Arabic + Pular PDF
+        run: node scripts/build-pdf.mjs
+        env:
+          PDF_LANGS: ff
+          CHROME_PATH: google-chrome
+      - name: Commit the PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/pdf/matn-al-akhdari-ar-ff.pdf
+          git diff --cached --quiet || (git commit -m "PDF arabe-pular de relecture" && git push)

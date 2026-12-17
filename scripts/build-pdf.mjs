@@ -3,6 +3,11 @@
 //   public/pdf/matn-al-akhdari-ar-en.pdf  (Arabic + English)
 // Run with `npm run pdf` after changing the text, then commit the two PDFs.
 //
+// Translations under review live in data/translations/<lang>.json (one text per
+// paragraph, in book order) and are not shown on the site. Each one listed in
+// `review` below builds public/pdf/matn-al-akhdari-ar-<lang>.pdf, a review copy.
+// PDF_LANGS=ff (comma-separated) builds only the listed languages.
+//
 // Needs Google Chrome or Chromium (set CHROME_PATH if it is not found) and the
 // Amiri / Inter Tight fonts: by default those of node_modules/@fontsource
 // (installed with `npm install`); FONT_DIR can point instead to a folder with
@@ -18,6 +23,17 @@ const chapters = readdirSync(join(root, "data/chapters"))
   .filter((f) => f.endsWith(".json"))
   .sort()
   .map((f) => JSON.parse(readFileSync(join(root, "data/chapters", f), "utf8")));
+
+// Translations under review, keyed by language code.
+const paragraphCount = chapters.reduce((n, c) => n + c.sections.reduce((m, s) => m + s.paragraphs.length, 0), 0);
+const review = {};
+for (const lang of ["ff"]) {
+  const file = join(root, `data/translations/${lang}.json`);
+  if (!existsSync(file)) continue;
+  const list = JSON.parse(readFileSync(file, "utf8"));
+  if (list.length !== paragraphCount) throw new Error(`${lang}.json has ${list.length} paragraphs, expected ${paragraphCount}.`);
+  review[lang] = list;
+}
 
 const today = new Date();
 const stamp = { fr: today.toLocaleDateString("fr-FR"), en: today.toLocaleDateString("en-GB") };
@@ -45,6 +61,20 @@ const text = {
     chapter: "Chapter",
     header: "Matn al-Akhdari · Arabic and English",
   },
+  // Pular in the Adlam script, written right to left.
+  ff: {
+    title: "𞤂𞤢𞤿𞤣𞤢𞤪𞥅𞤭𞤴𞤵 𞤫 𞤨𞤵𞤤𞤢𞤪",
+    author: "Abū Zayd ʿAbd al-Raḥmān ibn Muḥammad al-Ṣaghīr al-Akhḍarī (m. 983 H)",
+    edition: "Texte arabe vocalisé avec traduction en pular (écriture adlam)",
+    version: `Version de travail du ${stamp.fr}`,
+    online: "Lecture en ligne :",
+    note: "Document de relecture : la traduction pular est à vérifier.",
+    contents: "Sommaire",
+    chapter: "Chapitre",
+    header: "Matn al-Akhdari · arabe et pular",
+    tag: "ff-Adlm",
+    rtl: true,
+  },
 };
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -58,9 +88,11 @@ function fontCss() {
 @font-face{font-family:Amiri;font-weight:400;src:url("${url("Amiri-Regular.ttf")}")}
 @font-face{font-family:Amiri;font-weight:700;src:url("${url("Amiri-Bold.ttf")}")}
 @font-face{font-family:"Inter Tight";font-weight:100 900;src:url("${url("InterTight[wght].ttf")}")}
+@font-face{font-family:"Noto Sans Adlam";font-weight:400;src:url("${url("NotoSansAdlam-Regular.ttf")}")}
 </style>`;
   }
-  const css = ["amiri/400.css", "amiri/700.css", "inter-tight/400.css", "inter-tight/500.css", "inter-tight/600.css"]
+  const css = ["amiri/400.css", "amiri/700.css", "inter-tight/400.css", "inter-tight/500.css", "inter-tight/600.css",
+    ...(review.ff ? ["noto-sans-adlam/400.css"] : [])]
     .map((f) => join(root, "node_modules/@fontsource", f));
   const missing = css.filter((f) => !existsSync(f));
   if (missing.length) throw new Error(`Fonts not found (${missing[0]}). Run npm install or set FONT_DIR.`);
@@ -69,6 +101,10 @@ function fontCss() {
 
 function html(lang) {
   const t = text[lang];
+  // Text of paragraph n (1-based) and of titles in this language; titles are not translated yet for review languages.
+  const para = (p, n) => (review[lang] ? review[lang][n - 1] : p[lang]);
+  const title = (o) => o[lang] ?? "";
+  const tr = t.tag ? ` lang="${t.tag}"${t.rtl ? ' dir="rtl"' : ""}` : "";
   let n = 0;
   const body = chapters
     .map((c) => {
@@ -77,18 +113,18 @@ function html(lang) {
           const rows = s.paragraphs
             .map((p) => {
               n += 1;
-              return `<div class="row"><p class="tr">${esc(p[lang])}</p><span class="num">${arDigits(n)}</span><p class="ar" lang="ar" dir="rtl">${esc(p.ar)}</p></div>`;
+              return `<div class="row"><p class="tr"${tr}>${esc(para(p, n))}</p><span class="num">${arDigits(n)}</span><p class="ar" lang="ar" dir="rtl">${esc(p.ar)}</p></div>`;
             })
             .join("");
-          return `<section><h3><span>${esc(s.title[lang])}</span><span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
+          return `<section><h3><span>${esc(title(s.title))}</span><span lang="ar" dir="rtl">${esc(s.title.ar)}</span></h3>${rows}</section>`;
         })
         .join("");
       const kicker = c.number > 0 ? `<p class="kicker">${t.chapter} ${c.number}</p>` : "";
-      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(c.title[lang])}</span></h2>${sections}</article>`;
+      return `<article class="chapter" id="ch-${c.id}">${kicker}<h2><span class="h-ar" lang="ar" dir="rtl">${esc(c.title.ar)}</span><span class="h-tr">${esc(title(c.title))}</span></h2>${sections}</article>`;
     })
     .join("");
   const toc = chapters
-    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(c.title[lang])}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
+    .map((c) => `<li><a href="#ch-${c.id}"><span>${c.number > 0 ? `${c.number}. ` : ""}${esc(title(c.title))}</span><span lang="ar" dir="rtl">${esc(c.title.ar)}</span></a></li>`)
     .join("");
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>Matn al-Akhdari</title>
@@ -103,6 +139,8 @@ ${fontCss()}
 * { box-sizing: border-box; }
 body { margin: 0; color: #0a0a0a; font: 10pt/1.5 "Inter Tight", sans-serif; letter-spacing: -0.01em; }
 [lang="ar"] { font-family: Amiri, serif; letter-spacing: 0; }
+[lang="ff-Adlm"] { font-family: "Noto Sans Adlam", sans-serif; letter-spacing: 0; }
+.tr[lang="ff-Adlm"] { font-size: 11pt; line-height: 1.7; text-align: right; }
 .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page; }
 .cover .basmala { font-size: 16pt; color: #727070; margin: 0 0 10mm; }
 .cover h1 { margin: 0; display: grid; gap: 6mm; font-weight: 400; }
@@ -135,7 +173,7 @@ h3 [lang="ar"] { font-size: 12.5pt; font-weight: 700; }
 </style></head><body>
 <section class="cover">
   <p class="basmala" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
-  <h1><span class="h-ar" lang="ar" dir="rtl">متن الأخضري في العبادات على مذهب الإمام مالك</span><span class="h-tr">${t.title}</span></h1>
+  <h1><span class="h-ar" lang="ar" dir="rtl">متن الأخضري في العبادات على مذهب الإمام مالك</span><span class="h-tr"${tr}>${t.title}</span></h1>
   <p class="author">${t.author}</p>
   <p class="edition">${t.edition}</p>
   <div class="meta"><p>${t.online} <strong>al-akhdari.org</strong></p><p>${t.version} · ${t.note}</p></div>
@@ -162,7 +200,9 @@ const tmp = mkdtempSync(join(tmpdir(), "akhdari-pdf-"));
 const outDir = join(root, "public/pdf");
 mkdirSync(outDir, { recursive: true });
 try {
-  for (const lang of ["fr", "en"]) {
+  const langs = (process.env.PDF_LANGS || ["fr", "en", ...Object.keys(review)].join(",")).split(",");
+  for (const lang of langs) {
+    if (!text[lang] || (!["fr", "en"].includes(lang) && !review[lang])) throw new Error(`Unknown or missing language: ${lang}`);
     const src = join(tmp, `${lang}.html`);
     const out = join(outDir, `matn-al-akhdari-ar-${lang}.pdf`);
     writeFileSync(src, html(lang));
