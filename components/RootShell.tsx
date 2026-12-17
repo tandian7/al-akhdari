@@ -36,7 +36,6 @@ export function RootShell({ tr, children }: { tr: Tr; children: React.ReactNode 
       dir={d.ui === "ar" ? "rtl" : "ltr"}
       data-ui={d.ui}
       data-theme={d.theme}
-      data-font={d.font}
       data-tashkil="on"
       suppressHydrationWarning
     >
