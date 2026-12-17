@@ -1,13 +1,16 @@
 import type { Lang } from "./book";
-import type { PageLang } from "./routes";
+import { trInfo, type Tr } from "./translations";
 
-/** Arabic is always shown; the mode is the translation shown under it. */
-export type Mode = "ar-fr" | "ar-en";
 export type Theme = "dark" | "light";
 
+/**
+ * Reader preferences, kept in the browser. The translation is not one of them: it is
+ * given by the URL (one page per translation). The interface language is: by default
+ * the one of the page's translation, until the reader picks one (uiSet).
+ */
 export interface Settings {
   ui: Lang;
-  mode: Mode;
+  uiSet: boolean;
   font: number; // 0 = smallest … 4 = largest
   theme: Theme;
   tashkil: boolean;
@@ -17,7 +20,7 @@ export const STORAGE_KEY = "akhdari:settings";
 
 export const defaultSettings: Settings = {
   ui: "fr",
-  mode: "ar-fr",
+  uiSet: false,
   font: 2,
   theme: "light",
   tashkil: true,
@@ -25,9 +28,6 @@ export const defaultSettings: Settings = {
 
 export const FONT_STEPS = 5;
 
-const MODES: Mode[] = ["ar-fr", "ar-en"];
-/** Older stored modes (Arabic only, translation only) map to the translation they showed, or to none. */
-const LEGACY: Record<string, Mode> = { fr: "ar-fr", en: "ar-en" };
 const UI_LANGS: Lang[] = ["ar", "fr", "en"];
 
 /** Keeps only known values from stored settings; anything else falls back to the default. */
@@ -35,9 +35,8 @@ export function sanitizeSettings(raw: unknown): Settings {
   const s = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
   return {
     ui: UI_LANGS.includes(s.ui as Lang) ? (s.ui as Lang) : defaultSettings.ui,
-    mode: MODES.includes(s.mode as Mode)
-      ? (s.mode as Mode)
-      : LEGACY[s.mode as string] ?? defaultSettings.mode,
+    // Before uiSet existed, only the Arabic interface was kept from page to page.
+    uiSet: s.uiSet === true || (s.uiSet === undefined && s.ui === "ar"),
     font:
       Number.isInteger(s.font) && (s.font as number) >= 0 && (s.font as number) < FONT_STEPS
         ? (s.font as number)
@@ -47,18 +46,14 @@ export function sanitizeSettings(raw: unknown): Settings {
   };
 }
 
-/** Default settings on a page in this language. */
-export function defaultSettingsFor(lang: PageLang): Settings {
-  return { ...defaultSettings, ui: lang, mode: lang === "en" ? "ar-en" : "ar-fr" };
+/** Default settings on a page of this translation. */
+export function defaultSettingsFor(tr: Tr): Settings {
+  return { ...defaultSettings, ui: trInfo(tr).ui };
 }
 
-/**
- * The page language (from the URL) decides the interface language, unless the
- * reader chose the Arabic interface. The translation is the reader's own choice,
- * kept from page to page whatever the site language.
- */
-export function settingsForPage(s: Settings, lang: PageLang): Settings {
-  return { ...s, ui: s.ui === "ar" ? "ar" : lang };
+/** Stored settings applied to a page: the interface language is the page's one unless chosen. */
+export function settingsForPage(s: Settings, tr: Tr): Settings {
+  return { ...s, ui: s.uiSet ? s.ui : trInfo(tr).ui };
 }
 
 /**
@@ -66,18 +61,17 @@ export function settingsForPage(s: Settings, lang: PageLang): Settings {
  * apply without a flash of the default layout. Kept dependency-free on purpose.
  * Same rules as sanitizeSettings + settingsForPage.
  */
-export function bootScript(lang: PageLang): string {
+export function bootScript(tr: Tr): string {
   return `(function(){try{
-var L=${JSON.stringify(lang)};
-var d=${JSON.stringify(defaultSettingsFor(lang))};
+var d=${JSON.stringify(defaultSettingsFor(tr))};
 var s=JSON.parse(localStorage.getItem(${JSON.stringify(STORAGE_KEY)})||"{}");
 var r=document.documentElement;
 var ok=function(v,l){return l.indexOf(v)>=0};
-var ui=s.ui==="ar"?"ar":L;
-var mode=ok(s.mode,["ar-fr","ar-en"])?s.mode:s.mode==="fr"?"ar-fr":s.mode==="en"?"ar-en":d.mode;
+var set=s.uiSet===true||(s.uiSet===undefined&&s.ui==="ar");
+var ui=set&&ok(s.ui,["ar","fr","en"])?s.ui:d.ui;
 var theme=ok(s.theme,["dark","light"])?s.theme:d.theme;
 var font=ok(s.font,[0,1,2,3,4])?s.font:d.font;
-r.dataset.ui=ui; r.dataset.mode=mode; r.dataset.theme=theme; r.dataset.font=String(font);
+r.dataset.ui=ui; r.dataset.theme=theme; r.dataset.font=String(font);
 r.dataset.tashkil=s.tashkil===false?"off":"on";
 r.lang=ui; r.dir=ui==="ar"?"rtl":"ltr";
 }catch(e){}})();`;
@@ -86,7 +80,6 @@ r.lang=ui; r.dir=ui==="ar"?"rtl":"ltr";
 export function applySettings(s: Settings) {
   const r = document.documentElement;
   r.dataset.ui = s.ui;
-  r.dataset.mode = s.mode;
   r.dataset.theme = s.theme;
   r.dataset.font = String(s.font);
   r.dataset.tashkil = s.tashkil ? "on" : "off";

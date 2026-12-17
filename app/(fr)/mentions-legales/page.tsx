@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { LegalContent } from "@/components/views/LegalContent";
-import { altPaths, pageMetadata, seoFor } from "@/lib/seo";
+import { altPaths, homeSeo, pageMetadata, seoFor } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   ...seoFor("fr").legal,
-  lang: "fr",
+  tr: "fr",
   alt: altPaths("legal"),
 });
 

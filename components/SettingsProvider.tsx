@@ -10,7 +10,7 @@ import {
   STORAGE_KEY,
   type Settings,
 } from "@/lib/settings";
-import type { PageLang } from "@/lib/routes";
+import type { Tr } from "@/lib/translations";
 
 interface Ctx {
   settings: Settings;
@@ -22,27 +22,27 @@ const SettingsContext = createContext<Ctx>({
   update: () => {},
 });
 
-function readStored(lang: PageLang): Settings {
+function readStored(tr: Tr): Settings {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? settingsForPage(sanitizeSettings(JSON.parse(raw)), lang) : defaultSettingsFor(lang);
+    return raw ? settingsForPage(sanitizeSettings(JSON.parse(raw)), tr) : defaultSettingsFor(tr);
   } catch {
-    return defaultSettingsFor(lang);
+    return defaultSettingsFor(tr);
   }
 }
 
 export function SettingsProvider({
-  lang,
+  tr,
   children,
 }: {
-  lang: PageLang;
+  tr: Tr;
   children: React.ReactNode;
 }) {
-  const [settings, setSettings] = useState<Settings>(() => defaultSettingsFor(lang));
+  const [settings, setSettings] = useState<Settings>(() => defaultSettingsFor(tr));
 
   useEffect(() => {
-    setSettings(readStored(lang));
-  }, [lang]);
+    setSettings(readStored(tr));
+  }, [tr]);
 
   const update = useCallback((patch: Partial<Settings>) => {
     setSettings((prev) => {

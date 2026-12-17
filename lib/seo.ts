@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { bookInfo, chapters, type Chapter } from "./book";
 import { paths, type PageLang } from "./routes";
+import { LIVE, trInfo, type Tr } from "./translations";
+import { chapterTitle } from "./trText";
 
 export const SITE_URL = "https://al-akhdari.org";
 export const SITE_NAME = "Matn al-Akhdari";
@@ -158,16 +160,48 @@ export const pageSeoEn: typeof pageSeo = {
 export const seoFor = (lang: PageLang) => (lang === "en" ? pageSeoEn : pageSeo);
 export const chapterSeoFor = (lang: PageLang) => (lang === "en" ? chapterSeoEn : chapterSeo);
 
-const OG_LOCALE: Record<PageLang, string> = { fr: "fr_FR", en: "en_US" };
+/**
+ * Titles and descriptions of the other translations' pages, in Arabic: those pages
+ * show the Arabic text and the translation only (no French on the Adlam pages).
+ */
+const otherTr: Record<Exclude<Tr, "fr" | "en">, string> = {
+  wo: "مع ترجمة إلى اللغة الولوفية",
+  ff: "مع ترجمة إلى اللغة الفولانية",
+  "ff-Adlm": "مع ترجمة إلى اللغة الفولانية بحروف أدلم",
+  nqo: "مع ترجمة بحروف إنكو",
+};
 
-/** Site-wide metadata, set in the root layout of each language. */
-export function baseMetadata(lang: PageLang): Metadata {
-  const seo = seoFor(lang);
+/** Home page title and description of a translation. */
+export function homeSeo(tr: Tr): { title: string; description: string } {
+  if (tr === "fr" || tr === "en") return seoFor(tr).home;
+  return {
+    title: `متن الأخضري ${otherTr[tr]}`,
+    description: `متن الأخضري في فقه العبادات على مذهب الإمام مالك: الطهارة والصلاة، النص العربي مشكولًا ${otherTr[tr]}.`,
+  };
+}
+
+/** Chapter title and description of a translation. */
+export function chapterSeoOf(c: Chapter, tr: Tr): { title: string; description: string } {
+  if (tr === "fr" || tr === "en") return chapterSeoFor(tr)[c.id] ?? { title: c.title[tr], description: c.title[tr] };
+  return {
+    title: c.title.ar,
+    description: `${c.title.ar} من متن الأخضري في الفقه المالكي، النص العربي مشكولًا ${otherTr[tr]}.`,
+  };
+}
+
+/** Site name in page titles: in Arabic on the pages of the translations other than French and English. */
+const siteNameFor = (tr: Tr) => (tr === "fr" || tr === "en" ? SITE_NAME : "متن الأخضري");
+
+const OG_LOCALE: Partial<Record<Tr, string>> = { fr: "fr_FR", en: "en_US" };
+
+/** Site-wide metadata, set in the root layout of each translation. */
+export function baseMetadata(tr: Tr): Metadata {
+  const home = homeSeo(tr);
   return {
     metadataBase: new URL(SITE_URL),
     applicationName: SITE_NAME,
-    title: { default: seo.home.title, template: `%s | ${SITE_NAME}` },
-    description: seo.home.description,
+    title: { default: home.title, template: `%s | ${siteNameFor(tr)}` },
+    description: home.description,
     robots: { index: true, follow: true },
     formatDetection: { telephone: false, email: false, address: false },
     icons: {
@@ -182,46 +216,53 @@ export function baseMetadata(lang: PageLang): Metadata {
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
-      locale: OG_LOCALE[lang],
+      locale: OG_LOCALE[tr],
       images: [OG_IMAGE],
     },
     twitter: { card: "summary_large_image", images: [OG_IMAGE.url] },
   };
 }
 
+/** hreflang map of a page: one entry per version, plus x-default (the French one). */
+export function hreflangs(alt: Partial<Record<Tr, string>>, absolute = false): Record<string, string> {
+  const out: Record<string, string> = {};
+  const abs = (p: string) => (absolute ? `${SITE_URL}${p}` : p);
+  for (const [tr, path] of Object.entries(alt) as [Tr, string][]) out[trInfo(tr).hreflang] = abs(path);
+  if (alt.fr) out["x-default"] = abs(alt.fr);
+  return out;
+}
+
 /**
  * Builds the metadata of a page: title, description, canonical URL, hreflang
- * alternates, Open Graph and Twitter card. `alt` gives the page's path in each language.
+ * alternates, Open Graph and Twitter card. `alt` gives the page's path in each translation.
  */
 export function pageMetadata({
   title,
   description,
-  lang,
+  tr,
   alt,
   type = "website",
   absoluteTitle = false,
 }: {
   title: string;
   description: string;
-  lang: PageLang;
-  alt: Record<PageLang, string>;
+  tr: Tr;
+  alt: Partial<Record<Tr, string>>;
   type?: "website" | "article" | "book";
   absoluteTitle?: boolean;
 }): Metadata {
-  const fullTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
-  const path = alt[lang];
+  const fullTitle = absoluteTitle ? title : `${title} | ${siteNameFor(tr)}`;
+  const path = alt[tr]!;
+  const others = (Object.keys(alt) as Tr[]).filter((t) => t !== tr && OG_LOCALE[t]).map((t) => OG_LOCALE[t]!);
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: {
-      canonical: path,
-      languages: { fr: alt.fr, en: alt.en, "x-default": alt.fr },
-    },
+    alternates: { canonical: path, languages: hreflangs(alt) },
     openGraph: {
       type: type === "book" ? "book" : type,
       siteName: SITE_NAME,
-      locale: OG_LOCALE[lang],
-      alternateLocale: lang === "fr" ? ["en_US", "ar_AR"] : ["fr_FR", "ar_AR"],
+      locale: OG_LOCALE[tr],
+      alternateLocale: [...others, "ar_AR"],
       url: path,
       title: fullTitle,
       description,
@@ -236,13 +277,17 @@ export function pageMetadata({
   };
 }
 
-/** Paths of a fixed page in both languages, for pageMetadata's `alt`. */
-export const altPaths = (page: "home" | "about" | "legal" | "privacy") => ({
-  fr: paths[page]("fr"),
-  en: paths[page]("en"),
-});
+/** Paths of a page in every translation where it exists, for pageMetadata's `alt`. */
+export function altPaths(page: "home" | "about" | "legal" | "privacy"): Partial<Record<Tr, string>> {
+  if (page === "home") return Object.fromEntries(LIVE.map((t) => [t.code, paths.home(t.code)]));
+  return { fr: paths[page]("fr"), en: paths[page]("en") };
+}
 
-export const chapterPath = (c: Chapter, lang: PageLang = "fr") => paths.chapter(lang, c.id);
+/** Paths of a chapter in every translation online. */
+export const chapterAlt = (c: Chapter): Partial<Record<Tr, string>> =>
+  Object.fromEntries(LIVE.map((t) => [t.code, paths.chapter(t.code, c.id)]));
+
+export const chapterPath = (c: Chapter, tr: Tr = "fr") => paths.chapter(tr, c.id);
 
 const bookNode = {
   "@type": "Book",
@@ -254,7 +299,7 @@ const bookNode = {
     name: "عبد الرحمن الأخضري",
     alternateName: "Abū Zayd ʿAbd al-Raḥmān al-Akhḍarī",
   },
-  inLanguage: ["ar", "fr", "en"],
+  inLanguage: ["ar", ...LIVE.map((t) => t.hreflang)],
   genre: "Fiqh malikite",
   about: ["Fiqh", "École malikite", "Purification rituelle", "Prière"],
   isAccessibleForFree: true,
@@ -262,8 +307,13 @@ const bookNode = {
   image: `${SITE_URL}${OG_IMAGE.url}`,
 };
 
+const chapterName = (c: Chapter, tr: Tr) => {
+  const t = chapterTitle(tr, c);
+  return t ? `${c.title.ar} / ${t}` : c.title.ar;
+};
+
 /** JSON-LD for the home page: the website and the book with its chapters. */
-export function homeJsonLd(lang: PageLang = "fr") {
+export function homeJsonLd(tr: Tr = "fr") {
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -273,15 +323,15 @@ export function homeJsonLd(lang: PageLang = "fr") {
         url: `${SITE_URL}/`,
         name: SITE_NAME,
         description: pageSeo.home.description,
-        inLanguage: ["fr", "ar", "en"],
+        inLanguage: ["fr", "ar", ...LIVE.filter((t) => t.code !== "fr").map((t) => t.hreflang)],
       },
       {
         ...bookNode,
         hasPart: chapters.map((c) => ({
           "@type": "Chapter",
           position: c.number,
-          name: `${c.title.ar} / ${c.title[lang]}`,
-          url: `${SITE_URL}${chapterPath(c, lang)}`,
+          name: chapterName(c, tr),
+          url: `${SITE_URL}${chapterPath(c, tr)}`,
         })),
       },
     ],
@@ -289,26 +339,26 @@ export function homeJsonLd(lang: PageLang = "fr") {
 }
 
 /** JSON-LD for a chapter page: the chapter, part of the book, and its breadcrumb. */
-export function chapterJsonLd(c: Chapter, lang: PageLang = "fr") {
-  const url = `${SITE_URL}${chapterPath(c, lang)}`;
+export function chapterJsonLd(c: Chapter, tr: Tr = "fr") {
+  const url = `${SITE_URL}${chapterPath(c, tr)}`;
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Chapter",
         "@id": `${url}#chapitre`,
-        name: `${c.title.ar} / ${c.title[lang]}`,
+        name: chapterName(c, tr),
         position: c.number,
         url,
-        inLanguage: ["ar", lang],
-        description: chapterSeoFor(lang)[c.id]?.description,
+        inLanguage: ["ar", trInfo(tr).hreflang],
+        description: chapterSeoOf(c, tr).description,
         isPartOf: bookNode,
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: SITE_NAME, item: `${SITE_URL}${paths.home(lang)}` },
-          { "@type": "ListItem", position: 2, name: c.title[lang], item: url },
+          { "@type": "ListItem", position: 1, name: SITE_NAME, item: `${SITE_URL}${paths.home(tr)}` },
+          { "@type": "ListItem", position: 2, name: chapterTitle(tr, c) || c.title.ar, item: url },
         ],
       },
     ],

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 /** 404 page for any unknown URL (French and English root layouts share it). */
 export default function GlobalNotFound() {
   return (
-    <RootShell lang="fr">
+    <RootShell tr="fr">
       <article className="prose not-found">
         <h1>
           <L text={{ fr: "Page introuvable", en: "Page not found", ar: "الصفحة غير موجودة" }} />

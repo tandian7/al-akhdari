@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { T } from "./T";
-import { paths, type PageLang } from "@/lib/routes";
+import { paths } from "@/lib/routes";
+import type { Tr } from "@/lib/translations";
 
-export function Footer({ lang }: { lang: PageLang }) {
+export function Footer({ tr }: { tr: Tr }) {
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
@@ -19,11 +20,11 @@ export function Footer({ lang }: { lang: PageLang }) {
       </div>
       <div className="footer-bar">
         <p className="footer-copy">© {year} Matn al-Akhdari</p>
-        <nav className="footer-links" aria-label={lang === "en" ? "Legal links" : "Liens légaux"}>
-          <Link href={paths.legal(lang)}>
+        <nav className="footer-links" aria-label={tr === "en" ? "Legal links" : tr === "fr" ? "Liens légaux" : "روابط قانونية"}>
+          <Link href={paths.legal(tr)}>
             <T k="legal" />
           </Link>
-          <Link href={paths.privacy(lang)}>
+          <Link href={paths.privacy(tr)}>
             <T k="privacy" />
           </Link>
         </nav>
