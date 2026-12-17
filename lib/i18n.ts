@@ -9,7 +9,6 @@ export const ui = {
   home: { ar: "الرئيسية", fr: "Accueil", en: "Home" },
   settings: { ar: "الإعدادات", fr: "Réglages", en: "Settings" },
   back: { ar: "رجوع", fr: "Retour", en: "Back" },
-  done: { ar: "تم", fr: "Terminé", en: "Done" },
   interfaceLang: { ar: "اللغة", fr: "Langue", en: "Language" },
   displayedText: { ar: "الترجمة", fr: "Traduction", en: "Translation" },
   soon: { ar: "قريبًا", fr: "bientôt", en: "soon" },

@@ -21,7 +21,7 @@ function readFrom(fallback: string): string {
 
 /**
  * The settings page. Language, vowel marks and theme apply at once. The
- * translation is a page of its own: "Done" goes back to the page the reader came from,
+ * translation is a page of its own: "Back" returns to the page the reader came from,
  * in the translation chosen here.
  */
 export function SettingsForm({ tr }: { tr: Tr }) {
@@ -30,6 +30,8 @@ export function SettingsForm({ tr }: { tr: Tr }) {
   const [chosen, setChosen] = useState<Tr>(tr);
 
   useEffect(() => {
+    // Always open at the top, with "Back" in view, whatever the scroll of the page left.
+    window.scrollTo(0, 0);
     const f = readFrom(paths.home(tr));
     setFrom(f);
     setChosen(trOfPath(f.split("#")[0]));
@@ -43,7 +45,7 @@ export function SettingsForm({ tr }: { tr: Tr }) {
   return (
     <div className="settings-page">
       <div className="settings-top">
-        <a href={from} className="settings-back">
+        <a href={back} className="settings-back">
           <span aria-hidden="true" className="settings-back-arrow">‹</span>
           <T k="back" />
         </a>
@@ -147,9 +149,6 @@ export function SettingsForm({ tr }: { tr: Tr }) {
       </fieldset>
       </div>
 
-      <a href={back} className="btn-primary settings-done">
-        <T k="done" />
-      </a>
     </div>
   );
 }

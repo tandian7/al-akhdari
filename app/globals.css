@@ -145,20 +145,6 @@ html[data-ui="ar"] .brand-latin { display: none; }
 html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 .settings-top h1 { margin: 0; font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; }
 .settings-form { display: grid; gap: 1.4rem; }
-/* Always within reach, even before scrolling to the end. Outlined: no colour fill. */
-.settings-page .settings-done {
-  position: sticky;
-  bottom: max(1rem, env(safe-area-inset-bottom));
-  display: flex;
-  width: 100%;
-  justify-content: center;
-  text-align: center;
-  margin-top: 2rem;
-  background: var(--bg);
-  color: var(--tx);
-  border: 1px solid var(--tx);
-}
-.settings-page .settings-done:hover { background: var(--tx); color: var(--bg); opacity: 1; }
 
 /* Settings: plain lists separated by hairlines. The current choice is in bold, with a check mark. */
 .settings-form .segmented {
