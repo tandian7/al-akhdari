@@ -146,21 +146,11 @@ html[data-ui="ar"] .brand-latin { display: none; }
   display: grid;
   gap: 0.9rem;
 }
+/* One text colour for every choice, one grey for the headings, one style for the
+   selected choice (filled). Disabled is the only dimmed state. */
 .settings-panel fieldset { border: 0; margin: 0; padding: 0; }
 .settings-panel legend { font-size: 0.8rem; font-weight: 500; color: var(--mu); margin-bottom: 0.4rem; }
 html[data-ui="ar"] .settings-panel legend { font-size: 0.9rem; }
-
-.choice-list { display: grid; gap: 0.2rem; }
-.choice {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.4rem 0.6rem;
-  border-radius: 999px;
-  cursor: pointer;
-}
-.choice:hover { background: var(--el); }
-.choice input { accent-color: var(--tx); }
 
 .segmented {
   display: flex;
@@ -170,19 +160,30 @@ html[data-ui="ar"] .settings-panel legend { font-size: 0.9rem; }
   padding: 0.25rem;
   align-items: center;
 }
+.segmented-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 20px; }
+.segmented-grid button { display: grid; justify-items: center; align-content: center; line-height: 1.15; padding: 0.45rem 0.4rem; }
+.segmented-grid small { font-size: 0.68rem; font-weight: 500; }
 .segmented button {
   flex: 1;
   border: 0;
   background: transparent;
+  color: var(--tx);
   font-size: 0.88rem;
+  font-weight: 500;
   min-height: 36px;
-  padding: 0.4rem 0.5rem;
+  padding: 0.4rem 0.9rem;
   border-radius: 999px;
   cursor: pointer;
 }
+.segmented button:not([aria-pressed="true"]):not(:disabled):hover { background: var(--el2); }
 .segmented button[aria-pressed="true"] { background: var(--tx); color: var(--bg); font-weight: 600; }
-.segmented button:disabled { opacity: 0.35; cursor: default; }
-.font-indicator { flex: 1; text-align: center; font-size: 0.85rem; color: var(--mu); }
+.segmented button:disabled { opacity: 0.3; cursor: default; }
+.font-step { flex: 0 0 3rem !important; font-weight: 600 !important; }
+.font-step-down { font-size: 0.8rem !important; }
+.font-step-up { font-size: 1.15rem !important; }
+.font-indicator { flex: 1; display: flex; justify-content: center; gap: 0.35rem; }
+.font-indicator span { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--tx); }
+.font-indicator span.on { background: var(--tx); }
 
 /* ───────────────── Home ───────────────── */
 .home { max-width: 1240px; margin: 0 auto; padding: 0 max(3vw, 16px) 4rem; }
