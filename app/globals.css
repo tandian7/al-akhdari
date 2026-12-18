@@ -146,6 +146,36 @@ html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 .settings-top h1 { margin: 0; font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; }
 .settings-form { display: grid; gap: 1.4rem; }
 
+/* Settings in blocks: rounded outline, no fill; one row per setting (label, control). */
+.settings-block {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--tx) 14%, transparent);
+  border-radius: 14px;
+}
+.settings-label { font-size: 0.95rem; font-weight: 500; }
+/* Two-choice switch: joined buttons, the current one filled. */
+.switch {
+  display: inline-flex;
+  border: 1px solid color-mix(in srgb, var(--tx) 18%, transparent);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.switch button {
+  border: 0;
+  background: transparent;
+  color: var(--tx);
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 34px;
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+.switch button + button { border-inline-start: 1px solid color-mix(in srgb, var(--tx) 18%, transparent); }
+.switch button[aria-pressed="true"] { background: var(--tx); color: var(--bg); font-weight: 600; }
+.settings-form { gap: 0.9rem; }
+
 /* Settings: language and translation as one row each, a label and a dropdown menu. */
 .settings-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .settings-row label { font-size: 0.95rem; font-weight: 500; }

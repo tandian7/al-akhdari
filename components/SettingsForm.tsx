@@ -56,75 +56,64 @@ export function SettingsForm({ tr }: { tr: Tr }) {
       </div>
 
       <div className="settings-form">
-      {/* Language and translation: one dropdown menu each. */}
-      <div className="settings-row">
-        <label htmlFor="set-ui">
-          <T k="interfaceLang" />
-        </label>
-        <select id="set-ui" value={settings.ui} onChange={(e) => chooseUi(e.target.value as Lang)}>
-          {UI_LANGS.map((l) => (
-            <option key={l.value} value={l.value} lang={l.value}>
-              {l.label}
-            </option>
-          ))}
-        </select>
-      </div>
-      {/* Each translation has its own pages: on the way back, the reader gets the page in it. */}
-      <div className="settings-row">
-        <label htmlFor="set-tr">
-          <T k="displayedText" />
-        </label>
-        <select id="set-tr" value={chosen} onChange={(e) => setChosen(e.target.value as Tr)}>
-          {TRANSLATIONS.map((t) => (
-            <option key={t.code} value={t.code} lang={t.hreflang} disabled={!t.live}>
-              {t.live ? t.label : `${t.label} (${ui.soon[settings.ui]})`}
-            </option>
-          ))}
-        </select>
-      </div>
-      <fieldset>
-        <legend>
-          <T k="tashkil" />
-        </legend>
-        <div className="segmented">
-          <button
-            type="button"
-            aria-pressed={settings.tashkil}
-            onClick={() => update({ tashkil: true })}
-          >
-            <T k="shown" />
-          </button>
-          <button
-            type="button"
-            aria-pressed={!settings.tashkil}
-            onClick={() => update({ tashkil: false })}
-          >
-            <T k="hidden" />
-          </button>
+      <div className="settings-block">
+        {/* Language and translation: one dropdown menu each. */}
+        <div className="settings-row">
+          <label htmlFor="set-ui">
+            <T k="interfaceLang" />
+          </label>
+          <select id="set-ui" value={settings.ui} onChange={(e) => chooseUi(e.target.value as Lang)}>
+            {UI_LANGS.map((l) => (
+              <option key={l.value} value={l.value} lang={l.value}>
+                {l.label}
+              </option>
+            ))}
+          </select>
         </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>
-          <T k="theme" />
-        </legend>
-        <div className="segmented">
-          <button
-            type="button"
-            aria-pressed={settings.theme === "dark"}
-            onClick={() => update({ theme: "dark" })}
-          >
-            <T k="dark" />
-          </button>
-          <button
-            type="button"
-            aria-pressed={settings.theme === "light"}
-            onClick={() => update({ theme: "light" })}
-          >
-            <T k="light" />
-          </button>
+        {/* Each translation has its own pages: on the way back, the reader gets the page in it. */}
+        <div className="settings-row">
+          <label htmlFor="set-tr">
+            <T k="displayedText" />
+          </label>
+          <select id="set-tr" value={chosen} onChange={(e) => setChosen(e.target.value as Tr)}>
+            {TRANSLATIONS.map((t) => (
+              <option key={t.code} value={t.code} lang={t.hreflang} disabled={!t.live}>
+                {t.live ? t.label : `${t.label} (${ui.soon[settings.ui]})`}
+              </option>
+            ))}
+          </select>
         </div>
-      </fieldset>
+      </div>
+      <div className="settings-block">
+        <div className="settings-row" role="group" aria-labelledby="set-tashkil">
+          <span id="set-tashkil" className="settings-label">
+            <T k="tashkil" />
+          </span>
+          <div className="switch">
+            <button type="button" aria-pressed={settings.tashkil} onClick={() => update({ tashkil: true })}>
+              <T k="shown" />
+            </button>
+            <button type="button" aria-pressed={!settings.tashkil} onClick={() => update({ tashkil: false })}>
+              <T k="hidden" />
+            </button>
+          </div>
+        </div>
+      </div>
+      <div className="settings-block">
+        <div className="settings-row" role="group" aria-labelledby="set-theme">
+          <span id="set-theme" className="settings-label">
+            <T k="theme" />
+          </span>
+          <div className="switch">
+            <button type="button" aria-pressed={settings.theme === "dark"} onClick={() => update({ theme: "dark" })}>
+              <T k="dark" />
+            </button>
+            <button type="button" aria-pressed={settings.theme === "light"} onClick={() => update({ theme: "light" })}>
+              <T k="light" />
+            </button>
+          </div>
+        </div>
+      </div>
       </div>
 
     </div>
