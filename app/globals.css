@@ -146,6 +146,59 @@ html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 .settings-top h1 { margin: 0; font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; }
 .settings-form { display: grid; gap: 1.4rem; }
 
+/* Settings in blocks: rounded outline, no fill; one row per setting (label, control). */
+.settings-block {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--tx) 14%, transparent);
+  border-radius: 14px;
+}
+.settings-label { font-size: 0.95rem; font-weight: 500; }
+/* Two-choice switch: joined buttons, the current one filled. */
+.switch {
+  display: inline-flex;
+  border: 1px solid color-mix(in srgb, var(--tx) 18%, transparent);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.switch button {
+  border: 0;
+  background: transparent;
+  color: var(--tx);
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 34px;
+  padding: 0.3rem 0.85rem;
+  cursor: pointer;
+}
+.switch button + button { border-inline-start: 1px solid color-mix(in srgb, var(--tx) 18%, transparent); }
+.switch button[aria-pressed="true"] { background: var(--tx); color: var(--bg); font-weight: 600; }
+.settings-form { gap: 0.9rem; }
+
+/* Settings: language and translation as one row each, a label and a dropdown menu. */
+.settings-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.settings-row label { font-size: 0.95rem; font-weight: 500; }
+/* Small rounded box with a light outline, as in the mockup. */
+.settings-row select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 9.5rem;
+  max-width: 60%;
+  min-height: 34px;
+  padding: 0.3rem 2rem 0.3rem 0.75rem;
+  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath d='M1 1.3l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 0.7rem center;
+  color: var(--tx);
+  border: 1px solid color-mix(in srgb, var(--tx) 18%, transparent);
+  border-radius: 8px;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--tx) 6%, transparent);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+html[dir="rtl"] .settings-row select { padding: 0.3rem 0.75rem 0.3rem 2rem; background-position: left 0.7rem center; }
+.settings-row select:focus-visible { outline: 2px solid var(--tx); outline-offset: 2px; }
+
 /* Settings: plain lists separated by hairlines. The current choice is in bold, with a check mark. */
 .settings-form .segmented {
   flex-direction: column;
