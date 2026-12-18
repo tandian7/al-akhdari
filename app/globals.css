@@ -146,6 +146,26 @@ html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 .settings-top h1 { margin: 0; font-size: 2rem; font-weight: 600; letter-spacing: -0.03em; }
 .settings-form { display: grid; gap: 1.4rem; }
 
+/* Settings: language and translation as one row each, a label and a dropdown menu. */
+.settings-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.settings-row label { font-size: 0.95rem; font-weight: 500; }
+.settings-row select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 12.5rem;
+  max-width: 60%;
+  min-height: 40px;
+  padding: 0.45rem 2.2rem 0.45rem 0.8rem;
+  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23888' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 0.8rem center;
+  color: var(--tx);
+  border: 1px solid var(--mu);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+html[dir="rtl"] .settings-row select { padding: 0.45rem 0.8rem 0.45rem 2.2rem; background-position: left 0.8rem center; }
+.settings-row select:focus-visible { outline: 2px solid var(--tx); outline-offset: 2px; }
+
 /* Settings: plain lists separated by hairlines. The current choice is in bold, with a check mark. */
 .settings-form .segmented {
   flex-direction: column;

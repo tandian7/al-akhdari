@@ -5,6 +5,7 @@ import { alternatePath, paths, trOfPath } from "@/lib/routes";
 import { TRANSLATIONS, type Tr } from "@/lib/translations";
 import { useSettings } from "./SettingsProvider";
 import { T } from "./T";
+import { ui } from "@/lib/i18n";
 import type { Lang } from "@/lib/book";
 
 const UI_LANGS: { value: Lang; label: string }[] = [
@@ -55,55 +56,32 @@ export function SettingsForm({ tr }: { tr: Tr }) {
       </div>
 
       <div className="settings-form">
-      <fieldset>
-        <legend>
+      {/* Language and translation: one dropdown menu each. */}
+      <div className="settings-row">
+        <label htmlFor="set-ui">
           <T k="interfaceLang" />
-        </legend>
-        <div className="segmented segmented-list">
+        </label>
+        <select id="set-ui" value={settings.ui} onChange={(e) => chooseUi(e.target.value as Lang)}>
           {UI_LANGS.map((l) => (
-            <button
-              key={l.value}
-              type="button"
-              aria-pressed={settings.ui === l.value}
-              onClick={() => chooseUi(l.value)}
-              lang={l.value}
-            >
+            <option key={l.value} value={l.value} lang={l.value}>
               {l.label}
-            </button>
+            </option>
           ))}
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>
+        </select>
+      </div>
+      {/* Each translation has its own pages: on the way back, the reader gets the page in it. */}
+      <div className="settings-row">
+        <label htmlFor="set-tr">
           <T k="displayedText" />
-        </legend>
-        {/* Each translation has its own pages: on the way back, the reader gets the page in it. */}
-        <div className="segmented segmented-list">
-          {TRANSLATIONS.map((t) =>
-            t.live ? (
-              <button
-                key={t.code}
-                type="button"
-                lang={t.hreflang}
-                aria-pressed={t.code === chosen}
-                onClick={() => setChosen(t.code)}
-              >
-                <span>{t.label}</span>
-              </button>
-            ) : (
-              <button key={t.code} type="button" disabled>
-                <span>{t.label}</span>
-                <small>
-                  <T k="soon" />
-                </small>
-              </button>
-            ),
-          )}
-        </div>
-      </fieldset>
-
-
+        </label>
+        <select id="set-tr" value={chosen} onChange={(e) => setChosen(e.target.value as Tr)}>
+          {TRANSLATIONS.map((t) => (
+            <option key={t.code} value={t.code} lang={t.hreflang} disabled={!t.live}>
+              {t.live ? t.label : `${t.label} (${ui.soon[settings.ui]})`}
+            </option>
+          ))}
+        </select>
+      </div>
       <fieldset>
         <legend>
           <T k="tashkil" />
