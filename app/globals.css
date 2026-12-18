@@ -149,21 +149,24 @@ html[dir="rtl"] .settings-back-arrow { transform: scaleX(-1); }
 /* Settings: language and translation as one row each, a label and a dropdown menu. */
 .settings-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .settings-row label { font-size: 0.95rem; font-weight: 500; }
+/* Small rounded box with a light outline, as in the mockup. */
 .settings-row select {
   appearance: none;
   -webkit-appearance: none;
-  width: 12.5rem;
+  width: 9.5rem;
   max-width: 60%;
-  min-height: 40px;
-  padding: 0.45rem 2.2rem 0.45rem 0.8rem;
-  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23888' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 0.8rem center;
+  min-height: 34px;
+  padding: 0.3rem 2rem 0.3rem 0.75rem;
+  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath d='M1 1.3l4 4 4-4' fill='none' stroke='%23888' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 0.7rem center;
   color: var(--tx);
-  border: 1px solid var(--mu);
+  border: 1px solid color-mix(in srgb, var(--tx) 18%, transparent);
+  border-radius: 8px;
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--tx) 6%, transparent);
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   cursor: pointer;
 }
-html[dir="rtl"] .settings-row select { padding: 0.45rem 0.8rem 0.45rem 2.2rem; background-position: left 0.8rem center; }
+html[dir="rtl"] .settings-row select { padding: 0.3rem 0.75rem 0.3rem 2rem; background-position: left 0.7rem center; }
 .settings-row select:focus-visible { outline: 2px solid var(--tx); outline-offset: 2px; }
 
 /* Settings: plain lists separated by hairlines. The current choice is in bold, with a check mark. */
